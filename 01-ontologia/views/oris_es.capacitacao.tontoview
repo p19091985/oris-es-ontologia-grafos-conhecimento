@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": true,
+    "showDatatypes": true,
+    "showGensets": true,
+    "derivedMaterialMode": "relators",
+    "hidden": [
+      "oris_es::PessoaEgressa",
+      "oris_es::Profissional",
+      "oris_es::TipoProfissional",
+      "oris_es::Advogado",
+      "oris_es::Dentista",
+      "oris_es::Psicologo",
+      "oris_es::Organizacao",
+      "oris_es::Instituicao",
+      "oris_es::Empregador",
+      "oris_es::ProgramaServico",
+      "oris_es::DisponibilizacaoServico",
+      "oris_es::InsercaoLaboral",
+      "oris_es::InsercaoLaboralFormal",
+      "oris_es::InsercaoLaboralInformal",
+      "oris_es::AcompanhamentoInstitucional",
+      "oris_es::VinculoProfissional",
+      "oris_es::AtuacaoProfissional",
+      "oris_es::Pessoa",
+      "oris_es::SaidaSistemaPrisional",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::Capacitacao::correspondeA#2",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::ConclusaoCapacitacao:constitution:#2",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::EventoParticipacaoCapacitacao:constitution:#2",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::InicioCapacitacao:constitution:#2",
+      "rel:oris_es::ParticipacaoConcluida->oris_es::ConclusaoCapacitacao:constitution:#2"
+    ]
+  },
+  "display": {
+    "taxonomyOnly": false,
+    "partonomyOnly": false,
+    "routing": "orthogonal",
+    "fontFamily": "sans",
+    "fontSize": "large",
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": false,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showEndDecorations": false,
+    "showRoleNames": true,
+    "showColors": true,
+    "transparentBackground": false,
+    "showLegend": false,
+    "showPackageGroups": false,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN",
+    "associationDistance": 150,
+    "nodeSpacing": 90,
+    "rankSpacing": 150,
+    "groupByPackage": false
+  },
+  "nodes": {
+    "oris_es::Capacitacao": {
+      "x": 77,
+      "y": 260,
+      "width": 127,
+      "height": 75
+    },
+    "oris_es::EventoParticipacaoCapacitacao": {
+      "x": 826,
+      "y": 400,
+      "width": 248,
+      "height": 75
+    },
+    "oris_es::InicioCapacitacao": {
+      "x": 726,
+      "y": 650,
+      "width": 149,
+      "height": 47
+    },
+    "oris_es::ConclusaoCapacitacao": {
+      "x": 1009,
+      "y": 650,
+      "width": 182,
+      "height": 47
+    },
+    "oris_es::ParticipacaoCapacitacao": {
+      "x": 351,
+      "y": 260,
+      "width": 199,
+      "height": 47
+    },
+    "oris_es::ParticipacaoIniciada": {
+      "x": 66,
+      "y": 950,
+      "width": 169,
+      "height": 47
+    },
+    "oris_es::ParticipacaoConcluida": {
+      "x": 960,
+      "y": 950,
+      "width": 181,
+      "height": 47
+    },
+    "oris_es::ParticipacaoInterrompida": {
+      "x": 650,
+      "y": 950,
+      "width": 201,
+      "height": 47
+    },
+    "oris_es::ParticipacaoSuspensa": {
+      "x": 361,
+      "y": 950,
+      "width": 179,
+      "height": 47
+    }
+  },
+  "edges": {}
+}

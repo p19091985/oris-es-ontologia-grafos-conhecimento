@@ -1,0 +1,22 @@
+{
+  "natureza": "Personagens e trajetórias fictícios; primeiros nomes de vocabulário público, sem correspondência com servidores reais.",
+  "origem": "Cópias dos cenários sintéticos já documentados, com IDs próprios. Datas e casos de fronteira preservados. Nomes atribuídos em ordem sintética independente da fonte.",
+  "vocabulario": "08-base/primeiros-nomes.json",
+  "primeiros_nomes_distintos": 19,
+  "cobertura_dos_nomes": "Parcial: página inicial de 2024, situação Ativo, 20 linhas. O seletor oferece 2023 e 2024; as demais páginas, filtros e exportações retornaram HTTP 403 (proteção Cloudflare). Não cobre todos os registros de 2024 nem todo o histórico de servidores.",
+  "grupos": 7,
+  "tabelas": {
+    "pessoas": 21,
+    "ofertas_e_organizacoes": 28,
+    "profissionais": 21,
+    "saidas": 28,
+    "disponibilizacoes": 21,
+    "participacoes": 35,
+    "insercoes": 28,
+    "acompanhamentos": 7,
+    "vinculos": 21,
+    "atuacoes": 21
+  },
+  "registros": 231,
+  "pessoas": 21
+}

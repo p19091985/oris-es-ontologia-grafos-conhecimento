@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", nodesep=0.45, ranksep=0.65, pad=0.1];
+node [shape=plain, fontname="DejaVu Sans", fontsize=12];
+edge [fontname="DejaVu Sans", fontsize=10, arrowsize=0.7, color="#475569"];
+n0 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>ana : PessoaEgressa</B></TD></TR></TABLE>>];
+n1 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>part-ana : ParticipacaoConcluida</B></TD></TR></TABLE>>];
+n2 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>part-ana-inicio : InicioCapacitacao</B></TD></TR><TR><TD ALIGN="LEFT">ocorreuEm = 2024-03-10</TD></TR></TABLE>>];
+n3 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>part-ana-fim : ConclusaoCapacitacao</B></TD></TR><TR><TD ALIGN="LEFT">ocorreuEm = 2024-06-10</TD></TR></TABLE>>];
+n4 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>curso : Capacitacao</B></TD></TR><TR><TD ALIGN="LEFT">nome = Curso fictício de informática</TD></TR></TABLE>>];
+n5 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>trab-ana : InsercaoLaboralFormal</B></TD></TR><TR><TD ALIGN="LEFT">dataInicio = 2024-07-01</TD></TR></TABLE>>];
+n6 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>empresa : Empregador</B></TD></TR><TR><TD ALIGN="LEFT">nome = Empresa Beta fictícia</TD></TR></TABLE>>];
+n7 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>instituicao : Instituicao</B></TD></TR><TR><TD ALIGN="LEFT">nome = Instituição Alfa fictícia</TD></TR></TABLE>>];
+n0 -> n1 [label="realizaCapacitacao"];
+n1 -> n4 [label="correspondeA"];
+n1 -> n3 [label="conclusao"];
+n1 -> n2 [label="inicio"];
+n5 -> n6 [label="envolveEmpregador"];
+n5 -> n0 [label="envolveTrabalhador"];
+n5 -> n7 [label="temInstituicaoPromotora"];
+}

@@ -1,0 +1,9 @@
+{
+  "componentes_fracamente_conexos": 1,
+  "arestas": 68,
+  "aviso": "Graus contam propriedades paralelas e relações materializadas; não são indicadores de efetividade social.",
+  "nos": 40,
+  "tamanhos_componentes": [
+    40
+  ]
+}

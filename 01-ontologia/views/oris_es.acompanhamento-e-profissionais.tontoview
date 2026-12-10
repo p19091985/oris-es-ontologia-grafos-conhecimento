@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": true,
+    "showDatatypes": true,
+    "showGensets": true,
+    "derivedMaterialMode": "relators",
+    "hidden": [
+      "oris_es::Empregador",
+      "oris_es::ProgramaServico",
+      "oris_es::Capacitacao",
+      "oris_es::SaidaSistemaPrisional",
+      "oris_es::DisponibilizacaoServico",
+      "oris_es::EventoParticipacaoCapacitacao",
+      "oris_es::InicioCapacitacao",
+      "oris_es::ConclusaoCapacitacao",
+      "oris_es::ParticipacaoCapacitacao",
+      "oris_es::ParticipacaoIniciada",
+      "oris_es::ParticipacaoConcluida",
+      "oris_es::ParticipacaoInterrompida",
+      "oris_es::ParticipacaoSuspensa",
+      "oris_es::InsercaoLaboral",
+      "oris_es::InsercaoLaboralFormal",
+      "oris_es::InsercaoLaboralInformal",
+      "rel:oris_es::AcompanhamentoInstitucional->oris_es::Instituicao:mediation:temInstituicaoResponsavel#2",
+      "rel:oris_es::AcompanhamentoInstitucional->oris_es::PessoaEgressa:mediation:acompanha#2",
+      "rel:oris_es::AtuacaoProfissional->oris_es::AcompanhamentoInstitucional:mediation:integraAcompanhamento#2",
+      "rel:oris_es::AtuacaoProfissional->oris_es::Profissional:mediation:envolveProfissional#2",
+      "rel:oris_es::VinculoProfissional->oris_es::Instituicao:mediation:vinculaInstituicao#2",
+      "rel:oris_es::VinculoProfissional->oris_es::Profissional:mediation:vinculaProfissional#2",
+      "rel:oris_es::AcompanhamentoInstitucional->oris_es::Profissional:material:contaCom#2"
+    ]
+  },
+  "display": {
+    "taxonomyOnly": false,
+    "partonomyOnly": false,
+    "routing": "orthogonal",
+    "fontFamily": "sans",
+    "fontSize": "large",
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": false,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showEndDecorations": false,
+    "showRoleNames": false,
+    "showColors": true,
+    "transparentBackground": false,
+    "showLegend": false,
+    "showPackageGroups": false,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN",
+    "associationDistance": 150,
+    "nodeSpacing": 90,
+    "rankSpacing": 150,
+    "groupByPackage": false
+  },
+  "nodes": {
+    "oris_es::Pessoa": {
+      "x": 746,
+      "y": 40,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::PessoaEgressa": {
+      "x": 537,
+      "y": 230,
+      "width": 127,
+      "height": 47
+    },
+    "oris_es::Profissional": {
+      "x": 1046,
+      "y": 230,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::TipoProfissional": {
+      "x": 1032,
+      "y": 950,
+      "width": 137,
+      "height": 47
+    },
+    "oris_es::Advogado": {
+      "x": 796,
+      "y": 750,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Dentista": {
+      "x": 1046,
+      "y": 750,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Psicologo": {
+      "x": 1550,
+      "y": 750,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Organizacao": {
+      "x": 137,
+      "y": 40,
+      "width": 127,
+      "height": 75
+    },
+    "oris_es::Instituicao": {
+      "x": 146,
+      "y": 230,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::AcompanhamentoInstitucional": {
+      "x": 381,
+      "y": 450,
+      "width": 238,
+      "height": 94
+    },
+    "oris_es::VinculoProfissional": {
+      "x": 95,
+      "y": 600,
+      "width": 210,
+      "height": 94
+    },
+    "oris_es::AtuacaoProfissional": {
+      "x": 795,
+      "y": 450,
+      "width": 210,
+      "height": 94
+    }
+  },
+  "edges": {
+    "rel:oris_es::VinculoProfissional->oris_es::Profissional:mediation:vinculaProfissional": {
+      "points": [
+        {
+          "x": 305,
+          "y": 623
+        },
+        {
+          "x": 345,
+          "y": 623
+        },
+        {
+          "x": 345,
+          "y": 547
+        },
+        {
+          "x": 1027,
+          "y": 547
+        },
+        {
+          "x": 1027,
+          "y": 264
+        },
+        {
+          "x": 1046,
+          "y": 264
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "fonte": "01-ontologia/oris_es.ttl",
+  "fonte_sha256": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+  "iri_original": "https://w3id.org/oris-es",
+  "iri_pages": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/",
+  "turtle_pages_sha256": "f5bccd3c4960cf9db89988eec042bd977c62fca46299142e048dfa466b911077",
+  "triplas_original": 808,
+  "triplas_pages": 808,
+  "transformacao": "Substituição das IRIs da ontologia, versão e termos; atualização da citação e do namespace VANN. Os axiomas são preservados sob essa renomeação."
+}

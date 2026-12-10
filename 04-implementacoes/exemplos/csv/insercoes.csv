@@ -1,0 +1,5 @@
+id,pessoa,instituicao,empregadores,modalidade,dataInicio,dataFim
+trab-ana,ana,instituicao,empresa,formal,2024-07-01,
+trab-limite,ana,instituicao,empresa,formal,2025-02-28,
+trab-bruno,bruno,instituicao,empresa,informal,2024-05-01,
+trab-carla,carla,instituicao,empresa,nao_informada,2024-04-01,

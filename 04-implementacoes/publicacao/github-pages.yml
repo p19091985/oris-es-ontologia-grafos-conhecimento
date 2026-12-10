@@ -1,0 +1,72 @@
+name: Publicar ontologia
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: 04-implementacoes/publicacao/requirements.txt
+      - name: Instalar pyLODE
+        run: python -m pip install -r 04-implementacoes/publicacao/requirements.txt
+      - uses: actions/configure-pages@v6
+      - name: Gerar documentação, conferir e preparar entrega
+        env:
+          ORIS_PYTHON: python
+        run: |
+          python 05-validacao/testes/verificar_base.py
+          python 04-implementacoes/prototipo/documentar.py
+          python 05-validacao/testes/verificar_documentacao_html.py
+          python 05-validacao/testes/empacotar.py
+          python - <<'PY'
+          import os
+          import shutil
+          import sys
+          from pathlib import Path
+          from zipfile import ZipFile
+          sys.path.insert(0, '04-implementacoes/publicacao')
+          from paginas import arquivos_raiz
+          origem = Path.cwd()
+          destino = Path(os.environ['RUNNER_TEMP']) / 'oris-site'
+          destino.mkdir()
+          with ZipFile('ORIS-ES-Entrega.zip') as pacote:
+              pacote.extractall(destino)
+          shutil.copyfile('ORIS-ES-Entrega.zip', destino / 'ORIS-ES-Entrega.zip')
+          for nome, dados in arquivos_raiz(origem).items():
+              alvo = destino / nome
+              alvo.parent.mkdir(parents=True, exist_ok=True)
+              alvo.write_bytes(dados)
+          (destino / '.nojekyll').touch()
+          PY
+          python 05-validacao/testes/verificar_publicacao.py "$RUNNER_TEMP/oris-site"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/oris-site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

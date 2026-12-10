@@ -1,0 +1,764 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix oris: <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:bibliographicCitation a owl:AnnotationProperty .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:creator a owl:AnnotationProperty .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:language a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:modified a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+
+vann:preferredNamespaceUri a owl:AnnotationProperty .
+
+oris:Advogado a owl:Class,
+        oris:TipoProfissional ;
+    rdfs:label "Advogado"@pt-BR ;
+    rdfs:comment "Profissional que exerce atuação jurídica no contexto do acompanhamento."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:Profissional .
+
+oris:Dentista a owl:Class,
+        oris:TipoProfissional ;
+    rdfs:label "Dentista"@pt-BR ;
+    rdfs:comment "Profissional que exerce atuação odontológica no contexto do acompanhamento."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:Profissional .
+
+oris:Psicologo a owl:Class,
+        oris:TipoProfissional ;
+    rdfs:label "Psicólogo"@pt-BR ;
+    rdfs:comment "Profissional que exerce atuação psicológica no contexto do acompanhamento."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:Profissional .
+
+oris:AcompanhamentoInstitucional.dataFim a owl:DatatypeProperty ;
+    rdfs:label "Data de fim — acompanhamento institucional"@pt-BR ;
+    rdfs:comment "Último dia incluído no período. A ausência deixa o período aberto para as consultas."@pt-BR ;
+    rdfs:domain oris:AcompanhamentoInstitucional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:AtuacaoProfissional.dataFim a owl:DatatypeProperty ;
+    rdfs:label "Data de fim — atuação profissional"@pt-BR ;
+    rdfs:comment "Último dia incluído no período. A ausência deixa o período aberto para as consultas."@pt-BR ;
+    rdfs:domain oris:AtuacaoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:Capacitacao.nome a owl:DatatypeProperty ;
+    rdfs:label "Nome — capacitação"@pt-BR ;
+    rdfs:comment "Nome que identifica capacitação nos registros do exemplo."@pt-BR ;
+    rdfs:domain oris:Capacitacao ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:string .
+
+oris:DisponibilizacaoServico.dataFim a owl:DatatypeProperty ;
+    rdfs:label "Data de fim — disponibilização de serviço"@pt-BR ;
+    rdfs:comment "Último dia incluído no período. A ausência deixa o período aberto para as consultas."@pt-BR ;
+    rdfs:domain oris:DisponibilizacaoServico ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:InsercaoLaboral.dataFim a owl:DatatypeProperty ;
+    rdfs:label "Data de fim — inserção laboral"@pt-BR ;
+    rdfs:comment "Último dia incluído no período. A ausência deixa o período aberto para as consultas."@pt-BR ;
+    rdfs:domain oris:InsercaoLaboral ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:Organizacao.nome a owl:DatatypeProperty ;
+    rdfs:label "Nome — organização"@pt-BR ;
+    rdfs:comment "Nome que identifica organização nos registros do exemplo."@pt-BR ;
+    rdfs:domain oris:Organizacao ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:string .
+
+oris:Pessoa.saiuEm a owl:ObjectProperty ;
+    rdfs:label "saiu em — pessoa"@pt-BR ;
+    rdfs:comment "Associa a pessoa a cada saída prisional que integra sua história."@pt-BR ;
+    rdfs:domain oris:Pessoa ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:SaidaSistemaPrisional .
+
+oris:PessoaEgressa.realizaCapacitacao a owl:ObjectProperty ;
+    rdfs:label "realiza capacitação — pessoa egressa"@pt-BR ;
+    rdfs:comment "Relaciona a pessoa egressa ao processo individual de participação na capacitação."@pt-BR ;
+    rdfs:domain oris:PessoaEgressa ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:ParticipacaoCapacitacao .
+
+oris:ProgramaServico.nome a owl:DatatypeProperty ;
+    rdfs:label "Nome — programa ou serviço"@pt-BR ;
+    rdfs:comment "Nome que identifica programa ou serviço nos registros do exemplo."@pt-BR ;
+    rdfs:domain oris:ProgramaServico ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:string .
+
+oris:VinculoProfissional.dataFim a owl:DatatypeProperty ;
+    rdfs:label "Data de fim — vínculo profissional"@pt-BR ;
+    rdfs:comment "Último dia incluído no período. A ausência deixa o período aberto para as consultas."@pt-BR ;
+    rdfs:domain oris:VinculoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:AcompanhamentoInstitucional.acompanha a owl:ObjectProperty ;
+    rdfs:label "acompanha — acompanhamento institucional"@pt-BR ;
+    rdfs:comment "Identifica a pessoa egressa acompanhada pela instituição."@pt-BR ;
+    rdfs:domain oris:AcompanhamentoInstitucional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:PessoaEgressa .
+
+oris:AcompanhamentoInstitucional.contaCom a owl:ObjectProperty ;
+    rdfs:label "conta com profissional — acompanhamento institucional"@pt-BR ;
+    rdfs:comment "Relaciona acompanhamento e profissional por uma atuação profissional existente."@pt-BR ;
+    rdfs:domain oris:AcompanhamentoInstitucional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Profissional ;
+    owl:propertyChainAxiom ( [ owl:inverseOf oris:AtuacaoProfissional.integraAcompanhamento ] oris:AtuacaoProfissional.envolveProfissional ) .
+
+oris:AcompanhamentoInstitucional.dataInicio a owl:DatatypeProperty ;
+    rdfs:label "Data de início — acompanhamento institucional"@pt-BR ;
+    rdfs:comment "Primeiro dia do período de existência da relação."@pt-BR ;
+    rdfs:domain oris:AcompanhamentoInstitucional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:AcompanhamentoInstitucional.temInstituicaoResponsavel a owl:ObjectProperty ;
+    rdfs:label "tem instituição responsável — acompanhamento institucional"@pt-BR ;
+    rdfs:comment "Identifica a instituição responsável pelo acompanhamento institucional da pessoa egressa."@pt-BR ;
+    rdfs:domain oris:AcompanhamentoInstitucional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Instituicao .
+
+oris:AtuacaoProfissional.dataInicio a owl:DatatypeProperty ;
+    rdfs:label "Data de início — atuação profissional"@pt-BR ;
+    rdfs:comment "Primeiro dia do período de existência da relação."@pt-BR ;
+    rdfs:domain oris:AtuacaoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:DisponibilizacaoServico.beneficia a owl:ObjectProperty ;
+    rdfs:label "beneficia — disponibilização de serviço"@pt-BR ;
+    rdfs:comment "Identifica a pessoa egressa à qual o serviço foi disponibilizado."@pt-BR ;
+    rdfs:domain oris:DisponibilizacaoServico ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:PessoaEgressa .
+
+oris:DisponibilizacaoServico.dataInicio a owl:DatatypeProperty ;
+    rdfs:label "Data de início — disponibilização de serviço"@pt-BR ;
+    rdfs:comment "Primeiro dia do período de existência da relação."@pt-BR ;
+    rdfs:domain oris:DisponibilizacaoServico ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:DisponibilizacaoServico.disponibiliza a owl:ObjectProperty ;
+    rdfs:label "disponibiliza — disponibilização de serviço"@pt-BR ;
+    rdfs:comment "Identifica o programa ou serviço disponibilizado nessa relação."@pt-BR ;
+    rdfs:domain oris:DisponibilizacaoServico ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:ProgramaServico .
+
+oris:DisponibilizacaoServico.temInstituicaoResponsavel a owl:ObjectProperty ;
+    rdfs:label "tem instituição responsável — disponibilização de serviço"@pt-BR ;
+    rdfs:comment "Identifica a instituição responsável por disponibilizar o programa ou serviço à pessoa egressa."@pt-BR ;
+    rdfs:domain oris:DisponibilizacaoServico ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Instituicao .
+
+oris:Empregador a owl:Class ;
+    rdfs:label "Empregador"@pt-BR ;
+    rdfs:comment "Organização que emprega uma pessoa em uma inserção laboral."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:InsercaoLaboral ;
+            owl:onProperty [ owl:inverseOf oris:InsercaoLaboral.envolveEmpregador ] ],
+        oris:Organizacao .
+
+oris:EventoParticipacaoCapacitacao.ocorreuEm a owl:DatatypeProperty ;
+    rdfs:label "Data de ocorrência — evento de participação em capacitação"@pt-BR ;
+    rdfs:comment "Data civil em que o evento ocorreu."@pt-BR ;
+    rdfs:domain oris:EventoParticipacaoCapacitacao ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:InsercaoLaboral.dataInicio a owl:DatatypeProperty ;
+    rdfs:label "Data de início — inserção laboral"@pt-BR ;
+    rdfs:comment "Primeiro dia do período de existência da relação."@pt-BR ;
+    rdfs:domain oris:InsercaoLaboral ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:InsercaoLaboral.envolveEmpregador a owl:ObjectProperty ;
+    rdfs:label "envolve empregador — inserção laboral"@pt-BR ;
+    rdfs:comment "Identifica uma ou mais organizações empregadoras na inserção laboral."@pt-BR ;
+    rdfs:domain oris:InsercaoLaboral ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Empregador .
+
+oris:InsercaoLaboral.envolveTrabalhador a owl:ObjectProperty ;
+    rdfs:label "envolve trabalhador — inserção laboral"@pt-BR ;
+    rdfs:comment "Identifica a pessoa egressa que participa do vínculo laboral."@pt-BR ;
+    rdfs:domain oris:InsercaoLaboral ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:PessoaEgressa .
+
+oris:InsercaoLaboral.temInstituicaoPromotora a owl:ObjectProperty ;
+    rdfs:label "tem instituição promotora — inserção laboral"@pt-BR ;
+    rdfs:comment "Identifica a instituição que promoveu a inserção laboral."@pt-BR ;
+    rdfs:domain oris:InsercaoLaboral ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Instituicao .
+
+oris:InsercaoLaboralFormal a owl:Class ;
+    rdfs:label "Inserção laboral formal"@pt-BR ;
+    rdfs:comment "Inserção cuja relação de emprego é formal."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:InsercaoLaboral .
+
+oris:InsercaoLaboralInformal a owl:Class ;
+    rdfs:label "Inserção laboral informal"@pt-BR ;
+    rdfs:comment "Inserção cuja relação de trabalho é informal."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:InsercaoLaboral .
+
+oris:ParticipacaoCapacitacao.correspondeA a owl:ObjectProperty ;
+    rdfs:label "corresponde à capacitação — participação em capacitação"@pt-BR ;
+    rdfs:comment "Identifica a oferta de capacitação à qual a participação individual corresponde."@pt-BR ;
+    rdfs:domain oris:ParticipacaoCapacitacao ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Capacitacao .
+
+oris:ParticipacaoIniciada a owl:Class ;
+    rdfs:label "Participação iniciada"@pt-BR ;
+    rdfs:comment "Participação iniciada e em andamento, inclusive após uma retomada."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:ParticipacaoCapacitacao .
+
+oris:ParticipacaoInterrompida a owl:Class ;
+    rdfs:label "Participação interrompida"@pt-BR ;
+    rdfs:comment "Participação encerrada sem conclusão."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:ParticipacaoCapacitacao .
+
+oris:ParticipacaoSuspensa a owl:Class ;
+    rdfs:label "Participação suspensa"@pt-BR ;
+    rdfs:comment "Participação temporariamente suspensa, passível de retomada."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:ParticipacaoCapacitacao .
+
+oris:SaidaSistemaPrisional.ocorreuEm a owl:DatatypeProperty ;
+    rdfs:label "Data de ocorrência — saída do sistema prisional"@pt-BR ;
+    rdfs:comment "Data civil em que o evento ocorreu."@pt-BR ;
+    rdfs:domain oris:SaidaSistemaPrisional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:VinculoProfissional.dataInicio a owl:DatatypeProperty ;
+    rdfs:label "Data de início — vínculo profissional"@pt-BR ;
+    rdfs:comment "Primeiro dia do período de existência da relação."@pt-BR ;
+    rdfs:domain oris:VinculoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range xsd:date .
+
+oris:VinculoProfissional.vinculaInstituicao a owl:ObjectProperty ;
+    rdfs:label "vincula instituição — vínculo profissional"@pt-BR ;
+    rdfs:comment "Identifica a instituição do vínculo profissional."@pt-BR ;
+    rdfs:domain oris:VinculoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Instituicao .
+
+oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao a owl:ObjectProperty ;
+    rdfs:label "tem conclusão — participação em capacitação"@pt-BR ;
+    rdfs:comment "Identifica o evento de conclusão com êxito, quando existente."@pt-BR ;
+    rdfs:domain oris:ParticipacaoCapacitacao ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:ConclusaoCapacitacao ;
+    rdfs:subPropertyOf oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao .
+
+oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao a owl:ObjectProperty ;
+    rdfs:label "tem início — participação em capacitação"@pt-BR ;
+    rdfs:comment "Identifica o único evento de início da participação."@pt-BR ;
+    rdfs:domain oris:ParticipacaoCapacitacao ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:InicioCapacitacao ;
+    rdfs:subPropertyOf oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao .
+
+oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao a owl:ObjectProperty ;
+    rdfs:label "tem conclusão efetiva — participação concluída"@pt-BR ;
+    rdfs:comment "Identifica a conclusão exigida pela fase concluída e também pertencente ao histórico do processo."@pt-BR ;
+    rdfs:domain oris:ParticipacaoConcluida ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:ConclusaoCapacitacao ;
+    rdfs:subPropertyOf oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao .
+
+oris:SaidaSistemaPrisional a owl:Class ;
+    rdfs:label "Saída do sistema prisional"@pt-BR ;
+    rdfs:comment "Evento de saída de uma pessoa do sistema prisional, cuja data pode delimitar a janela de consulta."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Pessoa ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b7 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Pessoa ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b7 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:SaidaSistemaPrisional.ocorreuEm ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:SaidaSistemaPrisional.ocorreuEm ] .
+
+oris:VinculoProfissional.vinculaProfissional a owl:ObjectProperty ;
+    rdfs:label "vincula profissional — vínculo profissional"@pt-BR ;
+    rdfs:comment "Identifica o profissional vinculado à instituição."@pt-BR ;
+    rdfs:domain oris:VinculoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Profissional .
+
+oris:AtuacaoProfissional.envolveProfissional a owl:ObjectProperty ;
+    rdfs:label "envolve profissional — atuação profissional"@pt-BR ;
+    rdfs:comment "Identifica o profissional que exerce a atuação datada."@pt-BR ;
+    rdfs:domain oris:AtuacaoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:Profissional .
+
+oris:AtuacaoProfissional.integraAcompanhamento a owl:ObjectProperty ;
+    rdfs:label "integra acompanhamento — atuação profissional"@pt-BR ;
+    rdfs:comment "Identifica o acompanhamento no qual a atuação profissional ocorre."@pt-BR ;
+    rdfs:domain oris:AtuacaoProfissional ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:AcompanhamentoInstitucional .
+
+oris:InicioCapacitacao a owl:Class ;
+    rdfs:label "Início da capacitação"@pt-BR ;
+    rdfs:comment "Evento ocorrido que marca o início de uma participação individual em capacitação."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoCapacitacao ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b12 ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoCapacitacao ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b12 ],
+        oris:EventoParticipacaoCapacitacao .
+
+oris:Organizacao a owl:Class ;
+    rdfs:label "Organização"@pt-BR ;
+    rdfs:comment "Organização identificável que pode exercer os papéis de instituição e empregador."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty oris:Organizacao.nome ] .
+
+oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao a owl:ObjectProperty ;
+    rdfs:label "tem evento constitutivo — participação em capacitação"@pt-BR ;
+    rdfs:comment "Relaciona a participação aos eventos já ocorridos que a constituem."@pt-BR ;
+    rdfs:domain oris:ParticipacaoCapacitacao ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:range oris:EventoParticipacaoCapacitacao .
+
+oris:TipoProfissional a owl:Class ;
+    rdfs:label "Tipo profissional"@pt-BR ;
+    rdfs:comment "Tipos de atuação profissional; as instâncias deste tipo são os papéis abaixo. A classificação admite outras atuações e mais de uma atuação por pessoa."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> .
+
+oris:Capacitacao a owl:Class ;
+    rdfs:label "Capacitação"@pt-BR ;
+    rdfs:comment "Oferta formativa identificável, como um curso ou uma turma ofertada. Várias pessoas podem participar da mesma capacitação em processos distintos. Os eventos são os marcos da participação; não se confundem com a oferta."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty oris:Capacitacao.nome ] .
+
+oris:ParticipacaoConcluida a owl:Class ;
+    rdfs:label "Participação concluída"@pt-BR ;
+    rdfs:comment "Participação concluída com êxito; requer o evento de conclusão."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ConclusaoCapacitacao ;
+            owl:onProperty oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ConclusaoCapacitacao ;
+            owl:onProperty oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ],
+        oris:ParticipacaoCapacitacao .
+
+oris:ProgramaServico a owl:Class ;
+    rdfs:label "Programa ou serviço"@pt-BR ;
+    rdfs:comment "Programa ou serviço identificável que uma instituição pode disponibilizar à pessoa egressa."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty oris:ProgramaServico.nome ] .
+
+oris:ConclusaoCapacitacao a owl:Class ;
+    rdfs:label "Conclusão da capacitação"@pt-BR ;
+    rdfs:comment "Evento ocorrido que marca a conclusão com êxito de uma participação individual em capacitação."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoConcluida ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b20 ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoCapacitacao ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b22 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoConcluida ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b20 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoCapacitacao ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b22 ],
+        oris:EventoParticipacaoCapacitacao .
+
+oris:DisponibilizacaoServico a owl:Class ;
+    rdfs:label "Disponibilização de serviço"@pt-BR ;
+    rdfs:comment "Disponibilização de um programa ou serviço a uma pessoa por uma instituição. Disponibilização não implica encaminhamento, participação ou atendimento."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:DisponibilizacaoServico.dataInicio ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:DisponibilizacaoServico.dataInicio ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty oris:DisponibilizacaoServico.beneficia ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ProgramaServico ;
+            owl:onProperty oris:DisponibilizacaoServico.disponibiliza ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:DisponibilizacaoServico.dataFim ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty oris:DisponibilizacaoServico.beneficia ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ProgramaServico ;
+            owl:onProperty oris:DisponibilizacaoServico.disponibiliza ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:DisponibilizacaoServico.temInstituicaoResponsavel ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:DisponibilizacaoServico.temInstituicaoResponsavel ] .
+
+oris:EventoParticipacaoCapacitacao a owl:Class ;
+    rdfs:label "Evento de participação em capacitação"@pt-BR ;
+    rdfs:comment "Marco efetivamente ocorrido na participação de uma pessoa em capacitação. Cada marco constitui um único processo individual."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:EventoParticipacaoCapacitacao.ocorreuEm ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:EventoParticipacaoCapacitacao.ocorreuEm ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoCapacitacao ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b37 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ParticipacaoCapacitacao ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b37 ] .
+
+oris:Pessoa a owl:Class ;
+    rdfs:label "Pessoa"@pt-BR ;
+    rdfs:comment "Ser humano que mantém sua identidade ao assumir ou deixar papéis sociais."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> .
+
+oris:VinculoProfissional a owl:Class ;
+    rdfs:label "Vínculo profissional"@pt-BR ;
+    rdfs:comment "Vínculo de um profissional com uma instituição. Não se presume que todo vínculo seja empregatício: pode haver outras formas."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:VinculoProfissional.dataFim ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:VinculoProfissional.vinculaInstituicao ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:VinculoProfissional.dataInicio ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Profissional ;
+            owl:onProperty oris:VinculoProfissional.vinculaProfissional ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Profissional ;
+            owl:onProperty oris:VinculoProfissional.vinculaProfissional ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:VinculoProfissional.vinculaInstituicao ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:VinculoProfissional.dataInicio ] .
+
+oris:AtuacaoProfissional a owl:Class ;
+    rdfs:label "Atuação profissional"@pt-BR ;
+    rdfs:comment "Atuação de um profissional em um acompanhamento durante determinado período. Permite distinguir quem atuou no primeiro ano de quem ingressou depois."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:AtuacaoProfissional.dataInicio ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:AtuacaoProfissional.dataInicio ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:AtuacaoProfissional.dataFim ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:AcompanhamentoInstitucional ;
+            owl:onProperty oris:AtuacaoProfissional.integraAcompanhamento ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Profissional ;
+            owl:onProperty oris:AtuacaoProfissional.envolveProfissional ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Profissional ;
+            owl:onProperty oris:AtuacaoProfissional.envolveProfissional ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:AcompanhamentoInstitucional ;
+            owl:onProperty oris:AtuacaoProfissional.integraAcompanhamento ] .
+
+oris:InsercaoLaboral a owl:Class ;
+    rdfs:label "Inserção laboral"@pt-BR ;
+    rdfs:comment "Vínculo laboral de uma pessoa egressa, promovido por uma instituição. A instituição promotora também pode exercer o papel de empregador."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:InsercaoLaboral.temInstituicaoPromotora ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty oris:InsercaoLaboral.envolveTrabalhador ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Empregador ;
+            owl:onProperty oris:InsercaoLaboral.envolveEmpregador ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:InsercaoLaboral.temInstituicaoPromotora ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:InsercaoLaboral.dataFim ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:InsercaoLaboral.dataInicio ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty oris:InsercaoLaboral.envolveTrabalhador ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:InsercaoLaboral.dataInicio ] ;
+    owl:equivalentClass [ owl:unionOf ( oris:InsercaoLaboralFormal oris:InsercaoLaboralInformal ) ] .
+
+oris:AcompanhamentoInstitucional a owl:Class ;
+    rdfs:label "Acompanhamento institucional"@pt-BR ;
+    rdfs:comment "Relação de acompanhamento de uma pessoa egressa por uma instituição."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty oris:AcompanhamentoInstitucional.acompanha ],
+        [ a owl:Restriction ;
+            owl:onProperty oris:AcompanhamentoInstitucional.contaCom ;
+            owl:someValuesFrom oris:Profissional ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Instituicao ;
+            owl:onProperty oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:AcompanhamentoInstitucional.dataInicio ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty oris:AcompanhamentoInstitucional.acompanha ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:AcompanhamentoInstitucional.dataInicio ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:date ;
+            owl:onProperty oris:AcompanhamentoInstitucional.dataFim ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:AtuacaoProfissional ;
+            owl:onProperty [ owl:inverseOf oris:AtuacaoProfissional.integraAcompanhamento ] ] .
+
+oris:Profissional a owl:Class ;
+    rdfs:label "Profissional"@pt-BR ;
+    rdfs:comment "Pessoa no exercício de atuação profissional no acompanhamento."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf oris:AcompanhamentoInstitucional.contaCom ] ;
+            owl:someValuesFrom oris:AcompanhamentoInstitucional ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:AtuacaoProfissional ;
+            owl:onProperty [ owl:inverseOf oris:AtuacaoProfissional.envolveProfissional ] ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:VinculoProfissional ;
+            owl:onProperty [ owl:inverseOf oris:VinculoProfissional.vinculaProfissional ] ],
+        oris:Pessoa .
+
+oris:Instituicao a owl:Class ;
+    rdfs:label "Instituição"@pt-BR ;
+    rdfs:comment "Organização que oferece programas/serviços ou promove o acompanhamento."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:Organizacao .
+
+oris:PessoaEgressa a owl:Class ;
+    rdfs:label "Pessoa egressa"@pt-BR ;
+    rdfs:comment "Pessoa que, após a experiência prisional, necessita de políticas públicas em decorrência dessa experiência, no recorte definido pela proposta. Ter saído da prisão, isoladamente, não afirma a necessidade de apoio."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf oris:Pessoa .
+
+oris:ParticipacaoCapacitacao a owl:Class ;
+    rdfs:label "Participação em capacitação"@pt-BR ;
+    rdfs:comment "Processo individual de participação em uma única oferta de capacitação. Acumula eventos já ocorridos, com um início e no máximo uma conclusão."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:EventoParticipacaoCapacitacao ;
+            owl:onProperty oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:ConclusaoCapacitacao ;
+            owl:onProperty oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Capacitacao ;
+            owl:onProperty oris:ParticipacaoCapacitacao.correspondeA ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:InicioCapacitacao ;
+            owl:onProperty oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:InicioCapacitacao ;
+            owl:onProperty oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b86 ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:PessoaEgressa ;
+            owl:onProperty _:nf0619c6b20ee4407abd753ff1ad81770b86 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass oris:Capacitacao ;
+            owl:onProperty oris:ParticipacaoCapacitacao.correspondeA ] ;
+    owl:equivalentClass [ owl:unionOf ( oris:ParticipacaoIniciada oris:ParticipacaoConcluida oris:ParticipacaoInterrompida oris:ParticipacaoSuspensa ) ] .
+
+<https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> a owl:Ontology ;
+    rdfs:label "ORIS-ES operacional direta"@pt-BR ;
+    dcterms:bibliographicCitation "Salvador, Fabio da Silva; Pereira, Patrik Lima. ORIS-ES operacional direta. Versão 1.1.0-direta. Universidade Federal do Espírito Santo, 2026. https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/oris_es-1.1.0-direta.ttl."@pt-BR ;
+    dcterms:created "2026-11-30"^^xsd:date ;
+    dcterms:creator "Fabio da Silva Salvador",
+        "Patrik Lima Pereira" ;
+    dcterms:description "Interpretação operacional de um estado dos dados do recorte homologado, com eventos históricos e consultas no primeiro ano após uma saída identificada. As fases descrevem o estado atual, e não o histórico cumulativo de classificações."@pt-BR ;
+    dcterms:language "pt-BR" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-05"^^xsd:date ;
+    dcterms:source <urn:sha256:a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef> ;
+    dcterms:title "ORIS-ES operacional direta"@pt-BR ;
+    vann:preferredNamespacePrefix "oris" ;
+    vann:preferredNamespaceUri "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#"^^xsd:anyURI ;
+    rdfs:comment "Interpretação OWL do recorte homologado. Dados fictícios avaliam cinco questões no primeiro ano após uma saída identificada."@pt-BR ;
+    rdfs:isDefinedBy <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/> ;
+    owl:versionIRI <https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/oris_es-1.1.0-direta.ttl> ;
+    owl:versionInfo "1.1.0-direta" .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( oris:InsercaoLaboralFormal oris:InsercaoLaboralInformal ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( oris:InicioCapacitacao oris:ConclusaoCapacitacao ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( oris:ParticipacaoIniciada oris:ParticipacaoConcluida oris:ParticipacaoInterrompida oris:ParticipacaoSuspensa ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( oris:Pessoa oris:TipoProfissional oris:Organizacao oris:ProgramaServico oris:Capacitacao oris:SaidaSistemaPrisional oris:DisponibilizacaoServico oris:EventoParticipacaoCapacitacao oris:ParticipacaoCapacitacao oris:InsercaoLaboral oris:AcompanhamentoInstitucional oris:VinculoProfissional oris:AtuacaoProfissional ) .
+
+_:nf0619c6b20ee4407abd753ff1ad81770b12 owl:inverseOf oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao .
+
+_:nf0619c6b20ee4407abd753ff1ad81770b20 owl:inverseOf oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao .
+
+_:nf0619c6b20ee4407abd753ff1ad81770b22 owl:inverseOf oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao .
+
+_:nf0619c6b20ee4407abd753ff1ad81770b37 owl:inverseOf oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao .
+
+_:nf0619c6b20ee4407abd753ff1ad81770b7 owl:inverseOf oris:Pessoa.saiuEm .
+
+_:nf0619c6b20ee4407abd753ff1ad81770b86 owl:inverseOf oris:PessoaEgressa.realizaCapacitacao .
+

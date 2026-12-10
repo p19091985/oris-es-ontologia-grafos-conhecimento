@@ -1,0 +1,37 @@
+{
+  "apache": "httpd:2.4",
+  "sha256_htaccess": "deb616c716a04f1899770b68c30a74999270161abc4ebd748f9804b7c9e027c6",
+  "testes": [
+    {
+      "caminho": "/oris-es/",
+      "accept": "text/html",
+      "http": 303,
+      "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/02-documentacao/documentacao.html"
+    },
+    {
+      "caminho": "/oris-es/",
+      "accept": "text/turtle",
+      "http": 303,
+      "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/01-ontologia/oris_es.ttl"
+    },
+    {
+      "caminho": "/oris-es/",
+      "accept": "application/rdf+xml",
+      "http": 303,
+      "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/01-ontologia/oris_es.owl"
+    },
+    {
+      "caminho": "/oris-es/",
+      "accept": "*/*",
+      "http": 303,
+      "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/02-documentacao/documentacao.html"
+    },
+    {
+      "caminho": "/oris-es/1.1.0-direta",
+      "accept": "text/turtle",
+      "http": 302,
+      "destino": "https://raw.githubusercontent.com/p19091985/oris-es-ontologia-grafos-conhecimento/d0fd4f67443f22a31ef9fb4177a7d6f69dbbc856/01-ontologia/oris_es.ttl"
+    }
+  ],
+  "limite": "Regras testadas em Apache local; não ativa o registro w3id."
+}

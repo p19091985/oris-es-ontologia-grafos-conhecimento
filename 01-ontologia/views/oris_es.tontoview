@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": true,
+    "showDatatypes": true,
+    "showGensets": true,
+    "derivedMaterialMode": "relators",
+    "hidden": [
+      "rel:oris_es::AcompanhamentoInstitucional->oris_es::Instituicao:mediation:temInstituicaoResponsavel#2",
+      "rel:oris_es::AcompanhamentoInstitucional->oris_es::PessoaEgressa:mediation:acompanha#2",
+      "rel:oris_es::AtuacaoProfissional->oris_es::AcompanhamentoInstitucional:mediation:integraAcompanhamento#2",
+      "rel:oris_es::AtuacaoProfissional->oris_es::Profissional:mediation:envolveProfissional#2",
+      "rel:oris_es::DisponibilizacaoServico->oris_es::Instituicao:mediation:temInstituicaoResponsavel#2",
+      "rel:oris_es::DisponibilizacaoServico->oris_es::PessoaEgressa:mediation:beneficia#2",
+      "rel:oris_es::DisponibilizacaoServico->oris_es::ProgramaServico:mediation:disponibiliza#2",
+      "rel:oris_es::InsercaoLaboral->oris_es::Empregador:mediation:envolveEmpregador#2",
+      "rel:oris_es::InsercaoLaboral->oris_es::Instituicao:mediation:temInstituicaoPromotora#2",
+      "rel:oris_es::InsercaoLaboral->oris_es::PessoaEgressa:mediation:envolveTrabalhador#2",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::Capacitacao::correspondeA#2",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::ConclusaoCapacitacao:constitution:#2",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::EventoParticipacaoCapacitacao:constitution:#2",
+      "rel:oris_es::ParticipacaoCapacitacao->oris_es::InicioCapacitacao:constitution:#2",
+      "rel:oris_es::ParticipacaoConcluida->oris_es::ConclusaoCapacitacao:constitution:#2",
+      "rel:oris_es::Pessoa->oris_es::SaidaSistemaPrisional:participation:saiuEm#2",
+      "rel:oris_es::PessoaEgressa->oris_es::ParticipacaoCapacitacao:participation:realizaCapacitacao#2",
+      "rel:oris_es::VinculoProfissional->oris_es::Instituicao:mediation:vinculaInstituicao#2",
+      "rel:oris_es::VinculoProfissional->oris_es::Profissional:mediation:vinculaProfissional#2",
+      "rel:oris_es::AcompanhamentoInstitucional->oris_es::Profissional:material:contaCom#2"
+    ]
+  },
+  "display": {
+    "taxonomyOnly": false,
+    "partonomyOnly": false,
+    "routing": "orthogonal",
+    "fontFamily": "sans",
+    "fontSize": "large",
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": false,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showEndDecorations": false,
+    "showRoleNames": false,
+    "showColors": true,
+    "transparentBackground": false,
+    "showLegend": false,
+    "showPackageGroups": false,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN",
+    "associationDistance": 150,
+    "nodeSpacing": 90,
+    "rankSpacing": 150,
+    "groupByPackage": false
+  },
+  "nodes": {
+    "oris_es::Pessoa": {
+      "x": 996,
+      "y": 70,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::PessoaEgressa": {
+      "x": 987,
+      "y": 230,
+      "width": 127,
+      "height": 47
+    },
+    "oris_es::Profissional": {
+      "x": 1946,
+      "y": 900,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::TipoProfissional": {
+      "x": 1932,
+      "y": 1320,
+      "width": 137,
+      "height": 47
+    },
+    "oris_es::Advogado": {
+      "x": 1706,
+      "y": 1120,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Dentista": {
+      "x": 1946,
+      "y": 1120,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Psicologo": {
+      "x": 2186,
+      "y": 1120,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Organizacao": {
+      "x": 937,
+      "y": 850,
+      "width": 127,
+      "height": 75
+    },
+    "oris_es::Instituicao": {
+      "x": 1196,
+      "y": 1050,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Empregador": {
+      "x": 846,
+      "y": 1050,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::ProgramaServico": {
+      "x": 1441,
+      "y": 610,
+      "width": 139,
+      "height": 75
+    },
+    "oris_es::Capacitacao": {
+      "x": 8,
+      "y": 432
+    },
+    "oris_es::SaidaSistemaPrisional": {
+      "x": 581,
+      "y": 70,
+      "width": 239,
+      "height": 75
+    },
+    "oris_es::DisponibilizacaoServico": {
+      "x": 1405,
+      "y": 410,
+      "width": 210,
+      "height": 94
+    },
+    "oris_es::EventoParticipacaoCapacitacao": {
+      "x": 516,
+      "y": 590,
+      "width": 248,
+      "height": 75
+    },
+    "oris_es::InicioCapacitacao": {
+      "x": 426,
+      "y": 820,
+      "width": 149,
+      "height": 47
+    },
+    "oris_es::ConclusaoCapacitacao": {
+      "x": 669,
+      "y": 820,
+      "width": 182,
+      "height": 47
+    },
+    "oris_es::ParticipacaoCapacitacao": {
+      "x": 251,
+      "y": 410,
+      "width": 199,
+      "height": 47
+    },
+    "oris_es::ParticipacaoIniciada": {
+      "x": 6,
+      "y": 1110,
+      "width": 169,
+      "height": 47
+    },
+    "oris_es::ParticipacaoConcluida": {
+      "x": 660,
+      "y": 1110,
+      "width": 181,
+      "height": 47
+    },
+    "oris_es::ParticipacaoInterrompida": {
+      "x": 430,
+      "y": 1110,
+      "width": 201,
+      "height": 47
+    },
+    "oris_es::ParticipacaoSuspensa": {
+      "x": 221,
+      "y": 1110,
+      "width": 179,
+      "height": 47
+    },
+    "oris_es::InsercaoLaboral": {
+      "x": 995,
+      "y": 410,
+      "width": 210,
+      "height": 94
+    },
+    "oris_es::InsercaoLaboralFormal": {
+      "x": 908,
+      "y": 610,
+      "width": 185,
+      "height": 47
+    },
+    "oris_es::InsercaoLaboralInformal": {
+      "x": 1152,
+      "y": 610,
+      "width": 196,
+      "height": 47
+    },
+    "oris_es::AcompanhamentoInstitucional": {
+      "x": 1781,
+      "y": 410,
+      "width": 238,
+      "height": 94
+    },
+    "oris_es::VinculoProfissional": {
+      "x": 1485,
+      "y": 1010,
+      "width": 210,
+      "height": 94
+    },
+    "oris_es::AtuacaoProfissional": {
+      "x": 1895,
+      "y": 650,
+      "width": 210,
+      "height": 94
+    }
+  },
+  "edges": {
+    "rel:oris_es::VinculoProfissional->oris_es::Instituicao:mediation:vinculaInstituicao": {
+      "points": [
+        {
+          "x": 1485,
+          "y": 1085
+        },
+        {
+          "x": 1420,
+          "y": 1085
+        },
+        {
+          "x": 1420,
+          "y": 1133
+        },
+        {
+          "x": 1260,
+          "y": 1133
+        },
+        {
+          "x": 1260,
+          "y": 1097
+        }
+      ]
+    }
+  }
+}

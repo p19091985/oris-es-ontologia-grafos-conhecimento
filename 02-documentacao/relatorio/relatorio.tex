@@ -1,0 +1,355 @@
+% A classe solicita um estilo Elsevier externo. Use o estilo numérico do natbib.
+\let\estiloOriginal\bibliographystyle
+\renewcommand{\bibliographystyle}[1]{\estiloOriginal{babunsrt}}
+\documentclass{ceurart}
+\let\bibliographystyle\estiloOriginal
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage[fixlanguage]{babelbib}
+\selectbiblanguage{brazilian}
+\usepackage{amsmath}
+\usepackage{booktabs,array,tabularx,microtype,xurl,needspace,listings,placeins,pdflscape}
+\emergencystretch=1em
+\renewcommand{\keywordtitle}{Palavras-chave}
+% Localização do bloco CEUR, preservando a classe original e eliminando a caixa de largura zero.
+\ExplSyntaxOn
+\RenewDocumentEnvironment{Abstract}{o}{
+  \group_begin:\parindent0pt\leftskip=.1\textwidth
+  \skip_vertical:n{\baselineskip}
+  \noindent\textbf{\sffamily Resumo}\par\footnotesize\ignorespaces
+}{\par\medskip\noindent\box_use:N\g_ceur_key_box\par\group_end:}
+\ExplSyntaxOff
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,breakatwhitespace=true,columns=fullflexible,
+ keepspaces=true,showstringspaces=false,frame=single,rulecolor=\color{black!20},
+ numbers=left,numberstyle=\tiny,numbersep=5pt,xleftmargin=1em}
+% Reserva o espaço do separador entre o logotipo CC e o texto do rodapé.
+\makeatletter
+\patchcmd{\@copyrightLine}{\linewidth-\ccLogoWidth-2\footnotemargin}{\linewidth - \ccLogoWidth - 2\footnotemargin - .5em}{}{\PackageError{oris-es}{Falha ao ajustar rodape CEUR}{}}
+\makeatother
+\begin{document}
+\copyrightyear{2026}
+\copyrightclause{Fabio da Silva Salvador e Patrik Lima Pereira. CC BY 4.0.}
+\conference{Ontologias e Grafos de Conhecimento, Ufes, 2026.}
+\title{ORIS-ES: ontologia de referência em Tonto e implementação direta em OWL}
+\author[1]{Fabio da Silva Salvador}[email=fabio.s.salvador@edu.ufes.br]
+\author[1]{Patrik Lima Pereira}[email=patrik.pereira@edu.ufes.br]
+\address[1]{Universidade Federal do Espírito Santo, Vitória, Brasil}
+\begin{abstract}
+Quando uma pessoa tem mais de uma saída do sistema prisional, identificar a saída de referência é necessário para situar serviços, capacitações, trabalho e acompanhamento. Este relatório reúne as duas etapas da ORIS-ES aprovadas para a disciplina. A ontologia de referência em Tonto delimita os conceitos e suas relações. A implementação direta em OWL permite consultar os eventos e vínculos do primeiro ano após cada saída. Cinco consultas SPARQL foram avaliadas com dados fictícios. Os resultados distinguem início e conclusão de uma capacitação e identificam o emprego posterior à conclusão, inclusive quando o grafo registra apenas a relação mais específica.
+\end{abstract}
+\begin{keywords}OntoUML \sep Tonto \sep OWL \sep SPARQL \sep ORIS-ES\end{keywords}
+\maketitle
+\section{Contexto, objetivo e escopo}
+Uma pessoa pode passar por mais de uma saída do sistema prisional, enquanto programas, capacitações e relações de trabalho ocorrem em períodos diferentes. Quando o registro desses fatos não identifica a saída de referência, uma consulta pode reunir acontecimentos que não pertencem ao mesmo primeiro ano. Diante dessa dificuldade, a ORIS-ES organiza os conceitos necessários à seleção da pessoa, da saída e dos fatos compreendidos em sua janela temporal.
+
+O objetivo é representar programas e serviços disponibilizados, capacitações iniciadas ou concluídas, inserção laboral e acompanhamento por instituições e profissionais. Essa referência poderá auxiliar pesquisadores e estudantes, bem como equipes dos Escritórios Sociais, serviços públicos e gestores, uma vez que permite discutir o significado dos registros antes de utilizá-los em consultas. O recorte e os potenciais usos seguem nossa proposta~\cite{proposta}.
+
+Ficam fora desta versão a trajetória prisional, a preparação para a liberdade, os encaminhamentos, os atendimentos pontuais, o acesso efetivo aos demais serviços, os familiares e a integração técnica de bases institucionais. A sequência entre conclusão de capacitação e inserção laboral descreve uma ordem de acontecimentos; os exemplos fictícios não fornecem evidência para atribuir causalidade a essa sequência.
+
+\section{Fontes, procedimento e elementos reutilizados}
+As questões de competência orientam a passagem do propósito para a formalização e a avaliação, seguindo as atividades aplicáveis de SABiO~\cite{sabio}.
+
+O art.~3º, II, da Resolução CNJ nº~307/2019 orienta a classe \textit{PessoaEgressa}. O critério combina a passagem pelo sistema penitenciário, inclusive provisória, e a necessidade de atendimento público decorrente dessa experiência~\cite{cnj307}. Já a Lei de Execução Penal distingue, para seus próprios efeitos, o liberado definitivo durante o primeiro ano e o liberado condicional durante o período de prova. A lei também prevê orientação, apoio e colaboração para a obtenção de trabalho~\cite{lep}. Na ORIS-ES, cada consulta mede um ano a partir da saída escolhida. Esse intervalo delimita os fatos observados e preserva a distinção entre a pergunta de pesquisa e o enquadramento jurídico da pessoa.
+
+O Decreto nº~11.843/2023 situa educação, trabalho e assistência na articulação entre políticas públicas e prevê equipes multidisciplinares. O manual do CNJ descreve a composição técnica dos Escritórios Sociais. A SENAPPEN documenta a formação de profissionais desses serviços~\cite{pnape,manual,senappen}. Essas fontes fundamentam a distinção em CQ05 entre a instituição que acompanha a pessoa e o profissional que atua naquele acompanhamento. As datas dos vínculos e das atuações procedem dos exemplos fictícios.
+
+No Espírito Santo, a SEJUS registra tanto a abertura de inscrições quanto a entrega de certificados. A SECTI descreve sua participação na oferta de cursos a pessoas egressas~\cite{sejus,secti}. Essa documentação esclarece por que a oferta de capacitação e a conclusão individual ocupam lugares diferentes em CQ02. Para CQ03 e CQ04, a inserção laboral exige um registro próprio, com data de início. A avaliação do domínio nesta versão é documental, complementada por exemplos sintéticos.
+
+Na etapa conceitual, usamos o modelo reduzido e quatro vistas editáveis no Tonto. A extensão validou o modelo sem erros ou avisos. As vistas temáticas mostram as associações necessárias para responder a cada questão de competência. Nos grafos de instâncias, podemos seguir essas associações a partir de uma pessoa e de uma saída específica.
+
+Na implementação direta, definimos os axiomas em OWL. Por exemplo, a relação de conclusão efetiva da fase concluída especializa a relação de conclusão da participação. Essa escolha preserva o significado do evento quando o grafo registra apenas a relação mais específica.
+
+São reutilizados RDF e RDFS para triplas, hierarquia, domínios e imagens; OWL para classes, restrições e importações; XSD para datas e textos; SHACL para validação do conjunto de dados; DCTERMS e VANN para metadados. O template CEURART organiza o relatório. A documentação local segue as recomendações aplicáveis de Ontology Pub BP, com rótulos legíveis, definições, autoria, licença, versão e descrição da ontologia~\cite{bp,owl}.
+
+\subsection{Requisitos não funcionais e alcance da avaliação}
+Seguindo a distinção de SABiO entre o conteúdo de uma ontologia e seus atributos de qualidade, adotamos quatro requisitos não funcionais~\cite{sabio}.
+\begin{itemize}
+\item RNF01 --- Reprodutibilidade: executar as cinco consultas sobre os mesmos exemplos e obter as respostas registradas. Os testes e as dependências versionadas acompanham o pacote.
+\item RNF02 --- Uso local: resolver as importações OWL por catálogos e dependências incluídos na entrega, sem rede após a instalação das ferramentas. O teste de fechamento confere essa condição.
+\item RNF03 --- Compreensão e rastreabilidade: fornecer rótulos, definições, fontes e mapeamento entre as questões, o modelo e os resultados; os dicionários e o inventário apoiam essa leitura.
+\item RNF04 --- Portabilidade e integridade: entregar caminhos relativos, formatos RDF abertos e manifesto SHA-256, com o relatório CEUR em coluna simples. Disponibilidade pública e desempenho em grande escala permanecem fora da avaliação executada.
+\end{itemize}
+
+Para verificar os requisitos, examinamos a sintaxe do modelo Tonto, a correspondência entre as representações, as restrições SHACL, a consistência em OWL, as consultas e a persistência dos dados. Avaliamos os usos previstos por meio de exemplos fictícios com respostas conhecidas para as questões de competência~\cite{sabio}. A avaliação com profissionais dos Escritórios Sociais e usuários institucionais permanece como trabalho futuro.
+
+\section{Questões de competência e convenções temporais}
+\begin{enumerate}
+\item Quais programas e serviços foram disponibilizados a uma pessoa egressa no primeiro ano após a saída do sistema prisional e por quais instituições?
+\item Quais capacitações uma pessoa egressa iniciou ou concluiu no primeiro ano após a saída do sistema prisional?
+\item Quais pessoas egressas obtiveram emprego formal no primeiro ano após a saída do sistema prisional?
+\item Quais pessoas egressas, no primeiro ano após a saída do sistema prisional, concluíram capacitações e, posteriormente, tiveram inserção laboral?
+\item Quais instituições e profissionais participaram do acompanhamento de uma pessoa egressa no primeiro ano após a saída do sistema prisional?
+\end{enumerate}
+Cada consulta vincula a pessoa à saída selecionada e utiliza o intervalo $\left[S,\,\mathop{\text{aniversário}}\nolimits(S)\right)$. A data inicial pertence à janela, ao passo que o aniversário fica excluído; para uma saída em 29 de fevereiro, adota-se 28 de fevereiro como limite no ano seguinte. Essa convenção permite repetir o teste sem depender da duração fixa de 365 dias.
+
+Os dados representam datas civis, sem horários. Assim, um acontecimento no dia da saída pode integrar a janela, mas não permite ordenar fatos ocorridos naquele mesmo dia. Os fins de períodos são inclusivos e um fim ausente mantém o intervalo aberto. Em CQ04, o início laboral deve ser estritamente posterior à conclusão, ambos dentro da janela; em CQ05, compara-se a interseção dos períodos com a janela escolhida.
+
+\section{Implementação e avaliação da ontologia operacional}
+Criamos a ontologia OWL com classes, hierarquia, propriedades, cardinalidades qualificadas e conjuntos disjuntos. As propriedades incorporam a classe de origem ao identificador, a fim de distinguir, por exemplo, a instituição responsável por disponibilizar um serviço daquela responsável por um acompanhamento. Os rótulos em linguagem natural facilitam a leitura, mantendo os identificadores estáveis para as consultas.
+
+A demonstração contém as instâncias e declara owl:imports para a ontologia ORIS-ES. O catálogo XML resolve essa importação para o arquivo local, e o teste de fechamento registra as importações efetivamente resolvidas sem acesso à rede.
+
+No Protégé, executamos as cinco consultas SPARQL em duas sessões, uma para o perfil OWL direto e outra para o perfil gUFO. Usamos a API do plugin de consultas para comparar as respostas com os resultados esperados em CSV. As dez comparações coincidiram em todas as colunas.
+
+Criamos o dicionário da ontologia com pyLODE, a partir do OWL, e o publicamos no GitHub Pages. Na mesma página, reunimos quatro diagramas conceituais, três grafos de instâncias, as consultas SPARQL e Cypher e os respectivos resultados. A documentação de publicação descreve a distribuição no Pages e as IRIs do namespace w3id.
+
+\subsection{Diferenças de interpretação entre OWL direto e gUFO}
+Na implementação direta, as fases são globalmente disjuntas porque o grafo é interpretado como um retrato do estado atual da participação. A atualização de fase substitui a classificação atual, preservando os eventos de início e conclusão. Acumular classificações antigas e atuais sobre o mesmo indivíduo produziria uma inconsistência nesse perfil. No perfil OWL/gUFO obtido com a extensão Tonto, essa disjunção é omitida, pois o indivíduo pode assumir fases distintas em momentos diferentes. Nos dois perfis, SHACL recebe um retrato dos dados em uma data de referência e verifica uma única fase por participação.
+
+A versão direta possui restrições qualificadas de máximo com domínio e imagem, embora não declare owl:FunctionalProperty. Portanto, a ausência desse tipo de declaração não significa ausência de limites de cardinalidade: sob os domínios e imagens declarados, várias dessas restrições impõem unicidade equivalente. O gUFO exportado torna explícitas 26 propriedades funcionais e acrescenta dependências existenciais dos papéis PessoaEgressa e Instituicao, cuja união de relatores não está representada na implementação direta. Esta última diferença limita as inferências possíveis sobre indivíduos com apenas uma classificação de papel~\cite{owl}.
+
+Nos exemplos estudados, os dois perfis admitem as mesmas instâncias e devolvem as mesmas respostas. As consultas percorrem os fatos declarados e a hierarquia de classes e propriedades. As regras SHACL verificam cada estado do grafo separadamente. Para avaliar as restrições \texttt{const} e \texttt{addOnly} ao longo do tempo, seria preciso comparar estados sucessivos. A correspondência entre os axiomas dos dois perfis é discutida em \path{02-documentacao/perda_de_semantica.md}.
+
+\section{Leitura dos diagramas conceituais}
+O modelo reúne 28 classes, 20 associações e quatro conjuntos de generalização. As Figuras~\ref{fig:trabalho}, \ref{fig:capacitacao} e~\ref{fig:acompanhamento} são projeções nativas do visualizador Tonto, com cores, estereótipos, atributos e anotações de generalização. As multiplicidades iguais a um ficam implícitas conforme a configuração dessas vistas; os dicionários apresentam todos os valores. O diagrama completo acompanha os artefatos em PDF e SVG, permitindo conferir as ligações que cruzam as projeções.
+
+Na Figura~\ref{fig:trabalho}, a saída pertence à pessoa, enquanto a disponibilização reúne pessoa egressa, programa e instituição. A inserção laboral possui instituição promotora e empregador, pois promover a inserção e empregar são funções distintas, embora possam ser exercidas pela mesma organização. Cada inserção pertence a exatamente uma modalidade, formal ou informal. Nos dados fictícios, a modalidade da inserção de Carla é desconhecida. Sob a semântica de mundo aberto de OWL, a partição continua válida e CQ03 exige evidência da modalidade formal.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.58\textheight,keepaspectratio]{diagramas/01-trabalho-servicos.pdf}
+\captionof{figure}{Vista Tonto de saída, disponibilização e inserção laboral. Fonte: modelo homologado e visualização nativa.}\label{fig:trabalho}
+\end{minipage}\par\medskip
+Na Figura~\ref{fig:capacitacao}, a oferta formativa é separada do processo individual de participação. A categoria EventoParticipacaoCapacitacao reúne os eventos concretos de início e conclusão e admite outros marcos. Os eventos preservam a história, enquanto as quatro fases descrevem o estado da participação. Deste modo, uma participação concluída continua permitindo consultar quando foi iniciada. A associação \path{realizaCapacitacao}, que conecta pessoa egressa e participação, é documentada no dicionário e no diagrama completo, pois cruza as projeções temáticas.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.58\textheight,keepaspectratio]{diagramas/02-capacitacao.pdf}
+\captionof{figure}{Vista Tonto de oferta, participação, eventos e fases. Os conjuntos de generalização exibem disjunção e completude quando aplicáveis.}\label{fig:capacitacao}
+\end{minipage}\par\medskip
+A Figura~\ref{fig:acompanhamento} distingue acompanhamento institucional, vínculo com a instituição e atuação de um profissional. A existência de um vínculo não demonstra, isoladamente, atuação em determinado acompanhamento; por isso, CQ05 utiliza a atuação datada. A associação material \path{contaCom} é derivada desse caminho e fica ocultada na projeção configurada para mostrar os relatores, sendo representada por linha tracejada no exemplo de instâncias. O conjunto de atuações profissionais admite sobreposição e outros tipos além dos três apresentados.
+
+\begin{landscape}
+\centering
+\includegraphics[width=\linewidth,height=.88\textwidth,keepaspectratio]{diagramas/03-acompanhamento.pdf}
+\captionof{figure}{Vista Tonto de acompanhamento, vínculo e atuação profissional, incluindo a classificação por TipoProfissional.}\label{fig:acompanhamento}
+\end{landscape}
+\FloatBarrier
+\section{Dicionário de classes}
+Os identificadores abaixo correspondem exatamente ao modelo de referência. Os perfis direto e gUFO compartilham essas definições. Cada verbete informa o estereótipo e, quando aplicável, a classe geral.\par\medskip
+
+\Needspace{4\baselineskip}\noindent\textbf{Pessoa} (kind). Ser humano que mantém sua identidade ao assumir ou deixar papéis sociais.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{PessoaEgressa} (role). Pessoa que, após a experiência prisional, necessita de políticas públicas em decorrência dessa experiência, no recorte definido pela proposta. Ter saído da prisão, isoladamente, não afirma a necessidade de apoio. Especializa Pessoa.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Profissional} (role). Pessoa no exercício de atuação profissional no acompanhamento. Especializa Pessoa.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{TipoProfissional} (type). Tipos de atuação profissional; as instâncias deste tipo são os papéis abaixo. A classificação admite outras atuações e mais de uma atuação por pessoa.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Advogado} (role). Profissional que exerce atuação jurídica no contexto do acompanhamento. Especializa Profissional.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Dentista} (role). Profissional que exerce atuação odontológica no contexto do acompanhamento. Especializa Profissional.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Psicologo} (role). Profissional que exerce atuação psicológica no contexto do acompanhamento. Especializa Profissional.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Organizacao} (kind). Organização identificável que pode exercer os papéis de instituição e empregador.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Instituicao} (role). Organização que oferece programas/serviços ou promove o acompanhamento. Especializa Organizacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Empregador} (role). Organização que emprega uma pessoa em uma inserção laboral. Especializa Organizacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{ProgramaServico} (kind). Programa ou serviço identificável que uma instituição pode disponibilizar à pessoa egressa.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{Capacitacao} (kind). Oferta formativa identificável, como um curso ou uma turma ofertada. Várias pessoas podem participar da mesma capacitação em processos distintos. Os eventos são os marcos da participação; não se confundem com a oferta.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{SaidaSistemaPrisional} (event). Evento de saída de uma pessoa do sistema prisional, cuja data pode delimitar a janela de consulta.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{DisponibilizacaoServico} (relator). Disponibilização de um programa ou serviço a uma pessoa por uma instituição. Disponibilização não implica encaminhamento, participação ou atendimento.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{EventoParticipacaoCapacitacao} (category of events). Marco efetivamente ocorrido na participação de uma pessoa em capacitação. Cada marco constitui um único processo individual.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{InicioCapacitacao} (event). Evento ocorrido que marca o início de uma participação individual em capacitação. Especializa EventoParticipacaoCapacitacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{ConclusaoCapacitacao} (event). Evento ocorrido que marca a conclusão com êxito de uma participação individual em capacitação. Especializa EventoParticipacaoCapacitacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{ParticipacaoCapacitacao} (process). Processo individual de participação em uma única oferta de capacitação. Acumula eventos já ocorridos, com um início e no máximo uma conclusão.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{ParticipacaoIniciada} (phase). Participação iniciada e em andamento, inclusive após uma retomada. Especializa ParticipacaoCapacitacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{ParticipacaoConcluida} (phase). Participação concluída com êxito; requer o evento de conclusão. Especializa ParticipacaoCapacitacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{ParticipacaoInterrompida} (phase). Participação encerrada sem conclusão. Especializa ParticipacaoCapacitacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{ParticipacaoSuspensa} (phase). Participação temporariamente suspensa, passível de retomada. Especializa ParticipacaoCapacitacao.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{InsercaoLaboral} (relator). Vínculo laboral de uma pessoa egressa, promovido por uma instituição. A instituição promotora também pode exercer o papel de empregador.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{InsercaoLaboralFormal} (subkind). Inserção cuja relação de emprego é formal. Especializa InsercaoLaboral.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{InsercaoLaboralInformal} (subkind). Inserção cuja relação de trabalho é informal. Especializa InsercaoLaboral.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{AcompanhamentoInstitucional} (relator). Relação de acompanhamento de uma pessoa egressa por uma instituição.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{VinculoProfissional} (relator). Vínculo de um profissional com uma instituição. Não se presume que todo vínculo seja empregatício: pode haver outras formas.\par\medskip
+\Needspace{4\baselineskip}\noindent\textbf{AtuacaoProfissional} (relator). Atuação de um profissional em um acompanhamento durante determinado período. Permite distinguir quem atuou no primeiro ano de quem ingressou depois.\par\medskip
+\section{Dicionário de associações}
+A notação $A[m] \rightarrow B[n]$ informa a multiplicidade junto à origem e ao destino. Cada verbete traz a classe de origem antes da barra e o nome da associação depois dela. Nas constituições sem nome próprio, a extremidade nomeada identifica a relação, como em \textit{ParticipacaoCapacitacao / inicio}. Essa convenção mantém a ligação com o Tonto e com os identificadores das propriedades operacionais.
+
+\Needspace{5\baselineskip}\noindent\textbf{DisponibilizacaoServico / beneficia}\par
+DisponibilizacaoServico [0..*] $\rightarrow$ PessoaEgressa [1]. Estereótipo mediation. Identifica a pessoa egressa à qual o serviço foi disponibilizado.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{DisponibilizacaoServico / temInstituicaoResponsavel}\par
+DisponibilizacaoServico [0..*] $\rightarrow$ Instituicao [1]. Estereótipo mediation. Identifica a instituição responsável por disponibilizar o programa ou serviço à pessoa egressa.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{DisponibilizacaoServico / disponibiliza}\par
+DisponibilizacaoServico [0..*] $\rightarrow$ ProgramaServico [1]. Estereótipo mediation. Identifica o programa ou serviço disponibilizado nessa relação.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{ParticipacaoCapacitacao / eventos}\par
+ParticipacaoCapacitacao [1] $\rightarrow$ EventoParticipacaoCapacitacao [1..*]. Estereótipo constitution. Relaciona a participação aos eventos já ocorridos que a constituem.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{ParticipacaoCapacitacao / inicio}\par
+ParticipacaoCapacitacao [1] $\rightarrow$ InicioCapacitacao [1]. Estereótipo constitution. Identifica o único evento de início da participação.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{ParticipacaoCapacitacao / conclusao}\par
+ParticipacaoCapacitacao [1] $\rightarrow$ ConclusaoCapacitacao [0..1]. Estereótipo constitution. Identifica o evento de conclusão com êxito, quando existente.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{ParticipacaoCapacitacao / correspondeA}\par
+ParticipacaoCapacitacao [0..*] $\rightarrow$ Capacitacao [1]. Estereótipo association. Identifica a oferta de capacitação à qual a participação individual corresponde.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{ParticipacaoConcluida / conclusaoEfetiva}\par
+ParticipacaoConcluida [1] $\rightarrow$ ConclusaoCapacitacao [1]. Estereótipo constitution. Identifica a conclusão exigida pela fase concluída e também pertencente ao histórico do processo.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{InsercaoLaboral / envolveTrabalhador}\par
+InsercaoLaboral [0..*] $\rightarrow$ PessoaEgressa [1]. Estereótipo mediation. Identifica a pessoa egressa que participa do vínculo laboral.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{InsercaoLaboral / temInstituicaoPromotora}\par
+InsercaoLaboral [0..*] $\rightarrow$ Instituicao [1]. Estereótipo mediation. Identifica a instituição que promoveu a inserção laboral.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{InsercaoLaboral / envolveEmpregador}\par
+InsercaoLaboral [1..*] $\rightarrow$ Empregador [1..*]. Estereótipo mediation. Identifica uma ou mais organizações empregadoras na inserção laboral.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{AcompanhamentoInstitucional / acompanha}\par
+AcompanhamentoInstitucional [0..*] $\rightarrow$ PessoaEgressa [1]. Estereótipo mediation. Identifica a pessoa egressa acompanhada pela instituição.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{AcompanhamentoInstitucional / temInstituicaoResponsavel}\par
+AcompanhamentoInstitucional [0..*] $\rightarrow$ Instituicao [1]. Estereótipo mediation. Identifica a instituição responsável pelo acompanhamento institucional da pessoa egressa.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{VinculoProfissional / vinculaInstituicao}\par
+VinculoProfissional [0..*] $\rightarrow$ Instituicao [1]. Estereótipo mediation. Identifica a instituição do vínculo profissional.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{VinculoProfissional / vinculaProfissional}\par
+VinculoProfissional [1..*] $\rightarrow$ Profissional [1]. Estereótipo mediation. Identifica o profissional vinculado à instituição.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{AtuacaoProfissional / integraAcompanhamento}\par
+AtuacaoProfissional [1..*] $\rightarrow$ AcompanhamentoInstitucional [1]. Estereótipo mediation. Identifica o acompanhamento no qual a atuação profissional ocorre.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{AtuacaoProfissional / envolveProfissional}\par
+AtuacaoProfissional [1..*] $\rightarrow$ Profissional [1]. Estereótipo mediation. Identifica o profissional que exerce a atuação datada.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{Pessoa / saiuEm}\par
+Pessoa [1] $\rightarrow$ SaidaSistemaPrisional [0..*]. Estereótipo participation. Associa a pessoa a cada saída prisional que integra sua história.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{PessoaEgressa / realizaCapacitacao}\par
+PessoaEgressa [1] $\rightarrow$ ParticipacaoCapacitacao [0..*]. Estereótipo participation. Relaciona a pessoa egressa ao processo individual de participação na capacitação.\par\medskip
+\Needspace{5\baselineskip}\noindent\textbf{AcompanhamentoInstitucional / contaCom}\par
+AcompanhamentoInstitucional [1..*] $\rightarrow$ Profissional [1..*]. Estereótipo material. Relaciona acompanhamento e profissional por uma atuação profissional existente.\par\medskip
+\section{Atributos e conjuntos de generalização}
+Organizacao.nome, ProgramaServico.nome e Capacitacao.nome admitem um ou mais valores textuais, correspondendo respectivamente ao nome da organização, do programa ou serviço e da oferta formativa. Há três classes com estereótipo event: SaidaSistemaPrisional, InicioCapacitacao e ConclusaoCapacitacao. A data ocorreuEm, obrigatória e fixa, é declarada em SaidaSistemaPrisional e na categoria EventoParticipacaoCapacitacao, sendo herdada por InicioCapacitacao e ConclusaoCapacitacao; os cinco relatores possuem dataInicio obrigatória e dataFim opcional. As datas da participação são obtidas pelos seus eventos constitutivos, evitando substituir o histórico por uma única data de estado.
+
+AtuacoesProfissionais possui Profissional como geral e TipoProfissional como categorizador, com cobertura aberta e sobreposição permitida. MarcosParticipacao distingue início e conclusão, com disjunção e cobertura aberta. FasesParticipacaoCapacitacao reúne as quatro fases em uma partição completa e disjunta no estado considerado. ModalidadesInsercaoLaboral divide as inserções em duas modalidades disjuntas que cobrem todo o recorte, formal e informal.
+
+\section{Exemplos gráficos de instanciação}
+Todos os nomes e acontecimentos são fictícios. Cada caixa apresenta \textit{identificador : Classe} e, quando necessário, os atributos de data ou nome; datas não aparecem como indivíduos independentes. A Figura~\ref{fig:exservico} mostra por que a disponibilização precisa ligar a pessoa, a instituição e o programa, enquanto o evento de saída fornece a referência para decidir se a data pertence à janela.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{diagramas/04-instancias-servico.pdf}
+\captionof{figure}{Instanciação fictícia de disponibilização para Ana no dia da saída. As setas representam associações entre indivíduos.}\label{fig:exservico}
+\end{minipage}\par\medskip
+
+A Figura~\ref{fig:excap} relaciona os eventos da participação de Ana à sua inserção laboral. Os rótulos inicio e conclusao são os nomes de extremidade usados no Tonto; no RDF, correspondem às propriedades qualificadas por classe. A conclusão ocorre em junho e o trabalho começa em julho, satisfazendo a posterioridade estrita de CQ04. Uma conclusão e um início laboral no mesmo dia não permitem afirmar essa ordem.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.42\textheight,keepaspectratio]{diagramas/05-instancias-capacitacao.pdf}
+\captionof{figure}{Instanciação fictícia de capacitação e inserção laboral posterior. As datas ficam nos atributos dos eventos e da relação laboral.}\label{fig:excap}
+\end{minipage}\par\medskip
+
+A Figura~\ref{fig:exacomp} apresenta o acompanhamento de Ana a partir de 29/02/2024, data de sua primeira saída, e a atuação da psicóloga até 01/08/2024. O conjunto de exemplos também inclui o dentista entre 02/08 e 31/08/2024 e o advogado a partir de 01/03/2025. Este último fica fora da primeira janela, mas participa da segunda porque seu período permanece aberto. Assim, a interseção à esquerda continua sendo testada na segunda saída, sem representar preparação para a liberdade antes da primeira.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.40\textheight,keepaspectratio]{diagramas/06-instancias-acompanhamento.pdf}
+\captionof{figure}{Instanciação fictícia de acompanhamento e atuação. A linha tracejada representa contaCom, derivada do caminho pela atuação profissional.}\label{fig:exacomp}
+\end{minipage}\par\medskip
+\FloatBarrier
+\section{Consultas SPARQL e resultados demonstrados}
+As cinco consultas completas estão no Apêndice~\ref{sec:consultas} e no arquivo \mbox{\texttt{consultas\_sparql.rq}} da pasta \texttt{03-consultas}. O bloco VALUES seleciona quatro pares de pessoa e saída, e cada consulta confirma a associação entre ambos antes de calcular a janela. As Tabelas~\ref{tab:cq1} a~\ref{tab:cq5} apresentam uma projeção legível de todas as linhas retornadas; os arquivos CSV e JSON conservam todas as variáveis e URIs completas.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+{\centering\small
+\captionof{table}{CQ01: 2 linhas retornadas. Identificadores abreviados do namespace de exemplos.}\label{tab:cq1}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Saída & Disponibilização & Programa & Instituição & Data \\ \midrule
+saida-ana & disp-ana & servico & instituicao & 2024-02-29 \\
+saida-ana-2 & disp-ana-2 & servico & instituicao & 2025-06-01 \\
+\bottomrule
+\end{tabularx}
+}
+\par\medskip\noindent A disponibilização no dia da saída de Ana é incluída, enquanto a registrada em 28/02/2025 é excluída da primeira janela. A linha da segunda saída permanece distinta, embora se refira à mesma pessoa e ao mesmo programa.
+\end{minipage}\par\medskip
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+{\centering\small
+\captionof{table}{CQ02: 7 linhas retornadas. Identificadores abreviados do namespace de exemplos.}\label{tab:cq2}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Saída & Participação & Marco & Data \\ \midrule
+saida-ana & part-ana & conclusao & 2024-06-10 \\
+saida-ana & part-ana & inicio & 2024-03-10 \\
+saida-ana-2 & part-ana-2 & inicio & 2025-06-02 \\
+saida-bruno & part-bruno & conclusao & 2024-05-01 \\
+saida-bruno & part-bruno & inicio & 2024-02-01 \\
+saida-bruno & part-interrompida & inicio & 2024-07-01 \\
+saida-carla & part-carla & inicio & 2024-03-20 \\
+\bottomrule
+\end{tabularx}
+}
+\par\medskip\noindent CQ02 retorna início e conclusão da participação já concluída, pois percorre eventos em vez de usar apenas a fase atual. Também recupera os inícios das participações suspensa e interrompida; a ausência de conclusão nesses casos não elimina o evento de início.
+\end{minipage}\par\medskip
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+{\centering\small
+\captionof{table}{CQ03: 1 linha retornada. Identificadores abreviados do namespace de exemplos.}\label{tab:cq3}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Saída & Inserção & Empregador & Data \\ \midrule
+saida-ana & trab-ana & empresa & 2024-07-01 \\
+\bottomrule
+\end{tabularx}
+}
+\par\medskip\noindent Somente a inserção formal de Ana satisfaz CQ03. O trabalho informal de Bruno e a modalidade não informada de Carla não fornecem a classificação exigida, e o trabalho registrado exatamente no aniversário de Ana fica fora da janela.
+\end{minipage}\par\medskip
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+{\centering\small
+\captionof{table}{CQ04: 1 linha retornada. Identificadores abreviados do namespace de exemplos.}\label{tab:cq4}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Saída & Participação & Conclusão & Início laboral \\ \midrule
+saida-ana & part-ana & 2024-06-10 & 2024-07-01 \\
+\bottomrule
+\end{tabularx}
+}
+\par\medskip\noindent A única sequência selecionada é a participação de Ana, concluída em 10/06/2024, seguida pela inserção trab-ana em 01/07/2024. Bruno não aparece porque conclusão e início laboral ocorrem no mesmo dia.
+\end{minipage}\par\medskip
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+{\centering\small
+\captionof{table}{CQ05: 3 linhas retornadas. Identificadores abreviados do namespace de exemplos.}\label{tab:cq5}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Saída & Profissional & Início & Fim \\ \midrule
+saida-ana & dentista & 2024-08-02 & 2024-08-31 \\
+saida-ana & psicologa & 2024-02-29 & 2024-08-01 \\
+saida-ana-2 & advogado & 2025-03-01 & aberto \\
+\bottomrule
+\end{tabularx}
+}
+\par\medskip\noindent Psicóloga e dentista aparecem na primeira saída; o advogado aparece na segunda. Todos estão ligados ao acompanhamento acomp-ana e à instituição instituicao. O fim ausente do advogado representa um período aberto, e não uma data estimada.
+\end{minipage}\par\medskip
+
+\FloatBarrier
+Cada perfil passou em 28 verificações. Além das quantidades de respostas e dos limites temporais, os testes exercitam tipos implícitos pelas propriedades, subclasses de emprego formal e relações profissionais sem atuação correspondente. Três verificações examinam a conclusão de Ana. Em uma cópia dos dados, conserva-se a relação específica da participação concluída e retira-se a declaração redundante da relação geral. O grafo continua válido em SHACL. CQ02 recupera o início e a conclusão do curso, e CQ04 recupera o emprego iniciado em 1º de julho após a conclusão de 10 de junho. As consultas percorrem a hierarquia de subpropriedades declarada na ontologia, e a projeção distinta evita contar o mesmo resultado duas vezes.
+
+Com HermiT, verificamos a consistência estrutural e a satisfatibilidade das classes. Na etapa de raciocínio, abstraímos os tipos de dados que o motor não interpreta, entre eles \texttt{xsd:date}. Verificamos os valores das datas com SHACL e sua ordem nas consultas SPARQL.
+
+\subsection{Exportação gUFO e persistência em Fuseki}
+Validamos o modelo com a extensão Tonto, sem diagnósticos. Ao exportar o perfil complementar OWL/gUFO com a extensão, recebemos seis mensagens informativas. Quatro registram a ausência de uma classificação de rigidez para tipos de evento. As outras duas registram a omissão da disjunção entre fases assumidas em momentos distintos e de um limite superior que só vale em determinado momento. O catálogo local permite abrir a demonstração com suas dependências. As cinco consultas sobre os mesmos exemplos produziram as mesmas respostas nos dois perfis.
+
+No protótipo em Apache Jena Fuseki, criamos, a partir de dez tabelas CSV de exemplos fictícios, um grafo de 141 triplas, isomorfo ao exemplo em Turtle. Com a ontologia direta, o conjunto armazenado em TDB2 totalizou 949 triplas. Uma segunda carga e o reinício do servidor preservaram o grafo e as cinco respostas. Em uma base de teste, a retirada da declaração genérica de conclusão de Ana reduziu o total a 948 triplas e preservou a resposta a cada questão. Os scripts, as respostas completas e os registros dessas verificações acompanham o relatório.
+
+\subsection{Projeção complementar em Neo4j}
+Criamos a implementação em Neo4j Community a partir dos mesmos dez CSVs, validados em SHACL antes da carga. A projeção contém 40 nós e 68 relações. Cada indivíduo preserva sua IRI; relatores permanecem como nós e datas usam o tipo nativo do banco. Na preparação dos dados, materializamos superclasses, superpropriedades, domínios e imagens selecionados de RDFS. Essa projeção não implementa o raciocínio OWL nem as restrições SHACL dentro do Neo4j.
+
+As cinco consultas Cypher reproduziram os valores de todas as colunas das respostas SPARQL. Entre as trinta verificações, testamos a recarga sem duplicação e a persistência após o reinício. Também examinamos saídas em 29 de fevereiro, conclusões registradas pela subpropriedade específica, empregos formais identificados por subclasse e acompanhamentos sem atuação profissional. Os scripts e as instruções de exploração estão em \path{04-implementacoes/neo4j/}.
+
+\subsection{Exploração complementar no Gephi}
+Usamos o Gephi Toolkit para explorar visualmente os mesmos 40 indivíduos e 68 relações dirigidas. O projeto nativo, os arquivos GEXF e a imagem SVG acompanham a entrega em \path{04-implementacoes/gephi/}. A disposição ForceAtlas2 e as cores organizam os exemplos; os relatores continuam como nós e propriedades paralelas são conservadas.
+
+Em nove verificações, importamos e reabrimos o projeto do Gephi para conferir os atributos, as relações, os graus dos nós e a disposição do grafo. A imagem exportada mostra um único componente fracamente conexo. As datas aparecem como atributos de texto no formato ISO. Para consultar intervalos e a ordem dos acontecimentos, usamos SPARQL e Cypher.
+
+\subsection{Importação complementar de uma base SQLite}
+Para testar a importação a partir de tabelas relacionais, construímos uma base SQLite com 231 registros distribuídos em dez tabelas. As trajetórias das 21 pessoas egressas são fictícias. Usamos primeiros nomes do Portal da Transparência de um órgão público para identificar os personagens nos exemplos. Convertemos os registros em 1.029 triplas de instâncias, que validamos com SHACL e carregamos no Fuseki/TDB2. Depois de repetir a carga e reiniciar o servidor, recuperamos o mesmo grafo e as mesmas respostas às cinco consultas SPARQL. A base, o importador e os resultados estão em \path{08-base/}.
+
+\section{Limites e considerações finais}
+O conjunto fictício permite verificar caminhos, cardinalidades e critérios de seleção, mas não estima a qualidade de registros reais nem comprova a adequação de todas as definições à rotina institucional. A continuidade do trabalho depende da revisão dos conceitos por profissionais do domínio, com registro das observações e atualização dos requisitos quando houver evidência para isso.
+
+O papel de pessoa egressa é assumido nos exemplos; o recorte reduzido não possui datas próprias para o início e o fim desse papel. Também se adota um único vínculo que cobre integralmente cada atuação profissional. Uma sequência de vínculos sucessivos exigiria examinar a união de intervalos, hipótese que não foi necessária para os casos apresentados. Essas condições delimitam o uso dos resultados e devem acompanhar qualquer reutilização dos exemplos.
+
+A modelagem conceitual e a implementação operacional permitem seguir a mesma cadeia de evidências da saída de referência à resposta da consulta. A documentação permite localizar a origem dos conceitos, compreender as escolhas de implementação e reproduzir a avaliação correspondente, preservando o recorte que tornou o projeto viável.
+
+\par\medskip
+\begingroup
+\small\raggedright\urlstyle{same}
+% Mantém https:// unido; permite quebra em pontos e hífens do endereço.
+\def\UrlBigBreaks{}
+\appto\UrlOrds{\do\:\do\/}
+\def\UrlBreaks{\do\.\do\-\do\_\do\?\do\&\do\=}
+% Evita uma ultima referencia isolada na pagina seguinte.
+\enlargethispage{\baselineskip}
+\bibliography{../referencias}
+\endgroup
+\clearpage\appendix
+\section{Consultas completas}\label{sec:consultas}
+Cada bloco começa com o identificador da questão e inclui seus prefixos e pares de referência. O apêndice reproduz a coleção utilizada pelo protótipo local e pelo servidor Fuseki.
+\lstinputlisting{../../03-consultas/consultas_sparql.rq}
+\end{document}

@@ -1,0 +1,8 @@
+pessoa,saida,participacao,capacitacao,marco,data
+https://example.org/oris-es/dados/ana,https://example.org/oris-es/dados/saida-ana,https://example.org/oris-es/dados/part-ana,https://example.org/oris-es/dados/curso,conclusao,2024-06-10
+https://example.org/oris-es/dados/ana,https://example.org/oris-es/dados/saida-ana,https://example.org/oris-es/dados/part-ana,https://example.org/oris-es/dados/curso,inicio,2024-03-10
+https://example.org/oris-es/dados/ana,https://example.org/oris-es/dados/saida-ana-2,https://example.org/oris-es/dados/part-ana-2,https://example.org/oris-es/dados/curso,inicio,2025-06-02
+https://example.org/oris-es/dados/bruno,https://example.org/oris-es/dados/saida-bruno,https://example.org/oris-es/dados/part-bruno,https://example.org/oris-es/dados/curso,conclusao,2024-05-01
+https://example.org/oris-es/dados/bruno,https://example.org/oris-es/dados/saida-bruno,https://example.org/oris-es/dados/part-bruno,https://example.org/oris-es/dados/curso,inicio,2024-02-01
+https://example.org/oris-es/dados/bruno,https://example.org/oris-es/dados/saida-bruno,https://example.org/oris-es/dados/part-interrompida,https://example.org/oris-es/dados/curso,inicio,2024-07-01
+https://example.org/oris-es/dados/carla,https://example.org/oris-es/dados/saida-carla,https://example.org/oris-es/dados/part-carla,https://example.org/oris-es/dados/curso,inicio,2024-03-20

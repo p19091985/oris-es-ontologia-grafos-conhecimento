@@ -1,0 +1,143 @@
+{
+  "importacoes": [
+    "OntologyID(OntologyIRI(<https://example.org/oris-es/demonstracao>) VersionIRI(<null>))",
+    "OntologyID(OntologyIRI(<https://w3id.org/oris-es>) VersionIRI(<https://w3id.org/oris-es/1.1.0-direta>))"
+  ],
+  "bundles": [
+    "org.protege.common 5.6.9",
+    "org.protege.editor.core.application 5.6.9",
+    "org.protege.editor.owl 5.6.9",
+    "org.protege.owl.rdf 3.0.1",
+    "org.protege.ontograf 2.0.3",
+    "org.protege.editor.owl.rdf 3.0.0"
+  ],
+  "resultados": {
+    "CQ01": [
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana",
+        "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+        "programa": "https://example.org/oris-es/dados/servico",
+        "instituicao": "https://example.org/oris-es/dados/instituicao",
+        "data": "2024-02-29"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana-2",
+        "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+        "programa": "https://example.org/oris-es/dados/servico",
+        "instituicao": "https://example.org/oris-es/dados/instituicao",
+        "data": "2025-06-01"
+      }
+    ],
+    "CQ02": [
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana",
+        "participacao": "https://example.org/oris-es/dados/part-ana",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "marco": "conclusao",
+        "data": "2024-06-10"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana",
+        "participacao": "https://example.org/oris-es/dados/part-ana",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "marco": "inicio",
+        "data": "2024-03-10"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana-2",
+        "participacao": "https://example.org/oris-es/dados/part-ana-2",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "marco": "inicio",
+        "data": "2025-06-02"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/bruno",
+        "saida": "https://example.org/oris-es/dados/saida-bruno",
+        "participacao": "https://example.org/oris-es/dados/part-bruno",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "marco": "conclusao",
+        "data": "2024-05-01"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/bruno",
+        "saida": "https://example.org/oris-es/dados/saida-bruno",
+        "participacao": "https://example.org/oris-es/dados/part-bruno",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "marco": "inicio",
+        "data": "2024-02-01"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/bruno",
+        "saida": "https://example.org/oris-es/dados/saida-bruno",
+        "participacao": "https://example.org/oris-es/dados/part-interrompida",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "marco": "inicio",
+        "data": "2024-07-01"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/carla",
+        "saida": "https://example.org/oris-es/dados/saida-carla",
+        "participacao": "https://example.org/oris-es/dados/part-carla",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "marco": "inicio",
+        "data": "2024-03-20"
+      }
+    ],
+    "CQ03": [
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana",
+        "insercao": "https://example.org/oris-es/dados/trab-ana",
+        "empregador": "https://example.org/oris-es/dados/empresa",
+        "data": "2024-07-01"
+      }
+    ],
+    "CQ04": [
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana",
+        "participacao": "https://example.org/oris-es/dados/part-ana",
+        "capacitacao": "https://example.org/oris-es/dados/curso",
+        "conclusao": "2024-06-10",
+        "insercao": "https://example.org/oris-es/dados/trab-ana",
+        "inicioLaboral": "2024-07-01"
+      }
+    ],
+    "CQ05": [
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana",
+        "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+        "instituicao": "https://example.org/oris-es/dados/instituicao",
+        "profissional": "https://example.org/oris-es/dados/dentista",
+        "atuacao": "https://example.org/oris-es/dados/atuacao-dentista",
+        "inicioAtuacao": "2024-08-02",
+        "fimAtuacao": "2024-08-31"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana",
+        "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+        "instituicao": "https://example.org/oris-es/dados/instituicao",
+        "profissional": "https://example.org/oris-es/dados/psicologa",
+        "atuacao": "https://example.org/oris-es/dados/atuacao-psicologa",
+        "inicioAtuacao": "2024-02-29",
+        "fimAtuacao": "2024-08-01"
+      },
+      {
+        "pessoa": "https://example.org/oris-es/dados/ana",
+        "saida": "https://example.org/oris-es/dados/saida-ana-2",
+        "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+        "instituicao": "https://example.org/oris-es/dados/instituicao",
+        "profissional": "https://example.org/oris-es/dados/advogado",
+        "atuacao": "https://example.org/oris-es/dados/atuacao-advogado",
+        "inicioAtuacao": "2025-03-01"
+      }
+    ]
+  }
+}

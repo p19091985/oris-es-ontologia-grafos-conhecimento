@@ -1,0 +1,27 @@
+PREFIX oris: <https://w3id.org/oris-es#>
+PREFIX ex: <https://example.org/oris-es/dados/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?pessoa ?saida ?participacao ?capacitacao
+       ?conclusao ?insercao ?inicioLaboral
+WHERE {
+  VALUES (?pessoa ?saida) { (ex:ana ex:saida-ana) }
+  ?pessoa oris:Pessoa.saiuEm ?saida .
+  ?saida oris:SaidaSistemaPrisional.ocorreuEm ?inicioJanela .
+  BIND(IF(MONTH(?inicioJanela) = 2 && DAY(?inicioJanela) = 29,
+    "02-28", SUBSTR(STR(?inicioJanela), 6, 5)) AS ?mesDia)
+  BIND(STRDT(CONCAT(STR(YEAR(?inicioJanela) + 1), "-", ?mesDia),
+             xsd:date) AS ?fimJanela)
+  ?pessoa oris:PessoaEgressa.realizaCapacitacao ?participacao .
+  ?participacao oris:ParticipacaoCapacitacao.correspondeA ?capacitacao ;
+    ?relConclusao ?evento .
+  ?relConclusao rdfs:subPropertyOf*
+      oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao .
+  ?evento oris:EventoParticipacaoCapacitacao.ocorreuEm ?conclusao .
+  ?insercao oris:InsercaoLaboral.envolveTrabalhador ?pessoa ;
+    oris:InsercaoLaboral.dataInicio ?inicioLaboral .
+  FILTER(?conclusao >= ?inicioJanela && ?conclusao < ?fimJanela)
+  FILTER(?inicioLaboral > ?conclusao && ?inicioLaboral < ?fimJanela)
+}
+ORDER BY ?pessoa ?saida ?participacao ?capacitacao
+       ?conclusao ?insercao ?inicioLaboral

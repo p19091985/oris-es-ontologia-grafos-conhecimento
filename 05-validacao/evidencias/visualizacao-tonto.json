@@ -1,0 +1,44 @@
+{
+  "visualizador": "Motor de exportação SVG do Tonto Visualizer 0.3.6",
+  "sha256_modelo": "a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef",
+  "layout": {
+    "caixas_posicionadas": 28,
+    "classes_sem_posicao": 0,
+    "posicoes_sem_classe": 0
+  },
+  "vistas": [
+    {
+      "arquivo": "oris_es.acompanhamento-e-profissionais.tontoview",
+      "classes": 12,
+      "ligacoes": 15,
+      "classes_sem_posicao": 0,
+      "posicoes_sem_classe": 0,
+      "svg": "02-documentacao/relatorio/diagramas/03-acompanhamento.svg"
+    },
+    {
+      "arquivo": "oris_es.capacitacao.tontoview",
+      "classes": 9,
+      "ligacoes": 11,
+      "classes_sem_posicao": 0,
+      "posicoes_sem_classe": 0,
+      "svg": "02-documentacao/relatorio/diagramas/02-capacitacao.svg"
+    },
+    {
+      "arquivo": "oris_es.tontoview",
+      "classes": 28,
+      "ligacoes": 37,
+      "classes_sem_posicao": 0,
+      "posicoes_sem_classe": 0,
+      "svg": "02-documentacao/relatorio/diagramas/modelo-completo.svg"
+    },
+    {
+      "arquivo": "oris_es.trabalho-e-servicos.tontoview",
+      "classes": 11,
+      "ligacoes": 12,
+      "classes_sem_posicao": 0,
+      "posicoes_sem_classe": 0,
+      "svg": "02-documentacao/relatorio/diagramas/01-trabalho-servicos.svg"
+    }
+  ],
+  "origem": "Quatro vistas homologadas, processadas com o modelo isolado. Conferência dos identificadores, posições e ligações antes da exportação."
+}

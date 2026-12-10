@@ -1,0 +1,1314 @@
+@prefix ex: <https://example.org/oris-es/dados/> .
+@prefix oris: <https://w3id.org/oris-es#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:disponibilizacao-0001 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0001 ;
+    oris:DisponibilizacaoServico.dataInicio "2024-02-29"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g01-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g01-instituicao .
+
+ex:disponibilizacao-0002 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0001 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-06-01"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g01-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g01-instituicao .
+
+ex:disponibilizacao-0003 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0001 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-02-28"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g01-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g01-instituicao .
+
+ex:disponibilizacao-0004 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0004 ;
+    oris:DisponibilizacaoServico.dataInicio "2024-02-29"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g02-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g02-instituicao .
+
+ex:disponibilizacao-0005 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0004 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-06-01"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g02-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g02-instituicao .
+
+ex:disponibilizacao-0006 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0004 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-02-28"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g02-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g02-instituicao .
+
+ex:disponibilizacao-0007 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0007 ;
+    oris:DisponibilizacaoServico.dataInicio "2024-02-29"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g03-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g03-instituicao .
+
+ex:disponibilizacao-0008 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0007 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-06-01"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g03-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g03-instituicao .
+
+ex:disponibilizacao-0009 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0007 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-02-28"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g03-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g03-instituicao .
+
+ex:disponibilizacao-0010 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0010 ;
+    oris:DisponibilizacaoServico.dataInicio "2024-02-29"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g04-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g04-instituicao .
+
+ex:disponibilizacao-0011 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0010 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-06-01"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g04-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g04-instituicao .
+
+ex:disponibilizacao-0012 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0010 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-02-28"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g04-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g04-instituicao .
+
+ex:disponibilizacao-0013 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0013 ;
+    oris:DisponibilizacaoServico.dataInicio "2024-02-29"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g05-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g05-instituicao .
+
+ex:disponibilizacao-0014 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0013 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-06-01"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g05-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g05-instituicao .
+
+ex:disponibilizacao-0015 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0013 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-02-28"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g05-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g05-instituicao .
+
+ex:disponibilizacao-0016 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0016 ;
+    oris:DisponibilizacaoServico.dataInicio "2024-02-29"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g06-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g06-instituicao .
+
+ex:disponibilizacao-0017 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0016 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-06-01"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g06-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g06-instituicao .
+
+ex:disponibilizacao-0018 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0016 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-02-28"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g06-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g06-instituicao .
+
+ex:disponibilizacao-0019 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0019 ;
+    oris:DisponibilizacaoServico.dataInicio "2024-02-29"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g07-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g07-instituicao .
+
+ex:disponibilizacao-0020 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0019 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-06-01"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g07-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g07-instituicao .
+
+ex:disponibilizacao-0021 a oris:DisponibilizacaoServico ;
+    oris:DisponibilizacaoServico.beneficia ex:pessoa-ficticia-0019 ;
+    oris:DisponibilizacaoServico.dataInicio "2025-02-28"^^xsd:date ;
+    oris:DisponibilizacaoServico.disponibiliza ex:g07-servico ;
+    oris:DisponibilizacaoServico.temInstituicaoResponsavel ex:g07-instituicao .
+
+ex:g01-atuacao-advogado a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g01-advogado ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0001 .
+
+ex:g01-atuacao-dentista a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g01-dentista ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0001 .
+
+ex:g01-atuacao-psicologa a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g01-psicologa ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0001 .
+
+ex:g01-vinc-advogado a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g01-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g01-advogado .
+
+ex:g01-vinc-dentista a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g01-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g01-dentista .
+
+ex:g01-vinc-psicologa a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g01-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g01-psicologa .
+
+ex:g02-atuacao-advogado a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g02-advogado ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0002 .
+
+ex:g02-atuacao-dentista a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g02-dentista ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0002 .
+
+ex:g02-atuacao-psicologa a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g02-psicologa ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0002 .
+
+ex:g02-vinc-advogado a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g02-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g02-advogado .
+
+ex:g02-vinc-dentista a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g02-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g02-dentista .
+
+ex:g02-vinc-psicologa a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g02-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g02-psicologa .
+
+ex:g03-atuacao-advogado a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g03-advogado ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0003 .
+
+ex:g03-atuacao-dentista a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g03-dentista ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0003 .
+
+ex:g03-atuacao-psicologa a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g03-psicologa ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0003 .
+
+ex:g03-vinc-advogado a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g03-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g03-advogado .
+
+ex:g03-vinc-dentista a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g03-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g03-dentista .
+
+ex:g03-vinc-psicologa a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g03-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g03-psicologa .
+
+ex:g04-atuacao-advogado a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g04-advogado ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0004 .
+
+ex:g04-atuacao-dentista a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g04-dentista ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0004 .
+
+ex:g04-atuacao-psicologa a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g04-psicologa ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0004 .
+
+ex:g04-vinc-advogado a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g04-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g04-advogado .
+
+ex:g04-vinc-dentista a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g04-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g04-dentista .
+
+ex:g04-vinc-psicologa a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g04-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g04-psicologa .
+
+ex:g05-atuacao-advogado a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g05-advogado ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0005 .
+
+ex:g05-atuacao-dentista a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g05-dentista ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0005 .
+
+ex:g05-atuacao-psicologa a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g05-psicologa ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0005 .
+
+ex:g05-vinc-advogado a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g05-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g05-advogado .
+
+ex:g05-vinc-dentista a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g05-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g05-dentista .
+
+ex:g05-vinc-psicologa a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g05-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g05-psicologa .
+
+ex:g06-atuacao-advogado a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g06-advogado ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0006 .
+
+ex:g06-atuacao-dentista a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g06-dentista ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0006 .
+
+ex:g06-atuacao-psicologa a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g06-psicologa ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0006 .
+
+ex:g06-vinc-advogado a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g06-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g06-advogado .
+
+ex:g06-vinc-dentista a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g06-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g06-dentista .
+
+ex:g06-vinc-psicologa a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g06-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g06-psicologa .
+
+ex:g07-atuacao-advogado a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g07-advogado ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0007 .
+
+ex:g07-atuacao-dentista a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g07-dentista ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0007 .
+
+ex:g07-atuacao-psicologa a oris:AtuacaoProfissional ;
+    oris:AtuacaoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:AtuacaoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AtuacaoProfissional.envolveProfissional ex:g07-psicologa ;
+    oris:AtuacaoProfissional.integraAcompanhamento ex:acompanhamento-0007 .
+
+ex:g07-vinc-advogado a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataInicio "2025-03-01"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g07-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g07-advogado .
+
+ex:g07-vinc-dentista a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-31"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-08-02"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g07-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g07-dentista .
+
+ex:g07-vinc-psicologa a oris:VinculoProfissional ;
+    oris:VinculoProfissional.dataFim "2024-08-01"^^xsd:date ;
+    oris:VinculoProfissional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:VinculoProfissional.vinculaInstituicao ex:g07-instituicao ;
+    oris:VinculoProfissional.vinculaProfissional ex:g07-psicologa .
+
+ex:insercao-0001 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2024-07-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g01-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0001 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g01-instituicao .
+
+ex:insercao-0002 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2025-02-28"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g01-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0001 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g01-instituicao .
+
+ex:insercao-0003 a oris:InsercaoLaboralInformal ;
+    oris:InsercaoLaboral.dataInicio "2024-05-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g01-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0002 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g01-instituicao .
+
+ex:insercao-0004 a oris:InsercaoLaboral ;
+    oris:InsercaoLaboral.dataInicio "2024-04-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g01-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0003 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g01-instituicao .
+
+ex:insercao-0005 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2024-07-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g02-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0004 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g02-instituicao .
+
+ex:insercao-0006 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2025-02-28"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g02-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0004 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g02-instituicao .
+
+ex:insercao-0007 a oris:InsercaoLaboralInformal ;
+    oris:InsercaoLaboral.dataInicio "2024-05-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g02-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0005 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g02-instituicao .
+
+ex:insercao-0008 a oris:InsercaoLaboral ;
+    oris:InsercaoLaboral.dataInicio "2024-04-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g02-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0006 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g02-instituicao .
+
+ex:insercao-0009 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2024-07-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g03-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0007 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g03-instituicao .
+
+ex:insercao-0010 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2025-02-28"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g03-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0007 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g03-instituicao .
+
+ex:insercao-0011 a oris:InsercaoLaboralInformal ;
+    oris:InsercaoLaboral.dataInicio "2024-05-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g03-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0008 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g03-instituicao .
+
+ex:insercao-0012 a oris:InsercaoLaboral ;
+    oris:InsercaoLaboral.dataInicio "2024-04-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g03-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0009 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g03-instituicao .
+
+ex:insercao-0013 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2024-07-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g04-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0010 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g04-instituicao .
+
+ex:insercao-0014 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2025-02-28"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g04-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0010 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g04-instituicao .
+
+ex:insercao-0015 a oris:InsercaoLaboralInformal ;
+    oris:InsercaoLaboral.dataInicio "2024-05-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g04-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0011 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g04-instituicao .
+
+ex:insercao-0016 a oris:InsercaoLaboral ;
+    oris:InsercaoLaboral.dataInicio "2024-04-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g04-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0012 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g04-instituicao .
+
+ex:insercao-0017 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2024-07-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g05-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0013 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g05-instituicao .
+
+ex:insercao-0018 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2025-02-28"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g05-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0013 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g05-instituicao .
+
+ex:insercao-0019 a oris:InsercaoLaboralInformal ;
+    oris:InsercaoLaboral.dataInicio "2024-05-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g05-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0014 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g05-instituicao .
+
+ex:insercao-0020 a oris:InsercaoLaboral ;
+    oris:InsercaoLaboral.dataInicio "2024-04-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g05-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0015 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g05-instituicao .
+
+ex:insercao-0021 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2024-07-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g06-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0016 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g06-instituicao .
+
+ex:insercao-0022 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2025-02-28"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g06-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0016 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g06-instituicao .
+
+ex:insercao-0023 a oris:InsercaoLaboralInformal ;
+    oris:InsercaoLaboral.dataInicio "2024-05-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g06-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0017 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g06-instituicao .
+
+ex:insercao-0024 a oris:InsercaoLaboral ;
+    oris:InsercaoLaboral.dataInicio "2024-04-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g06-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0018 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g06-instituicao .
+
+ex:insercao-0025 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2024-07-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g07-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0019 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g07-instituicao .
+
+ex:insercao-0026 a oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.dataInicio "2025-02-28"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g07-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0019 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g07-instituicao .
+
+ex:insercao-0027 a oris:InsercaoLaboralInformal ;
+    oris:InsercaoLaboral.dataInicio "2024-05-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g07-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0020 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g07-instituicao .
+
+ex:insercao-0028 a oris:InsercaoLaboral ;
+    oris:InsercaoLaboral.dataInicio "2024-04-01"^^xsd:date ;
+    oris:InsercaoLaboral.envolveEmpregador ex:g07-empresa ;
+    oris:InsercaoLaboral.envolveTrabalhador ex:pessoa-ficticia-0021 ;
+    oris:InsercaoLaboral.temInstituicaoPromotora ex:g07-instituicao .
+
+ex:participacao-0001 a oris:ParticipacaoIniciada ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g01-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0001-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0001-inicio .
+
+ex:participacao-0002 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g01-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0002-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0002-fim,
+        ex:participacao-0002-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0002-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0002-fim .
+
+ex:participacao-0003 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g01-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0003-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0003-fim,
+        ex:participacao-0003-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0003-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0003-fim .
+
+ex:participacao-0004 a oris:ParticipacaoSuspensa ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g01-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0004-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0004-inicio .
+
+ex:participacao-0005 a oris:ParticipacaoInterrompida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g01-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0005-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0005-inicio .
+
+ex:participacao-0006 a oris:ParticipacaoIniciada ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g02-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0006-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0006-inicio .
+
+ex:participacao-0007 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g02-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0007-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0007-fim,
+        ex:participacao-0007-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0007-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0007-fim .
+
+ex:participacao-0008 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g02-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0008-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0008-fim,
+        ex:participacao-0008-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0008-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0008-fim .
+
+ex:participacao-0009 a oris:ParticipacaoSuspensa ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g02-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0009-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0009-inicio .
+
+ex:participacao-0010 a oris:ParticipacaoInterrompida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g02-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0010-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0010-inicio .
+
+ex:participacao-0011 a oris:ParticipacaoIniciada ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g03-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0011-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0011-inicio .
+
+ex:participacao-0012 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g03-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0012-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0012-fim,
+        ex:participacao-0012-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0012-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0012-fim .
+
+ex:participacao-0013 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g03-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0013-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0013-fim,
+        ex:participacao-0013-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0013-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0013-fim .
+
+ex:participacao-0014 a oris:ParticipacaoSuspensa ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g03-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0014-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0014-inicio .
+
+ex:participacao-0015 a oris:ParticipacaoInterrompida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g03-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0015-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0015-inicio .
+
+ex:participacao-0016 a oris:ParticipacaoIniciada ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g04-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0016-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0016-inicio .
+
+ex:participacao-0017 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g04-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0017-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0017-fim,
+        ex:participacao-0017-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0017-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0017-fim .
+
+ex:participacao-0018 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g04-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0018-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0018-fim,
+        ex:participacao-0018-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0018-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0018-fim .
+
+ex:participacao-0019 a oris:ParticipacaoSuspensa ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g04-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0019-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0019-inicio .
+
+ex:participacao-0020 a oris:ParticipacaoInterrompida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g04-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0020-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0020-inicio .
+
+ex:participacao-0021 a oris:ParticipacaoIniciada ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g05-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0021-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0021-inicio .
+
+ex:participacao-0022 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g05-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0022-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0022-fim,
+        ex:participacao-0022-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0022-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0022-fim .
+
+ex:participacao-0023 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g05-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0023-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0023-fim,
+        ex:participacao-0023-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0023-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0023-fim .
+
+ex:participacao-0024 a oris:ParticipacaoSuspensa ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g05-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0024-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0024-inicio .
+
+ex:participacao-0025 a oris:ParticipacaoInterrompida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g05-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0025-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0025-inicio .
+
+ex:participacao-0026 a oris:ParticipacaoIniciada ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g06-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0026-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0026-inicio .
+
+ex:participacao-0027 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g06-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0027-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0027-fim,
+        ex:participacao-0027-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0027-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0027-fim .
+
+ex:participacao-0028 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g06-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0028-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0028-fim,
+        ex:participacao-0028-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0028-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0028-fim .
+
+ex:participacao-0029 a oris:ParticipacaoSuspensa ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g06-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0029-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0029-inicio .
+
+ex:participacao-0030 a oris:ParticipacaoInterrompida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g06-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0030-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0030-inicio .
+
+ex:participacao-0031 a oris:ParticipacaoIniciada ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g07-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0031-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0031-inicio .
+
+ex:participacao-0032 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g07-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0032-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0032-fim,
+        ex:participacao-0032-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0032-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0032-fim .
+
+ex:participacao-0033 a oris:ParticipacaoConcluida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g07-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ex:participacao-0033-fim ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0033-fim,
+        ex:participacao-0033-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0033-inicio ;
+    oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ex:participacao-0033-fim .
+
+ex:participacao-0034 a oris:ParticipacaoSuspensa ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g07-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0034-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0034-inicio .
+
+ex:participacao-0035 a oris:ParticipacaoInterrompida ;
+    oris:ParticipacaoCapacitacao.correspondeA ex:g07-curso ;
+    oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ex:participacao-0035-inicio ;
+    oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ex:participacao-0035-inicio .
+
+ex:pessoa-ficticia-0002 a oris:PessoaEgressa ;
+    rdfs:label "Bruno (personagem fictício 0002)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0003 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0003,
+        ex:participacao-0005 .
+
+ex:pessoa-ficticia-0003 a oris:PessoaEgressa ;
+    rdfs:label "Helia (personagem fictício 0003)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0004 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0004 .
+
+ex:pessoa-ficticia-0005 a oris:PessoaEgressa ;
+    rdfs:label "Andréia (personagem fictício 0005)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0007 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0008,
+        ex:participacao-0010 .
+
+ex:pessoa-ficticia-0006 a oris:PessoaEgressa ;
+    rdfs:label "Andre (personagem fictício 0006)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0008 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0009 .
+
+ex:pessoa-ficticia-0008 a oris:PessoaEgressa ;
+    rdfs:label "Hilario (personagem fictício 0008)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0011 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0013,
+        ex:participacao-0015 .
+
+ex:pessoa-ficticia-0009 a oris:PessoaEgressa ;
+    rdfs:label "Brigida (personagem fictício 0009)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0012 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0014 .
+
+ex:pessoa-ficticia-0011 a oris:PessoaEgressa ;
+    rdfs:label "Anderson (personagem fictício 0011)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0015 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0018,
+        ex:participacao-0020 .
+
+ex:pessoa-ficticia-0012 a oris:PessoaEgressa ;
+    rdfs:label "Gerson (personagem fictício 0012)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0016 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0019 .
+
+ex:pessoa-ficticia-0014 a oris:PessoaEgressa ;
+    rdfs:label "Adriana (personagem fictício 0014)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0019 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0023,
+        ex:participacao-0025 .
+
+ex:pessoa-ficticia-0015 a oris:PessoaEgressa ;
+    rdfs:label "Diego (personagem fictício 0015)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0020 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0024 .
+
+ex:pessoa-ficticia-0017 a oris:PessoaEgressa ;
+    rdfs:label "Fabiano (personagem fictício 0017)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0023 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0028,
+        ex:participacao-0030 .
+
+ex:pessoa-ficticia-0018 a oris:PessoaEgressa ;
+    rdfs:label "Gabriela (personagem fictício 0018)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0024 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0029 .
+
+ex:pessoa-ficticia-0020 a oris:PessoaEgressa ;
+    rdfs:label "Erenilson (personagem fictício 0020)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0027 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0033,
+        ex:participacao-0035 .
+
+ex:pessoa-ficticia-0021 a oris:PessoaEgressa ;
+    rdfs:label "Bruno (personagem fictício 0021)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0028 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0034 .
+
+ex:saida-0001 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-02-29"^^xsd:date .
+
+ex:saida-0002 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2025-06-01"^^xsd:date .
+
+ex:saida-0003 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-01-10"^^xsd:date .
+
+ex:saida-0004 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-03-01"^^xsd:date .
+
+ex:saida-0005 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-02-29"^^xsd:date .
+
+ex:saida-0006 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2025-06-01"^^xsd:date .
+
+ex:saida-0007 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-01-10"^^xsd:date .
+
+ex:saida-0008 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-03-01"^^xsd:date .
+
+ex:saida-0009 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-02-29"^^xsd:date .
+
+ex:saida-0010 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2025-06-01"^^xsd:date .
+
+ex:saida-0011 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-01-10"^^xsd:date .
+
+ex:saida-0012 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-03-01"^^xsd:date .
+
+ex:saida-0013 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-02-29"^^xsd:date .
+
+ex:saida-0014 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2025-06-01"^^xsd:date .
+
+ex:saida-0015 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-01-10"^^xsd:date .
+
+ex:saida-0016 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-03-01"^^xsd:date .
+
+ex:saida-0017 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-02-29"^^xsd:date .
+
+ex:saida-0018 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2025-06-01"^^xsd:date .
+
+ex:saida-0019 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-01-10"^^xsd:date .
+
+ex:saida-0020 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-03-01"^^xsd:date .
+
+ex:saida-0021 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-02-29"^^xsd:date .
+
+ex:saida-0022 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2025-06-01"^^xsd:date .
+
+ex:saida-0023 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-01-10"^^xsd:date .
+
+ex:saida-0024 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-03-01"^^xsd:date .
+
+ex:saida-0025 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-02-29"^^xsd:date .
+
+ex:saida-0026 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2025-06-01"^^xsd:date .
+
+ex:saida-0027 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-01-10"^^xsd:date .
+
+ex:saida-0028 a oris:SaidaSistemaPrisional ;
+    oris:SaidaSistemaPrisional.ocorreuEm "2024-03-01"^^xsd:date .
+
+ex:participacao-0001-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2025-06-02"^^xsd:date .
+
+ex:participacao-0002-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-10"^^xsd:date .
+
+ex:participacao-0003-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-02-01"^^xsd:date .
+
+ex:participacao-0004-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-20"^^xsd:date .
+
+ex:participacao-0005-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-07-01"^^xsd:date .
+
+ex:participacao-0006-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2025-06-02"^^xsd:date .
+
+ex:participacao-0007-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-10"^^xsd:date .
+
+ex:participacao-0008-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-02-01"^^xsd:date .
+
+ex:participacao-0009-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-20"^^xsd:date .
+
+ex:participacao-0010-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-07-01"^^xsd:date .
+
+ex:participacao-0011-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2025-06-02"^^xsd:date .
+
+ex:participacao-0012-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-10"^^xsd:date .
+
+ex:participacao-0013-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-02-01"^^xsd:date .
+
+ex:participacao-0014-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-20"^^xsd:date .
+
+ex:participacao-0015-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-07-01"^^xsd:date .
+
+ex:participacao-0016-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2025-06-02"^^xsd:date .
+
+ex:participacao-0017-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-10"^^xsd:date .
+
+ex:participacao-0018-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-02-01"^^xsd:date .
+
+ex:participacao-0019-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-20"^^xsd:date .
+
+ex:participacao-0020-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-07-01"^^xsd:date .
+
+ex:participacao-0021-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2025-06-02"^^xsd:date .
+
+ex:participacao-0022-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-10"^^xsd:date .
+
+ex:participacao-0023-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-02-01"^^xsd:date .
+
+ex:participacao-0024-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-20"^^xsd:date .
+
+ex:participacao-0025-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-07-01"^^xsd:date .
+
+ex:participacao-0026-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2025-06-02"^^xsd:date .
+
+ex:participacao-0027-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-10"^^xsd:date .
+
+ex:participacao-0028-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-02-01"^^xsd:date .
+
+ex:participacao-0029-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-20"^^xsd:date .
+
+ex:participacao-0030-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-07-01"^^xsd:date .
+
+ex:participacao-0031-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2025-06-02"^^xsd:date .
+
+ex:participacao-0032-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-10"^^xsd:date .
+
+ex:participacao-0033-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-02-01"^^xsd:date .
+
+ex:participacao-0034-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-03-20"^^xsd:date .
+
+ex:participacao-0035-inicio a oris:InicioCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-07-01"^^xsd:date .
+
+ex:acompanhamento-0001 a oris:AcompanhamentoInstitucional ;
+    oris:AcompanhamentoInstitucional.acompanha ex:pessoa-ficticia-0001 ;
+    oris:AcompanhamentoInstitucional.contaCom ex:g01-advogado,
+        ex:g01-dentista,
+        ex:g01-psicologa ;
+    oris:AcompanhamentoInstitucional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ex:g01-instituicao .
+
+ex:acompanhamento-0002 a oris:AcompanhamentoInstitucional ;
+    oris:AcompanhamentoInstitucional.acompanha ex:pessoa-ficticia-0004 ;
+    oris:AcompanhamentoInstitucional.contaCom ex:g02-advogado,
+        ex:g02-dentista,
+        ex:g02-psicologa ;
+    oris:AcompanhamentoInstitucional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ex:g02-instituicao .
+
+ex:acompanhamento-0003 a oris:AcompanhamentoInstitucional ;
+    oris:AcompanhamentoInstitucional.acompanha ex:pessoa-ficticia-0007 ;
+    oris:AcompanhamentoInstitucional.contaCom ex:g03-advogado,
+        ex:g03-dentista,
+        ex:g03-psicologa ;
+    oris:AcompanhamentoInstitucional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ex:g03-instituicao .
+
+ex:acompanhamento-0004 a oris:AcompanhamentoInstitucional ;
+    oris:AcompanhamentoInstitucional.acompanha ex:pessoa-ficticia-0010 ;
+    oris:AcompanhamentoInstitucional.contaCom ex:g04-advogado,
+        ex:g04-dentista,
+        ex:g04-psicologa ;
+    oris:AcompanhamentoInstitucional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ex:g04-instituicao .
+
+ex:acompanhamento-0005 a oris:AcompanhamentoInstitucional ;
+    oris:AcompanhamentoInstitucional.acompanha ex:pessoa-ficticia-0013 ;
+    oris:AcompanhamentoInstitucional.contaCom ex:g05-advogado,
+        ex:g05-dentista,
+        ex:g05-psicologa ;
+    oris:AcompanhamentoInstitucional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ex:g05-instituicao .
+
+ex:acompanhamento-0006 a oris:AcompanhamentoInstitucional ;
+    oris:AcompanhamentoInstitucional.acompanha ex:pessoa-ficticia-0016 ;
+    oris:AcompanhamentoInstitucional.contaCom ex:g06-advogado,
+        ex:g06-dentista,
+        ex:g06-psicologa ;
+    oris:AcompanhamentoInstitucional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ex:g06-instituicao .
+
+ex:acompanhamento-0007 a oris:AcompanhamentoInstitucional ;
+    oris:AcompanhamentoInstitucional.acompanha ex:pessoa-ficticia-0019 ;
+    oris:AcompanhamentoInstitucional.contaCom ex:g07-advogado,
+        ex:g07-dentista,
+        ex:g07-psicologa ;
+    oris:AcompanhamentoInstitucional.dataInicio "2024-02-29"^^xsd:date ;
+    oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ex:g07-instituicao .
+
+ex:g01-advogado a oris:Advogado .
+
+ex:g01-dentista a oris:Dentista .
+
+ex:g01-psicologa a oris:Psicologo .
+
+ex:g01-servico a oris:ProgramaServico ;
+    oris:ProgramaServico.nome "Programa fictício de apoio — núcleo fictício 01"^^xsd:string .
+
+ex:g02-advogado a oris:Advogado .
+
+ex:g02-dentista a oris:Dentista .
+
+ex:g02-psicologa a oris:Psicologo .
+
+ex:g02-servico a oris:ProgramaServico ;
+    oris:ProgramaServico.nome "Programa fictício de apoio — núcleo fictício 02"^^xsd:string .
+
+ex:g03-advogado a oris:Advogado .
+
+ex:g03-dentista a oris:Dentista .
+
+ex:g03-psicologa a oris:Psicologo .
+
+ex:g03-servico a oris:ProgramaServico ;
+    oris:ProgramaServico.nome "Programa fictício de apoio — núcleo fictício 03"^^xsd:string .
+
+ex:g04-advogado a oris:Advogado .
+
+ex:g04-dentista a oris:Dentista .
+
+ex:g04-psicologa a oris:Psicologo .
+
+ex:g04-servico a oris:ProgramaServico ;
+    oris:ProgramaServico.nome "Programa fictício de apoio — núcleo fictício 04"^^xsd:string .
+
+ex:g05-advogado a oris:Advogado .
+
+ex:g05-dentista a oris:Dentista .
+
+ex:g05-psicologa a oris:Psicologo .
+
+ex:g05-servico a oris:ProgramaServico ;
+    oris:ProgramaServico.nome "Programa fictício de apoio — núcleo fictício 05"^^xsd:string .
+
+ex:g06-advogado a oris:Advogado .
+
+ex:g06-dentista a oris:Dentista .
+
+ex:g06-psicologa a oris:Psicologo .
+
+ex:g06-servico a oris:ProgramaServico ;
+    oris:ProgramaServico.nome "Programa fictício de apoio — núcleo fictício 06"^^xsd:string .
+
+ex:g07-advogado a oris:Advogado .
+
+ex:g07-dentista a oris:Dentista .
+
+ex:g07-psicologa a oris:Psicologo .
+
+ex:g07-servico a oris:ProgramaServico ;
+    oris:ProgramaServico.nome "Programa fictício de apoio — núcleo fictício 07"^^xsd:string .
+
+ex:participacao-0002-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-06-10"^^xsd:date .
+
+ex:participacao-0003-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-05-01"^^xsd:date .
+
+ex:participacao-0007-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-06-10"^^xsd:date .
+
+ex:participacao-0008-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-05-01"^^xsd:date .
+
+ex:participacao-0012-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-06-10"^^xsd:date .
+
+ex:participacao-0013-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-05-01"^^xsd:date .
+
+ex:participacao-0017-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-06-10"^^xsd:date .
+
+ex:participacao-0018-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-05-01"^^xsd:date .
+
+ex:participacao-0022-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-06-10"^^xsd:date .
+
+ex:participacao-0023-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-05-01"^^xsd:date .
+
+ex:participacao-0027-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-06-10"^^xsd:date .
+
+ex:participacao-0028-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-05-01"^^xsd:date .
+
+ex:participacao-0032-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-06-10"^^xsd:date .
+
+ex:participacao-0033-fim a oris:ConclusaoCapacitacao ;
+    oris:EventoParticipacaoCapacitacao.ocorreuEm "2024-05-01"^^xsd:date .
+
+ex:g01-empresa a oris:Empregador ;
+    oris:Organizacao.nome "Empresa Beta fictícia — núcleo fictício 01"^^xsd:string .
+
+ex:g02-empresa a oris:Empregador ;
+    oris:Organizacao.nome "Empresa Beta fictícia — núcleo fictício 02"^^xsd:string .
+
+ex:g03-empresa a oris:Empregador ;
+    oris:Organizacao.nome "Empresa Beta fictícia — núcleo fictício 03"^^xsd:string .
+
+ex:g04-empresa a oris:Empregador ;
+    oris:Organizacao.nome "Empresa Beta fictícia — núcleo fictício 04"^^xsd:string .
+
+ex:g05-empresa a oris:Empregador ;
+    oris:Organizacao.nome "Empresa Beta fictícia — núcleo fictício 05"^^xsd:string .
+
+ex:g06-empresa a oris:Empregador ;
+    oris:Organizacao.nome "Empresa Beta fictícia — núcleo fictício 06"^^xsd:string .
+
+ex:g07-empresa a oris:Empregador ;
+    oris:Organizacao.nome "Empresa Beta fictícia — núcleo fictício 07"^^xsd:string .
+
+ex:g01-curso a oris:Capacitacao ;
+    oris:Capacitacao.nome "Curso fictício de informática — núcleo fictício 01"^^xsd:string .
+
+ex:g02-curso a oris:Capacitacao ;
+    oris:Capacitacao.nome "Curso fictício de informática — núcleo fictício 02"^^xsd:string .
+
+ex:g03-curso a oris:Capacitacao ;
+    oris:Capacitacao.nome "Curso fictício de informática — núcleo fictício 03"^^xsd:string .
+
+ex:g04-curso a oris:Capacitacao ;
+    oris:Capacitacao.nome "Curso fictício de informática — núcleo fictício 04"^^xsd:string .
+
+ex:g05-curso a oris:Capacitacao ;
+    oris:Capacitacao.nome "Curso fictício de informática — núcleo fictício 05"^^xsd:string .
+
+ex:g06-curso a oris:Capacitacao ;
+    oris:Capacitacao.nome "Curso fictício de informática — núcleo fictício 06"^^xsd:string .
+
+ex:g07-curso a oris:Capacitacao ;
+    oris:Capacitacao.nome "Curso fictício de informática — núcleo fictício 07"^^xsd:string .
+
+ex:pessoa-ficticia-0001 a oris:PessoaEgressa ;
+    rdfs:label "Erenilson (personagem fictício 0001)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0001,
+        ex:saida-0002 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0001,
+        ex:participacao-0002 .
+
+ex:pessoa-ficticia-0004 a oris:PessoaEgressa ;
+    rdfs:label "Felippe (personagem fictício 0004)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0005,
+        ex:saida-0006 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0006,
+        ex:participacao-0007 .
+
+ex:pessoa-ficticia-0007 a oris:PessoaEgressa ;
+    rdfs:label "Fabiola (personagem fictício 0007)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0009,
+        ex:saida-0010 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0011,
+        ex:participacao-0012 .
+
+ex:pessoa-ficticia-0010 a oris:PessoaEgressa ;
+    rdfs:label "Fabio (personagem fictício 0010)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0013,
+        ex:saida-0014 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0016,
+        ex:participacao-0017 .
+
+ex:pessoa-ficticia-0013 a oris:PessoaEgressa ;
+    rdfs:label "Hedel (personagem fictício 0013)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0017,
+        ex:saida-0018 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0021,
+        ex:participacao-0022 .
+
+ex:pessoa-ficticia-0016 a oris:PessoaEgressa ;
+    rdfs:label "Carlos (personagem fictício 0016)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0021,
+        ex:saida-0022 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0026,
+        ex:participacao-0027 .
+
+ex:pessoa-ficticia-0019 a oris:PessoaEgressa ;
+    rdfs:label "Adson (personagem fictício 0019)"@pt-BR ;
+    rdfs:comment "Personagem e trajetória inventados para testes; não representa servidor público nem pessoa egressa real."@pt-BR ;
+    oris:Pessoa.saiuEm ex:saida-0025,
+        ex:saida-0026 ;
+    oris:PessoaEgressa.realizaCapacitacao ex:participacao-0031,
+        ex:participacao-0032 .
+
+ex:g01-instituicao a oris:Instituicao ;
+    oris:Organizacao.nome "Instituição Alfa fictícia — núcleo fictício 01"^^xsd:string .
+
+ex:g02-instituicao a oris:Instituicao ;
+    oris:Organizacao.nome "Instituição Alfa fictícia — núcleo fictício 02"^^xsd:string .
+
+ex:g03-instituicao a oris:Instituicao ;
+    oris:Organizacao.nome "Instituição Alfa fictícia — núcleo fictício 03"^^xsd:string .
+
+ex:g04-instituicao a oris:Instituicao ;
+    oris:Organizacao.nome "Instituição Alfa fictícia — núcleo fictício 04"^^xsd:string .
+
+ex:g05-instituicao a oris:Instituicao ;
+    oris:Organizacao.nome "Instituição Alfa fictícia — núcleo fictício 05"^^xsd:string .
+
+ex:g06-instituicao a oris:Instituicao ;
+    oris:Organizacao.nome "Instituição Alfa fictícia — núcleo fictício 06"^^xsd:string .
+
+ex:g07-instituicao a oris:Instituicao ;
+    oris:Organizacao.nome "Instituição Alfa fictícia — núcleo fictício 07"^^xsd:string .
+

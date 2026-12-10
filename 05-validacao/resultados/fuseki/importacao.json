@@ -1,0 +1,7 @@
+{
+  "endpoint": "http://localhost:52535/oris",
+  "status_http": 200,
+  "triplas_instancias": 141,
+  "triplas_total": 949,
+  "shacl": true
+}

@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "extensions": {
+    "recommendations": [
+      "nemo-ufes.tonto-vscode",
+      "nemo-ufes.tonto-visualizer"
+    ]
+  },
+  "settings": {
+    "tonto.viz.saveArrangement": false,
+    "files.readonlyInclude": {
+      "views/oris_es*.tontoview": true
+    }
+  }
+}

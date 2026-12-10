@@ -1,0 +1,32 @@
+{
+  "fonte": "https://www.camaraanchieta.es.gov.br/transparencia/rh/servidores",
+  "coletado_em": "2026-12-06T10:06:20.277281-03:00",
+  "cobertura": "Parcial: página inicial de 2024, situação Ativo, 20 linhas. O seletor oferece 2023 e 2024; as demais páginas, filtros e exportações retornaram HTTP 403 (proteção Cloudflare). Não cobre todos os registros de 2024 nem todo o histórico de servidores.",
+  "historico_completo_comprovado": false,
+  "arquivos_lidos": 1,
+  "linhas_lidas": 20,
+  "quantidade": 19,
+  "tratamento": "Primeiro token do nome, Unicode NFC, capitalização e deduplicação. Sem sobrenomes, matrículas, cargos, frequências ou correspondência com registros originais.",
+  "uso": "Base sintética com primeiros nomes usados como vocabulário; os personagens e suas trajetórias são fictícios. Compartilhar um primeiro nome não estabelece correspondência com um servidor.",
+  "nomes": [
+    "Adriana",
+    "Adson",
+    "Anderson",
+    "Andre",
+    "Andréia",
+    "Brigida",
+    "Bruno",
+    "Carlos",
+    "Diego",
+    "Erenilson",
+    "Fabiano",
+    "Fabio",
+    "Fabiola",
+    "Felippe",
+    "Gabriela",
+    "Gerson",
+    "Hedel",
+    "Helia",
+    "Hilario"
+  ]
+}

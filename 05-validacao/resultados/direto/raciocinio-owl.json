@@ -1,0 +1,6 @@
+{
+  "consistencia_estrutural": true,
+  "classes_insatisfativeis": [],
+  "motor": "HermiT, distribuição incluída no Owlready2",
+  "limite": "Datatypes não suportados, incluindo xsd:date, abstraídos pelo HermiT. Valores e ordem das datas são verificados por SHACL e pelas consultas."
+}

@@ -1,0 +1,1203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:vann="http://purl.org/vocab/vann/"
+>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b20"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao">
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b88"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b87"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b84"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b83"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b80"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b82"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b81"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b85"/>
+    <rdfs:label xml:lang="pt-BR">Participação em capacitação</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="pt-BR">Processo individual de participação em uma única oferta de capacitação. Acumula eventos já ocorridos, com um início e no máximo uma conclusão.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b89"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao.ocorreuEm"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — acompanhamento institucional</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b3">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.envolveProfissional"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b6">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#TipoProfissional">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Tipos de atuação profissional; as instâncias deste tipo são os papéis abaixo. A classificação admite outras atuações e mais de uma atuação por pessoa.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Tipo profissional</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b109">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b110"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b33">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.temInstituicaoResponsavel"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b43">
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.vinculaProfissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboralInformal">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Inserção laboral informal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="pt-BR">Inserção cuja relação de trabalho é informal.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico">
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b28"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b30"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b32"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b29"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b27"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b31"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b33"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b25"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b26"/>
+    <rdfs:comment xml:lang="pt-BR">Disponibilização de um programa ou serviço a uma pessoa por uma instituição. Disponibilização não implica encaminhamento, participação ou atendimento.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Disponibilização de serviço</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.beneficia"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ConclusaoCapacitacao"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.dataFim">
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — vínculo profissional</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/">
+    <dcterms:description xml:lang="pt-BR">Interpretação operacional de um estado dos dados do recorte homologado, com eventos históricos e consultas no primeiro ano após uma saída identificada. As fases descrevem o estado atual, e não o histórico cumulativo de classificações.</dcterms:description>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Interpretação OWL do recorte homologado. Dados fictícios avaliam cinco questões no primeiro ano após uma saída identificada.</rdfs:comment>
+    <dcterms:creator>Patrik Lima Pereira</dcterms:creator>
+    <dcterms:creator>Fabio da Silva Salvador</dcterms:creator>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#</vann:preferredNamespaceUri>
+    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-30</dcterms:created>
+    <rdfs:label xml:lang="pt-BR">ORIS-ES operacional direta</rdfs:label>
+    <dcterms:language>pt-BR</dcterms:language>
+    <owl:versionIRI rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/oris_es-1.1.0-direta.ttl"/>
+    <owl:versionInfo>1.1.0-direta</owl:versionInfo>
+    <vann:preferredNamespacePrefix>oris</vann:preferredNamespacePrefix>
+    <dcterms:bibliographicCitation xml:lang="pt-BR">Salvador, Fabio da Silva; Pereira, Patrik Lima. ORIS-ES operacional direta. Versão 1.1.0-direta. Universidade Federal do Espírito Santo, 2026. https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/oris_es-1.1.0-direta.ttl.</dcterms:bibliographicCitation>
+    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dcterms:modified>
+    <dcterms:title xml:lang="pt-BR">ORIS-ES operacional direta</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcterms:source rdf:resource="urn:sha256:a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InicioCapacitacao">
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b11"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b13"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Início da capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Evento ocorrido que marca o início de uma participação individual em capacitação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/bibliographicCitation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.vinculaInstituicao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional"/>
+    <rdfs:label xml:lang="pt-BR">vincula instituição — vínculo profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição do vínculo profissional.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b92">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoInterrompida"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b93"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b27">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.beneficia"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b8">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#SaidaSistemaPrisional.ocorreuEm"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b44">
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.vinculaInstituicao"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional">
+    <rdfs:label xml:lang="pt-BR">Profissional</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b74"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b76"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b78"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="pt-BR">Pessoa no exercício de atuação profissional no acompanhamento.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b73">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.integraAcompanhamento"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao">
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Organizacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Instituição</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Organização que oferece programas/serviços ou promove o acompanhamento.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b100">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b101"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.dataInicio">
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — atuação profissional</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b111">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b112"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ConclusaoCapacitacao">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b21"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b24"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b19"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b23"/>
+    <rdfs:label xml:lang="pt-BR">Conclusão da capacitação</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="pt-BR">Evento ocorrido que marca a conclusão com êxito de uma participação individual em capacitação.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b68">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.dataInicio"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b118">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral">
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b56"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b53"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b60"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b54"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b55"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b57"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b58"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b59"/>
+    <rdfs:comment xml:lang="pt-BR">Vínculo laboral de uma pessoa egressa, promovido por uma instituição. A instituição promotora também pode exercer o papel de empregador.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b61"/>
+    <rdfs:label xml:lang="pt-BR">Inserção laboral</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b103">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b104"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao">
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b36"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b35"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b34"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b38"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Evento de participação em capacitação</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Marco efetivamente ocorrido na participação de uma pessoa em capacitação. Cada marco constitui um único processo individual.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — vínculo profissional</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.beneficia">
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica a pessoa egressa à qual o serviço foi disponibilizado.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico"/>
+    <rdfs:label xml:lang="pt-BR">beneficia — disponibilização de serviço</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b59">
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.envolveTrabalhador"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b76">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b77"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b106">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b107"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Oferta formativa identificável, como um curso ou uma turma ofertada. Várias pessoas podem participar da mesma capacitação em processos distintos. Os eventos são os marcos da participação; não se confundem com a oferta.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b15"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b21">
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b22"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b53">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.temInstituicaoPromotora"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional">
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b67"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b70"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b66"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b64"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b65"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b69"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b72"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b68"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b71"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Relação de acompanhamento de uma pessoa egressa por uma instituição.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b86">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa.realizaCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b10">
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b72">
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b73"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b104">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b105"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b13">
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b12"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b80">
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b31">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.disponibiliza"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica o evento de conclusão com êxito, quando existente.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">tem conclusão — participação em capacitação</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b70">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.dataInicio"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b38">
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b37"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b42">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.vinculaProfissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b65">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.acompanha"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.envolveTrabalhador">
+    <rdfs:label xml:lang="pt-BR">envolve trabalhador — inserção laboral</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica a pessoa egressa que participa do vínculo laboral.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b29">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.dataFim"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b17"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b16"/>
+    <rdfs:comment xml:lang="pt-BR">Participação concluída com êxito; requer o evento de conclusão.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Participação concluída</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboralFormal">
+    <rdfs:comment xml:lang="pt-BR">Inserção cuja relação de emprego é formal.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Inserção laboral formal</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Dentista">
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#TipoProfissional"/>
+    <rdfs:label xml:lang="pt-BR">Dentista</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Profissional que exerce atuação odontológica no contexto do acompanhamento.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.temInstituicaoResponsavel">
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição responsável por disponibilizar o programa ou serviço à pessoa egressa.</rdfs:comment>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">tem instituição responsável — disponibilização de serviço</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao.ocorreuEm">
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">Data de ocorrência — evento de participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Data civil em que o evento ocorreu.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.acompanha">
+    <rdfs:label xml:lang="pt-BR">acompanha — acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a pessoa egressa acompanhada pela instituição.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b82">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.correspondeA"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.vinculaInstituicao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b7">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa.saiuEm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b56">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.temInstituicaoPromotora"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico"/>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — disponibilização de serviço</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b64">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.temInstituicaoResponsavel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b96">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b97"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao">
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ConclusaoCapacitacao"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida"/>
+    <rdfs:subPropertyOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica a conclusão exigida pela fase concluída e também pertencente ao histórico do processo.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">tem conclusão efetiva — participação concluída</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao.nome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Nome que identifica capacitação nos registros do exemplo.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Nome — capacitação</rdfs:label>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b87">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b86"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b52">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.integraAcompanhamento"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b5">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.envolveEmpregador"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b71">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.dataFim"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa.saiuEm">
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#SaidaSistemaPrisional"/>
+    <rdfs:comment xml:lang="pt-BR">Associa a pessoa a cada saída prisional que integra sua história.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa"/>
+    <rdfs:label xml:lang="pt-BR">saiu em — pessoa</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b14">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Organizacao.nome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b108">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b109"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b78">
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b79"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa.realizaCapacitacao">
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <rdfs:comment xml:lang="pt-BR">Relaciona a pessoa egressa ao processo individual de participação na capacitação.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="pt-BR">realiza capacitação — pessoa egressa</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.disponibiliza">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica o programa ou serviço disponibilizado nessa relação.</rdfs:comment>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">disponibiliza — disponibilização de serviço</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.envolveProfissional"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b105">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#SaidaSistemaPrisional"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b106"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.correspondeA">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica a oferta de capacitação à qual a participação individual corresponde.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">corresponde à capacitação — participação em capacitação</rdfs:label>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional">
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b49"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b46"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b48"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b50"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b52"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b51"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b47"/>
+    <rdfs:label xml:lang="pt-BR">Atuação profissional</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Atuação de um profissional em um acompanhamento durante determinado período. Permite distinguir quem atuou no primeiro ano de quem ingressou depois.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b88">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.correspondeA"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao">
+    <rdfs:comment xml:lang="pt-BR">Relaciona a participação aos eventos já ocorridos que a constituem.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="pt-BR">tem evento constitutivo — participação em capacitação</rdfs:label>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.envolveProfissional">
+    <rdfs:comment xml:lang="pt-BR">Identifica o profissional que exerce a atuação datada.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">envolve profissional — atuação profissional</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa">
+    <rdfs:label xml:lang="pt-BR">Pessoa</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="pt-BR">Ser humano que mantém sua identidade ao assumir ou deixar papéis sociais.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b113">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b114"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Organizacao.nome">
+    <rdfs:label xml:lang="pt-BR">Nome — organização</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Nome que identifica organização nos registros do exemplo.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Organizacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.temInstituicaoPromotora">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="pt-BR">tem instituição promotora — inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição que promoveu a inserção laboral.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.integraAcompanhamento">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="pt-BR">integra acompanhamento — atuação profissional</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica o acompanhamento no qual a atuação profissional ocorre.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico">
+    <rdfs:comment xml:lang="pt-BR">Programa ou serviço identificável que uma instituição pode disponibilizar à pessoa egressa.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Programa ou serviço</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b18"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico.nome">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Nome que identifica programa ou serviço nos registros do exemplo.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Nome — programa ou serviço</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Psicologo">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdf:type rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#TipoProfissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Psicólogo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <rdfs:comment xml:lang="pt-BR">Profissional que exerce atuação psicológica no contexto do acompanhamento.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="pt-BR">Pessoa que, após a experiência prisional, necessita de políticas públicas em decorrência dessa experiência, no recorte definido pela proposta. Ter saído da prisão, isoladamente, não afirma a necessidade de apoio.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Pessoa"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Pessoa egressa</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b9">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#SaidaSistemaPrisional.ocorreuEm"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/modified">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b39">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.dataFim"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b99">
+    <owl:members rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b100"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.dataFim">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Data de fim — acompanhamento institucional</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b46">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.dataInicio"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.vinculaProfissional">
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica o profissional vinculado à instituição.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <rdfs:label xml:lang="pt-BR">vincula profissional — vínculo profissional</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b101">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b102"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#TipoProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao">
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InicioCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">tem início — participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica o único evento de início da participação.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b117">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b118"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InicioCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoSuspensa">
+    <rdfs:label xml:lang="pt-BR">Participação suspensa</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:comment xml:lang="pt-BR">Participação temporariamente suspensa, passível de retomada.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b81">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b48">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.dataFim"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b25">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.dataInicio"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoIniciada">
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:comment xml:lang="pt-BR">Participação iniciada e em andamento, inclusive após uma retomada.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Participação iniciada</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b45">
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.dataInicio"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.dataFim">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — disponibilização de serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b12"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b12">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b37">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Capacitacao.nome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.envolveEmpregador">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:label xml:lang="pt-BR">envolve empregador — inserção laboral</rdfs:label>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Empregador"/>
+    <rdfs:comment xml:lang="pt-BR">Identifica uma ou mais organizações empregadoras na inserção laboral.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Empregador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Empregador</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Organização que emprega uma pessoa em uma inserção laboral.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Organizacao"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#SaidaSistemaPrisional.ocorreuEm">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment xml:lang="pt-BR">Data civil em que o evento ocorreu.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Data de ocorrência — saída do sistema prisional</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#SaidaSistemaPrisional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoInterrompida">
+    <rdfs:label xml:lang="pt-BR">Participação interrompida</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:comment xml:lang="pt-BR">Participação encerrada sem conclusão.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.envolveProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b57">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.dataFim"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b85">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b86"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b20"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b47">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/language">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.dataFim">
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — atuação profissional</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.temInstituicaoResponsavel">
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição responsável pelo acompanhamento institucional da pessoa egressa.</rdfs:comment>
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+    <rdfs:label xml:lang="pt-BR">tem instituição responsável — acompanhamento institucional</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#SaidaSistemaPrisional">
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b10"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b8"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b9"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Saída do sistema prisional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Evento de saída de uma pessoa do sistema prisional, cuja data pode delimitar a janela de consulta.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Organizacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Organização</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b14"/>
+    <rdfs:comment xml:lang="pt-BR">Organização identificável que pode exercer os papéis de instituição e empregador.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b91">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b92"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b35">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao.ocorreuEm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b107">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b108"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#EventoParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional">
+    <rdfs:comment xml:lang="pt-BR">Vínculo de um profissional com uma instituição. Não se presume que todo vínculo seja empregatício: pode haver outras formas.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b40"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b45"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b39"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b43"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b44"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b42"/>
+    <rdfs:subClassOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b41"/>
+    <rdfs:label xml:lang="pt-BR">Vínculo profissional</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b63">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboralInformal"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.dataFim">
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Data de fim — inserção laboral</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b24">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b22"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b115">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboralInformal"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b110">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b111"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b97">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoInterrompida"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b98"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b102">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b103"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Organizacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b1">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.integraAcompanhamento"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b60">
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.dataInicio"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b49">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.integraAcompanhamento"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b2">
+    <rdf:first rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b1"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Advogado">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#TipoProfissional"/>
+    <rdfs:subClassOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <rdfs:comment xml:lang="pt-BR">Profissional que exerce atuação jurídica no contexto do acompanhamento.</rdfs:comment>
+    <rdfs:label xml:lang="pt-BR">Advogado</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.disponibiliza"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ProgramaServico.nome"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b32">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#DisponibilizacaoServico.temInstituicaoResponsavel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b36">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b37"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.contaCom">
+    <rdfs:range rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <owl:propertyChainAxiom rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="pt-BR">conta com profissional — acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Relaciona acompanhamento e profissional por uma atuação profissional existente.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/"/>
+    <rdfs:domain rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b114">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b115"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboralFormal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b69">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.acompanha"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b41">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.dataInicio"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b95">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoIniciada"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b96"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b112">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b94">
+    <owl:members rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b95"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b84">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InicioCapacitacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b83">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InicioCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b79">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#VinculoProfissional.vinculaProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.envolveEmpregador"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Empregador"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b66">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.contaCom"/>
+    <owl:someValuesFrom rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Profissional"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b75"/>
+    <owl:someValuesFrom rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b5"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b93">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoSuspensa"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b116">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b117"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b90">
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoIniciada"/>
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b91"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b62">
+    <rdf:rest rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b63"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboralFormal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b22">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b98">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoSuspensa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b20">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b77">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AtuacaoProfissional.envolveProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b67">
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#Instituicao"/>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.temInstituicaoResponsavel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b54">
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.envolveTrabalhador"/>
+    <owl:onClass rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#PessoaEgressa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/created">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b89">
+    <owl:unionOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b90"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b58">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onProperty rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#InsercaoLaboral.dataInicio"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b75">
+    <owl:inverseOf rdf:resource="https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/#AcompanhamentoInstitucional.contaCom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b61">
+    <owl:unionOf rdf:nodeID="nf0619c6b20ee4407abd753ff1ad81770b62"/>
+  </rdf:Description>
+</rdf:RDF>

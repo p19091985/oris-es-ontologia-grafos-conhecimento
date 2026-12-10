@@ -1,0 +1,699 @@
+# Written by `tonto gufo` from the tonto ontology oris_es.
+# Change the model and export it again, rather than this file.
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix oris_es: <https://w3id.org/oris-es#> .
+
+<https://w3id.org/oris-es> a owl:Ontology ;
+    rdfs:label "ORIS-ES" ;
+    rdfs:comment "Ontologia de referência para o recorte de reinserção social da proposta ORIS-ES." ;
+    owl:imports <http://purl.org/nemo/gufo#> ;
+    dcterms:description "Ontologia de referência para o recorte de reinserção social da proposta ORIS-ES." ;
+    dcterms:title "ORIS-ES" ;
+    vann:preferredNamespacePrefix "oris_es" ;
+    vann:preferredNamespaceUri "https://w3id.org/oris-es#" .
+
+oris_es:Pessoa a owl:Class, gufo:Kind ;
+    rdfs:label "Pessoa" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf gufo:FunctionalComplex .
+
+oris_es:PessoaEgressa a owl:Class, gufo:Role ;
+    rdfs:label "PessoaEgressa" ;
+    rdfs:comment """Pessoa que, após a experiência prisional, necessita de políticas públicas
+em decorrência dessa experiência, no recorte definido pela proposta.
+Ter saído da prisão, isoladamente, não afirma a necessidade de apoio.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        oris_es:Pessoa,
+        [ a owl:Class ;
+          owl:unionOf (
+              [ a owl:Restriction ;
+                owl:onProperty [ owl:inverseOf oris_es:DisponibilizacaoServico.beneficia ] ;
+                owl:someValuesFrom oris_es:DisponibilizacaoServico ]
+              [ a owl:Restriction ;
+                owl:onProperty [ owl:inverseOf oris_es:InsercaoLaboral.envolveTrabalhador ] ;
+                owl:someValuesFrom oris_es:InsercaoLaboral ]
+              [ a owl:Restriction ;
+                owl:onProperty [ owl:inverseOf oris_es:AcompanhamentoInstitucional.acompanha ] ;
+                owl:someValuesFrom oris_es:AcompanhamentoInstitucional ]
+          ) ] .
+
+oris_es:Profissional a owl:Class, gufo:Role ;
+    rdfs:label "Profissional" ;
+    rdfs:comment "Pessoa no exercício de atuação profissional no acompanhamento." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        oris_es:Pessoa,
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:VinculoProfissional.vinculaProfissional ] ;
+          owl:someValuesFrom oris_es:VinculoProfissional ],
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:AtuacaoProfissional.envolveProfissional ] ;
+          owl:someValuesFrom oris_es:AtuacaoProfissional ],
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:AcompanhamentoInstitucional.contaCom ] ;
+          owl:someValuesFrom oris_es:AcompanhamentoInstitucional ] .
+
+oris_es:TipoProfissional a owl:Class ;
+    rdfs:label "TipoProfissional" ;
+    rdfs:comment """Tipos de atuação profissional; as instâncias deste tipo são os papéis abaixo.
+A classificação admite outras atuações e mais de uma atuação por pessoa.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf gufo:Type ;
+    gufo:categorizes oris_es:Profissional .
+
+oris_es:Advogado a owl:Class, gufo:Role, oris_es:TipoProfissional ;
+    rdfs:label "Advogado" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:Profissional .
+
+oris_es:Dentista a owl:Class, gufo:Role, oris_es:TipoProfissional ;
+    rdfs:label "Dentista" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:Profissional .
+
+oris_es:Psicologo a owl:Class, gufo:Role, oris_es:TipoProfissional ;
+    rdfs:label "Psicologo" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:Profissional .
+
+oris_es:Organizacao a owl:Class, gufo:Kind ;
+    rdfs:label "Organizacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:FunctionalComplex,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:Organizacao.nome ;
+          owl:minCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:Instituicao a owl:Class, gufo:Role ;
+    rdfs:label "Instituicao" ;
+    rdfs:comment "Organização que oferece programas/serviços ou promove o acompanhamento." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        oris_es:Organizacao,
+        [ a owl:Class ;
+          owl:unionOf (
+              [ a owl:Restriction ;
+                owl:onProperty [ owl:inverseOf oris_es:DisponibilizacaoServico.temInstituicaoResponsavel ] ;
+                owl:someValuesFrom oris_es:DisponibilizacaoServico ]
+              [ a owl:Restriction ;
+                owl:onProperty [ owl:inverseOf oris_es:InsercaoLaboral.temInstituicaoPromotora ] ;
+                owl:someValuesFrom oris_es:InsercaoLaboral ]
+              [ a owl:Restriction ;
+                owl:onProperty [ owl:inverseOf oris_es:AcompanhamentoInstitucional.temInstituicaoResponsavel ] ;
+                owl:someValuesFrom oris_es:AcompanhamentoInstitucional ]
+              [ a owl:Restriction ;
+                owl:onProperty [ owl:inverseOf oris_es:VinculoProfissional.vinculaInstituicao ] ;
+                owl:someValuesFrom oris_es:VinculoProfissional ]
+          ) ] .
+
+oris_es:Empregador a owl:Class, gufo:Role ;
+    rdfs:label "Empregador" ;
+    rdfs:comment "Organização que emprega uma pessoa em uma inserção laboral." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        oris_es:Organizacao,
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:InsercaoLaboral.envolveEmpregador ] ;
+          owl:someValuesFrom oris_es:InsercaoLaboral ] .
+
+oris_es:ProgramaServico a owl:Class, gufo:Kind ;
+    rdfs:label "ProgramaServico" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:FunctionalComplex,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:ProgramaServico.nome ;
+          owl:minCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:Capacitacao a owl:Class, gufo:Kind ;
+    rdfs:label "Capacitacao" ;
+    rdfs:comment """Oferta formativa identificável, como um curso ou uma turma ofertada.
+Várias pessoas podem participar da mesma capacitação em processos distintos.
+Os eventos são os marcos da participação; não se confundem com a oferta.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:FunctionalComplex,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:Capacitacao.nome ;
+          owl:minCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:SaidaSistemaPrisional a owl:Class, gufo:EventType ;
+    rdfs:label "SaidaSistemaPrisional" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Event,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:SaidaSistemaPrisional.ocorreuEm ;
+          owl:cardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:Pessoa.saiuEm ] ;
+          owl:onClass oris_es:Pessoa ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:DisponibilizacaoServico a owl:Class, gufo:Kind ;
+    rdfs:label "DisponibilizacaoServico" ;
+    rdfs:comment """Disponibilização de um programa ou serviço a uma pessoa por uma instituição.
+Disponibilização não implica encaminhamento, participação ou atendimento.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Relator,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:DisponibilizacaoServico.dataInicio ;
+          owl:cardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:DisponibilizacaoServico.dataFim ;
+          owl:maxCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:DisponibilizacaoServico.beneficia ;
+          owl:onClass oris_es:PessoaEgressa ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:DisponibilizacaoServico.temInstituicaoResponsavel ;
+          owl:onClass oris_es:Instituicao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:DisponibilizacaoServico.disponibiliza ;
+          owl:onClass oris_es:ProgramaServico ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:EventoParticipacaoCapacitacao a owl:Class, gufo:EventType ;
+    rdfs:label "EventoParticipacaoCapacitacao" ;
+    rdfs:comment """Marco efetivamente ocorrido na participação de uma pessoa em capacitação.
+Cada marco constitui um único processo individual.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Event,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:EventoParticipacaoCapacitacao.ocorreuEm ;
+          owl:cardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ] ;
+          owl:onClass oris_es:ParticipacaoCapacitacao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:InicioCapacitacao a owl:Class, gufo:EventType ;
+    rdfs:label "InicioCapacitacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        oris_es:EventoParticipacaoCapacitacao,
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ] ;
+          owl:onClass oris_es:ParticipacaoCapacitacao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:ConclusaoCapacitacao a owl:Class, gufo:EventType ;
+    rdfs:label "ConclusaoCapacitacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        oris_es:EventoParticipacaoCapacitacao,
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ] ;
+          owl:onClass oris_es:ParticipacaoCapacitacao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ] ;
+          owl:onClass oris_es:ParticipacaoConcluida ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:ParticipacaoCapacitacao a owl:Class, gufo:EventType ;
+    rdfs:label "ParticipacaoCapacitacao" ;
+    rdfs:comment """Processo individual de participação em uma única oferta de capacitação.
+Acumula eventos já ocorridos, com um início e no máximo uma conclusão.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Event,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ;
+          owl:someValuesFrom oris_es:EventoParticipacaoCapacitacao ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ;
+          owl:onClass oris_es:InicioCapacitacao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ;
+          owl:onClass oris_es:ConclusaoCapacitacao ;
+          owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:ParticipacaoCapacitacao.correspondeA ;
+          owl:onClass oris_es:Capacitacao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:PessoaEgressa.realizaCapacitacao ] ;
+          owl:onClass oris_es:PessoaEgressa ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] ;
+    owl:equivalentClass [ a owl:Class ;
+                          owl:unionOf (
+                              oris_es:ParticipacaoConcluida
+                              oris_es:ParticipacaoIniciada
+                              oris_es:ParticipacaoInterrompida
+                              oris_es:ParticipacaoSuspensa
+                          ) ] .
+
+oris_es:ParticipacaoIniciada a owl:Class, gufo:EventType ;
+    rdfs:label "ParticipacaoIniciada" ;
+    rdfs:comment "Participação iniciada e em andamento, inclusive após uma retomada." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:ParticipacaoCapacitacao .
+
+oris_es:ParticipacaoConcluida a owl:Class, gufo:EventType ;
+    rdfs:label "ParticipacaoConcluida" ;
+    rdfs:comment "Participação concluída com êxito; requer o evento de conclusão." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        oris_es:ParticipacaoCapacitacao,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ;
+          owl:someValuesFrom oris_es:ConclusaoCapacitacao ] .
+
+oris_es:ParticipacaoInterrompida a owl:Class, gufo:EventType ;
+    rdfs:label "ParticipacaoInterrompida" ;
+    rdfs:comment "Participação encerrada sem conclusão." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:ParticipacaoCapacitacao .
+
+oris_es:ParticipacaoSuspensa a owl:Class, gufo:EventType ;
+    rdfs:label "ParticipacaoSuspensa" ;
+    rdfs:comment "Participação temporariamente suspensa, passível de retomada." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:ParticipacaoCapacitacao .
+
+oris_es:InsercaoLaboral a owl:Class, gufo:Kind ;
+    rdfs:label "InsercaoLaboral" ;
+    rdfs:comment """Vínculo laboral de uma pessoa egressa, promovido por uma instituição.
+A instituição promotora também pode exercer o papel de empregador.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Relator,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:InsercaoLaboral.dataInicio ;
+          owl:cardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:InsercaoLaboral.dataFim ;
+          owl:maxCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:InsercaoLaboral.envolveTrabalhador ;
+          owl:onClass oris_es:PessoaEgressa ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:InsercaoLaboral.temInstituicaoPromotora ;
+          owl:onClass oris_es:Instituicao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:InsercaoLaboral.envolveEmpregador ;
+          owl:someValuesFrom oris_es:Empregador ] ;
+    owl:equivalentClass [ a owl:Class ;
+                          owl:unionOf (
+                              oris_es:InsercaoLaboralFormal
+                              oris_es:InsercaoLaboralInformal
+                          ) ] .
+
+oris_es:InsercaoLaboralFormal a owl:Class, gufo:SubKind ;
+    rdfs:label "InsercaoLaboralFormal" ;
+    rdfs:comment "Inserção cuja relação de emprego é formal." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:InsercaoLaboral .
+
+oris_es:InsercaoLaboralInformal a owl:Class, gufo:SubKind ;
+    rdfs:label "InsercaoLaboralInformal" ;
+    rdfs:comment "Inserção cuja relação de trabalho é informal." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf oris_es:InsercaoLaboral .
+
+oris_es:AcompanhamentoInstitucional a owl:Class, gufo:Kind ;
+    rdfs:label "AcompanhamentoInstitucional" ;
+    rdfs:comment "Relação de acompanhamento de uma pessoa egressa por uma instituição." ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Relator,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AcompanhamentoInstitucional.dataInicio ;
+          owl:cardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AcompanhamentoInstitucional.dataFim ;
+          owl:maxCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AcompanhamentoInstitucional.acompanha ;
+          owl:onClass oris_es:PessoaEgressa ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AcompanhamentoInstitucional.temInstituicaoResponsavel ;
+          owl:onClass oris_es:Instituicao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty [ owl:inverseOf oris_es:AtuacaoProfissional.integraAcompanhamento ] ;
+          owl:someValuesFrom oris_es:AtuacaoProfissional ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AcompanhamentoInstitucional.contaCom ;
+          owl:someValuesFrom oris_es:Profissional ] .
+
+oris_es:VinculoProfissional a owl:Class, gufo:Kind ;
+    rdfs:label "VinculoProfissional" ;
+    rdfs:comment """Vínculo de um profissional com uma instituição.
+Não se presume que todo vínculo seja empregatício: pode haver outras formas.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Relator,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:VinculoProfissional.dataInicio ;
+          owl:cardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:VinculoProfissional.dataFim ;
+          owl:maxCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:VinculoProfissional.vinculaInstituicao ;
+          owl:onClass oris_es:Instituicao ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:VinculoProfissional.vinculaProfissional ;
+          owl:onClass oris_es:Profissional ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+oris_es:AtuacaoProfissional a owl:Class, gufo:Kind ;
+    rdfs:label "AtuacaoProfissional" ;
+    rdfs:comment """Atuação de um profissional em um acompanhamento durante determinado período.
+Permite distinguir quem atuou no primeiro ano de quem ingressou depois.""" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:subClassOf
+        gufo:Relator,
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AtuacaoProfissional.dataInicio ;
+          owl:cardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AtuacaoProfissional.dataFim ;
+          owl:maxCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AtuacaoProfissional.integraAcompanhamento ;
+          owl:onClass oris_es:AcompanhamentoInstitucional ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+          owl:onProperty oris_es:AtuacaoProfissional.envolveProfissional ;
+          owl:onClass oris_es:Profissional ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( oris_es:ConclusaoCapacitacao oris_es:InicioCapacitacao ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( oris_es:InsercaoLaboralFormal oris_es:InsercaoLaboralInformal ) .
+
+oris_es:Organizacao.nome a owl:DatatypeProperty ;
+    rdfs:label "nome" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:Organizacao ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf gufo:hasQualityValue .
+
+oris_es:ProgramaServico.nome a owl:DatatypeProperty ;
+    rdfs:label "nome" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:ProgramaServico ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf gufo:hasQualityValue .
+
+oris_es:Capacitacao.nome a owl:DatatypeProperty ;
+    rdfs:label "nome" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:Capacitacao ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf gufo:hasQualityValue .
+
+oris_es:SaidaSistemaPrisional.ocorreuEm a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "ocorreuEm" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:SaidaSistemaPrisional ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasBeginPointInXSDDate, gufo:hasEndPointInXSDDate .
+
+oris_es:DisponibilizacaoServico.dataInicio a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataInicio" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:DisponibilizacaoServico ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasBeginPointInXSDDate .
+
+oris_es:DisponibilizacaoServico.dataFim a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataFim" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:DisponibilizacaoServico ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasEndPointInXSDDate .
+
+oris_es:EventoParticipacaoCapacitacao.ocorreuEm a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "ocorreuEm" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:EventoParticipacaoCapacitacao ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasBeginPointInXSDDate, gufo:hasEndPointInXSDDate .
+
+oris_es:InsercaoLaboral.dataInicio a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataInicio" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:InsercaoLaboral ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasBeginPointInXSDDate .
+
+oris_es:InsercaoLaboral.dataFim a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataFim" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:InsercaoLaboral ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasEndPointInXSDDate .
+
+oris_es:AcompanhamentoInstitucional.dataInicio a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataInicio" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AcompanhamentoInstitucional ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasBeginPointInXSDDate .
+
+oris_es:AcompanhamentoInstitucional.dataFim a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataFim" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AcompanhamentoInstitucional ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasEndPointInXSDDate .
+
+oris_es:VinculoProfissional.dataInicio a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataInicio" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:VinculoProfissional ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasBeginPointInXSDDate .
+
+oris_es:VinculoProfissional.dataFim a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataFim" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:VinculoProfissional ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasEndPointInXSDDate .
+
+oris_es:AtuacaoProfissional.dataInicio a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataInicio" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AtuacaoProfissional ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasBeginPointInXSDDate .
+
+oris_es:AtuacaoProfissional.dataFim a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:label "dataFim" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AtuacaoProfissional ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf gufo:hasEndPointInXSDDate .
+
+oris_es:Pessoa.saiuEm a owl:ObjectProperty, owl:InverseFunctionalProperty ;
+    rdfs:label "saiuEm" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:Pessoa ;
+    rdfs:range oris_es:SaidaSistemaPrisional ;
+    rdfs:subPropertyOf gufo:participatedIn .
+
+oris_es:DisponibilizacaoServico.beneficia a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "beneficia" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:DisponibilizacaoServico ;
+    rdfs:range oris_es:PessoaEgressa ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:DisponibilizacaoServico.temInstituicaoResponsavel a
+        owl:ObjectProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "temInstituicaoResponsavel" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:DisponibilizacaoServico ;
+    rdfs:range oris_es:Instituicao ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:DisponibilizacaoServico.disponibiliza a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "disponibiliza" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:DisponibilizacaoServico ;
+    rdfs:range oris_es:ProgramaServico ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao a
+        owl:ObjectProperty,
+        owl:InverseFunctionalProperty ;
+    rdfs:label "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:ParticipacaoCapacitacao ;
+    rdfs:range oris_es:EventoParticipacaoCapacitacao ;
+    rdfs:subPropertyOf [ owl:inverseOf gufo:constitutes ] .
+
+oris_es:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao a
+        owl:ObjectProperty,
+        owl:FunctionalProperty,
+        owl:InverseFunctionalProperty ;
+    rdfs:label "ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:ParticipacaoCapacitacao ;
+    rdfs:range oris_es:InicioCapacitacao ;
+    rdfs:subPropertyOf
+        [ owl:inverseOf gufo:constitutes ],
+        oris_es:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao .
+
+oris_es:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao a
+        owl:ObjectProperty,
+        owl:FunctionalProperty,
+        owl:InverseFunctionalProperty ;
+    rdfs:label "ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:ParticipacaoCapacitacao ;
+    rdfs:range oris_es:ConclusaoCapacitacao ;
+    rdfs:subPropertyOf
+        [ owl:inverseOf gufo:constitutes ],
+        oris_es:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao .
+
+oris_es:ParticipacaoCapacitacao.correspondeA a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "correspondeA" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:ParticipacaoCapacitacao ;
+    rdfs:range oris_es:Capacitacao .
+
+oris_es:PessoaEgressa.realizaCapacitacao a owl:ObjectProperty, owl:InverseFunctionalProperty ;
+    rdfs:label "realizaCapacitacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:PessoaEgressa ;
+    rdfs:range oris_es:ParticipacaoCapacitacao ;
+    rdfs:subPropertyOf gufo:participatedIn .
+
+oris_es:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao a
+        owl:ObjectProperty,
+        owl:InverseFunctionalProperty ;
+    rdfs:label "ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:ParticipacaoConcluida ;
+    rdfs:range oris_es:ConclusaoCapacitacao ;
+    rdfs:subPropertyOf
+        [ owl:inverseOf gufo:constitutes ],
+        oris_es:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao .
+
+oris_es:InsercaoLaboral.envolveTrabalhador a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "envolveTrabalhador" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:InsercaoLaboral ;
+    rdfs:range oris_es:PessoaEgressa ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:InsercaoLaboral.temInstituicaoPromotora a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "temInstituicaoPromotora" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:InsercaoLaboral ;
+    rdfs:range oris_es:Instituicao ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:InsercaoLaboral.envolveEmpregador a owl:ObjectProperty ;
+    rdfs:label "envolveEmpregador" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:InsercaoLaboral ;
+    rdfs:range oris_es:Empregador ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:AcompanhamentoInstitucional.acompanha a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "acompanha" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AcompanhamentoInstitucional ;
+    rdfs:range oris_es:PessoaEgressa ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:AcompanhamentoInstitucional.temInstituicaoResponsavel a
+        owl:ObjectProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "temInstituicaoResponsavel" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AcompanhamentoInstitucional ;
+    rdfs:range oris_es:Instituicao ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:VinculoProfissional.vinculaInstituicao a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "vinculaInstituicao" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:VinculoProfissional ;
+    rdfs:range oris_es:Instituicao ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:VinculoProfissional.vinculaProfissional a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "vinculaProfissional" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:VinculoProfissional ;
+    rdfs:range oris_es:Profissional ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:AtuacaoProfissional.integraAcompanhamento a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "integraAcompanhamento" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AtuacaoProfissional ;
+    rdfs:range oris_es:AcompanhamentoInstitucional ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:AtuacaoProfissional.envolveProfissional a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "envolveProfissional" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AtuacaoProfissional ;
+    rdfs:range oris_es:Profissional ;
+    rdfs:subPropertyOf gufo:mediates .
+
+oris_es:AcompanhamentoInstitucional.contaCom a owl:ObjectProperty, gufo:MaterialRelationshipType ;
+    rdfs:label "contaCom" ;
+    rdfs:isDefinedBy <https://w3id.org/oris-es> ;
+    rdfs:domain oris_es:AcompanhamentoInstitucional ;
+    rdfs:range oris_es:Profissional ;
+    gufo:isDerivedFrom oris_es:AtuacaoProfissional ;
+    owl:propertyChainAxiom (
+        [ owl:inverseOf oris_es:AtuacaoProfissional.integraAcompanhamento ]
+        oris_es:AtuacaoProfissional.envolveProfissional
+    ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        oris_es:AcompanhamentoInstitucional
+        oris_es:AtuacaoProfissional
+        oris_es:Capacitacao
+        oris_es:ConclusaoCapacitacao
+        oris_es:DisponibilizacaoServico
+        oris_es:InicioCapacitacao
+        oris_es:InsercaoLaboral
+        oris_es:Organizacao
+        oris_es:ParticipacaoCapacitacao
+        oris_es:Pessoa
+        oris_es:ProgramaServico
+        oris_es:SaidaSistemaPrisional
+        oris_es:TipoProfissional
+        oris_es:VinculoProfissional
+    ) .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+
+vann:preferredNamespaceUri a owl:AnnotationProperty .

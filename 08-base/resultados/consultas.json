@@ -1,0 +1,831 @@
+{
+  "CQ01": [
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0001",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0001",
+      "programa": "https://example.org/oris-es/dados/g01-servico",
+      "instituicao": "https://example.org/oris-es/dados/g01-instituicao",
+      "data": "2024-02-29"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0002",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0002",
+      "programa": "https://example.org/oris-es/dados/g01-servico",
+      "instituicao": "https://example.org/oris-es/dados/g01-instituicao",
+      "data": "2025-06-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0005",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0004",
+      "programa": "https://example.org/oris-es/dados/g02-servico",
+      "instituicao": "https://example.org/oris-es/dados/g02-instituicao",
+      "data": "2024-02-29"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0006",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0005",
+      "programa": "https://example.org/oris-es/dados/g02-servico",
+      "instituicao": "https://example.org/oris-es/dados/g02-instituicao",
+      "data": "2025-06-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0009",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0007",
+      "programa": "https://example.org/oris-es/dados/g03-servico",
+      "instituicao": "https://example.org/oris-es/dados/g03-instituicao",
+      "data": "2024-02-29"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0010",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0008",
+      "programa": "https://example.org/oris-es/dados/g03-servico",
+      "instituicao": "https://example.org/oris-es/dados/g03-instituicao",
+      "data": "2025-06-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0013",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0010",
+      "programa": "https://example.org/oris-es/dados/g04-servico",
+      "instituicao": "https://example.org/oris-es/dados/g04-instituicao",
+      "data": "2024-02-29"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0014",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0011",
+      "programa": "https://example.org/oris-es/dados/g04-servico",
+      "instituicao": "https://example.org/oris-es/dados/g04-instituicao",
+      "data": "2025-06-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0017",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0013",
+      "programa": "https://example.org/oris-es/dados/g05-servico",
+      "instituicao": "https://example.org/oris-es/dados/g05-instituicao",
+      "data": "2024-02-29"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0018",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0014",
+      "programa": "https://example.org/oris-es/dados/g05-servico",
+      "instituicao": "https://example.org/oris-es/dados/g05-instituicao",
+      "data": "2025-06-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0021",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0016",
+      "programa": "https://example.org/oris-es/dados/g06-servico",
+      "instituicao": "https://example.org/oris-es/dados/g06-instituicao",
+      "data": "2024-02-29"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0022",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0017",
+      "programa": "https://example.org/oris-es/dados/g06-servico",
+      "instituicao": "https://example.org/oris-es/dados/g06-instituicao",
+      "data": "2025-06-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0025",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0019",
+      "programa": "https://example.org/oris-es/dados/g07-servico",
+      "instituicao": "https://example.org/oris-es/dados/g07-instituicao",
+      "data": "2024-02-29"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0026",
+      "disponibilizacao": "https://example.org/oris-es/dados/disponibilizacao-0020",
+      "programa": "https://example.org/oris-es/dados/g07-servico",
+      "instituicao": "https://example.org/oris-es/dados/g07-instituicao",
+      "data": "2025-06-01"
+    }
+  ],
+  "CQ02": [
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0001",
+      "participacao": "https://example.org/oris-es/dados/participacao-0002",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "marco": "conclusao",
+      "data": "2024-06-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0001",
+      "participacao": "https://example.org/oris-es/dados/participacao-0002",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "marco": "inicio",
+      "data": "2024-03-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0002",
+      "participacao": "https://example.org/oris-es/dados/participacao-0001",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "marco": "inicio",
+      "data": "2025-06-02"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0002",
+      "saida": "https://example.org/oris-es/dados/saida-0003",
+      "participacao": "https://example.org/oris-es/dados/participacao-0003",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "marco": "conclusao",
+      "data": "2024-05-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0002",
+      "saida": "https://example.org/oris-es/dados/saida-0003",
+      "participacao": "https://example.org/oris-es/dados/participacao-0003",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "marco": "inicio",
+      "data": "2024-02-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0002",
+      "saida": "https://example.org/oris-es/dados/saida-0003",
+      "participacao": "https://example.org/oris-es/dados/participacao-0005",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "marco": "inicio",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0003",
+      "saida": "https://example.org/oris-es/dados/saida-0004",
+      "participacao": "https://example.org/oris-es/dados/participacao-0004",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "marco": "inicio",
+      "data": "2024-03-20"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0005",
+      "participacao": "https://example.org/oris-es/dados/participacao-0007",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "marco": "conclusao",
+      "data": "2024-06-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0005",
+      "participacao": "https://example.org/oris-es/dados/participacao-0007",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "marco": "inicio",
+      "data": "2024-03-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0006",
+      "participacao": "https://example.org/oris-es/dados/participacao-0006",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "marco": "inicio",
+      "data": "2025-06-02"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0005",
+      "saida": "https://example.org/oris-es/dados/saida-0007",
+      "participacao": "https://example.org/oris-es/dados/participacao-0008",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "marco": "conclusao",
+      "data": "2024-05-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0005",
+      "saida": "https://example.org/oris-es/dados/saida-0007",
+      "participacao": "https://example.org/oris-es/dados/participacao-0008",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "marco": "inicio",
+      "data": "2024-02-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0005",
+      "saida": "https://example.org/oris-es/dados/saida-0007",
+      "participacao": "https://example.org/oris-es/dados/participacao-0010",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "marco": "inicio",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0006",
+      "saida": "https://example.org/oris-es/dados/saida-0008",
+      "participacao": "https://example.org/oris-es/dados/participacao-0009",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "marco": "inicio",
+      "data": "2024-03-20"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0009",
+      "participacao": "https://example.org/oris-es/dados/participacao-0012",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "marco": "conclusao",
+      "data": "2024-06-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0009",
+      "participacao": "https://example.org/oris-es/dados/participacao-0012",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "marco": "inicio",
+      "data": "2024-03-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0010",
+      "participacao": "https://example.org/oris-es/dados/participacao-0011",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "marco": "inicio",
+      "data": "2025-06-02"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0008",
+      "saida": "https://example.org/oris-es/dados/saida-0011",
+      "participacao": "https://example.org/oris-es/dados/participacao-0013",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "marco": "conclusao",
+      "data": "2024-05-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0008",
+      "saida": "https://example.org/oris-es/dados/saida-0011",
+      "participacao": "https://example.org/oris-es/dados/participacao-0013",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "marco": "inicio",
+      "data": "2024-02-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0008",
+      "saida": "https://example.org/oris-es/dados/saida-0011",
+      "participacao": "https://example.org/oris-es/dados/participacao-0015",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "marco": "inicio",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0009",
+      "saida": "https://example.org/oris-es/dados/saida-0012",
+      "participacao": "https://example.org/oris-es/dados/participacao-0014",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "marco": "inicio",
+      "data": "2024-03-20"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0013",
+      "participacao": "https://example.org/oris-es/dados/participacao-0017",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "marco": "conclusao",
+      "data": "2024-06-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0013",
+      "participacao": "https://example.org/oris-es/dados/participacao-0017",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "marco": "inicio",
+      "data": "2024-03-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0014",
+      "participacao": "https://example.org/oris-es/dados/participacao-0016",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "marco": "inicio",
+      "data": "2025-06-02"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0011",
+      "saida": "https://example.org/oris-es/dados/saida-0015",
+      "participacao": "https://example.org/oris-es/dados/participacao-0018",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "marco": "conclusao",
+      "data": "2024-05-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0011",
+      "saida": "https://example.org/oris-es/dados/saida-0015",
+      "participacao": "https://example.org/oris-es/dados/participacao-0018",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "marco": "inicio",
+      "data": "2024-02-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0011",
+      "saida": "https://example.org/oris-es/dados/saida-0015",
+      "participacao": "https://example.org/oris-es/dados/participacao-0020",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "marco": "inicio",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0012",
+      "saida": "https://example.org/oris-es/dados/saida-0016",
+      "participacao": "https://example.org/oris-es/dados/participacao-0019",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "marco": "inicio",
+      "data": "2024-03-20"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0017",
+      "participacao": "https://example.org/oris-es/dados/participacao-0022",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "marco": "conclusao",
+      "data": "2024-06-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0017",
+      "participacao": "https://example.org/oris-es/dados/participacao-0022",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "marco": "inicio",
+      "data": "2024-03-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0018",
+      "participacao": "https://example.org/oris-es/dados/participacao-0021",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "marco": "inicio",
+      "data": "2025-06-02"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0014",
+      "saida": "https://example.org/oris-es/dados/saida-0019",
+      "participacao": "https://example.org/oris-es/dados/participacao-0023",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "marco": "conclusao",
+      "data": "2024-05-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0014",
+      "saida": "https://example.org/oris-es/dados/saida-0019",
+      "participacao": "https://example.org/oris-es/dados/participacao-0023",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "marco": "inicio",
+      "data": "2024-02-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0014",
+      "saida": "https://example.org/oris-es/dados/saida-0019",
+      "participacao": "https://example.org/oris-es/dados/participacao-0025",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "marco": "inicio",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0015",
+      "saida": "https://example.org/oris-es/dados/saida-0020",
+      "participacao": "https://example.org/oris-es/dados/participacao-0024",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "marco": "inicio",
+      "data": "2024-03-20"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0021",
+      "participacao": "https://example.org/oris-es/dados/participacao-0027",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "marco": "conclusao",
+      "data": "2024-06-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0021",
+      "participacao": "https://example.org/oris-es/dados/participacao-0027",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "marco": "inicio",
+      "data": "2024-03-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0022",
+      "participacao": "https://example.org/oris-es/dados/participacao-0026",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "marco": "inicio",
+      "data": "2025-06-02"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0017",
+      "saida": "https://example.org/oris-es/dados/saida-0023",
+      "participacao": "https://example.org/oris-es/dados/participacao-0028",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "marco": "conclusao",
+      "data": "2024-05-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0017",
+      "saida": "https://example.org/oris-es/dados/saida-0023",
+      "participacao": "https://example.org/oris-es/dados/participacao-0028",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "marco": "inicio",
+      "data": "2024-02-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0017",
+      "saida": "https://example.org/oris-es/dados/saida-0023",
+      "participacao": "https://example.org/oris-es/dados/participacao-0030",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "marco": "inicio",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0018",
+      "saida": "https://example.org/oris-es/dados/saida-0024",
+      "participacao": "https://example.org/oris-es/dados/participacao-0029",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "marco": "inicio",
+      "data": "2024-03-20"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0025",
+      "participacao": "https://example.org/oris-es/dados/participacao-0032",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "marco": "conclusao",
+      "data": "2024-06-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0025",
+      "participacao": "https://example.org/oris-es/dados/participacao-0032",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "marco": "inicio",
+      "data": "2024-03-10"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0026",
+      "participacao": "https://example.org/oris-es/dados/participacao-0031",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "marco": "inicio",
+      "data": "2025-06-02"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0020",
+      "saida": "https://example.org/oris-es/dados/saida-0027",
+      "participacao": "https://example.org/oris-es/dados/participacao-0033",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "marco": "conclusao",
+      "data": "2024-05-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0020",
+      "saida": "https://example.org/oris-es/dados/saida-0027",
+      "participacao": "https://example.org/oris-es/dados/participacao-0033",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "marco": "inicio",
+      "data": "2024-02-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0020",
+      "saida": "https://example.org/oris-es/dados/saida-0027",
+      "participacao": "https://example.org/oris-es/dados/participacao-0035",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "marco": "inicio",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0021",
+      "saida": "https://example.org/oris-es/dados/saida-0028",
+      "participacao": "https://example.org/oris-es/dados/participacao-0034",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "marco": "inicio",
+      "data": "2024-03-20"
+    }
+  ],
+  "CQ03": [
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0001",
+      "insercao": "https://example.org/oris-es/dados/insercao-0001",
+      "empregador": "https://example.org/oris-es/dados/g01-empresa",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0005",
+      "insercao": "https://example.org/oris-es/dados/insercao-0005",
+      "empregador": "https://example.org/oris-es/dados/g02-empresa",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0009",
+      "insercao": "https://example.org/oris-es/dados/insercao-0009",
+      "empregador": "https://example.org/oris-es/dados/g03-empresa",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0013",
+      "insercao": "https://example.org/oris-es/dados/insercao-0013",
+      "empregador": "https://example.org/oris-es/dados/g04-empresa",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0017",
+      "insercao": "https://example.org/oris-es/dados/insercao-0017",
+      "empregador": "https://example.org/oris-es/dados/g05-empresa",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0021",
+      "insercao": "https://example.org/oris-es/dados/insercao-0021",
+      "empregador": "https://example.org/oris-es/dados/g06-empresa",
+      "data": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0025",
+      "insercao": "https://example.org/oris-es/dados/insercao-0025",
+      "empregador": "https://example.org/oris-es/dados/g07-empresa",
+      "data": "2024-07-01"
+    }
+  ],
+  "CQ04": [
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0001",
+      "participacao": "https://example.org/oris-es/dados/participacao-0002",
+      "capacitacao": "https://example.org/oris-es/dados/g01-curso",
+      "conclusao": "2024-06-10",
+      "insercao": "https://example.org/oris-es/dados/insercao-0001",
+      "inicioLaboral": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0005",
+      "participacao": "https://example.org/oris-es/dados/participacao-0007",
+      "capacitacao": "https://example.org/oris-es/dados/g02-curso",
+      "conclusao": "2024-06-10",
+      "insercao": "https://example.org/oris-es/dados/insercao-0005",
+      "inicioLaboral": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0009",
+      "participacao": "https://example.org/oris-es/dados/participacao-0012",
+      "capacitacao": "https://example.org/oris-es/dados/g03-curso",
+      "conclusao": "2024-06-10",
+      "insercao": "https://example.org/oris-es/dados/insercao-0009",
+      "inicioLaboral": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0013",
+      "participacao": "https://example.org/oris-es/dados/participacao-0017",
+      "capacitacao": "https://example.org/oris-es/dados/g04-curso",
+      "conclusao": "2024-06-10",
+      "insercao": "https://example.org/oris-es/dados/insercao-0013",
+      "inicioLaboral": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0017",
+      "participacao": "https://example.org/oris-es/dados/participacao-0022",
+      "capacitacao": "https://example.org/oris-es/dados/g05-curso",
+      "conclusao": "2024-06-10",
+      "insercao": "https://example.org/oris-es/dados/insercao-0017",
+      "inicioLaboral": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0021",
+      "participacao": "https://example.org/oris-es/dados/participacao-0027",
+      "capacitacao": "https://example.org/oris-es/dados/g06-curso",
+      "conclusao": "2024-06-10",
+      "insercao": "https://example.org/oris-es/dados/insercao-0021",
+      "inicioLaboral": "2024-07-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0025",
+      "participacao": "https://example.org/oris-es/dados/participacao-0032",
+      "capacitacao": "https://example.org/oris-es/dados/g07-curso",
+      "conclusao": "2024-06-10",
+      "insercao": "https://example.org/oris-es/dados/insercao-0025",
+      "inicioLaboral": "2024-07-01"
+    }
+  ],
+  "CQ05": [
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0001",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0001",
+      "instituicao": "https://example.org/oris-es/dados/g01-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g01-dentista",
+      "atuacao": "https://example.org/oris-es/dados/g01-atuacao-dentista",
+      "inicioAtuacao": "2024-08-02",
+      "fimAtuacao": "2024-08-31"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0001",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0001",
+      "instituicao": "https://example.org/oris-es/dados/g01-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g01-psicologa",
+      "atuacao": "https://example.org/oris-es/dados/g01-atuacao-psicologa",
+      "inicioAtuacao": "2024-02-29",
+      "fimAtuacao": "2024-08-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0001",
+      "saida": "https://example.org/oris-es/dados/saida-0002",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0001",
+      "instituicao": "https://example.org/oris-es/dados/g01-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g01-advogado",
+      "atuacao": "https://example.org/oris-es/dados/g01-atuacao-advogado",
+      "inicioAtuacao": "2025-03-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0005",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0002",
+      "instituicao": "https://example.org/oris-es/dados/g02-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g02-dentista",
+      "atuacao": "https://example.org/oris-es/dados/g02-atuacao-dentista",
+      "inicioAtuacao": "2024-08-02",
+      "fimAtuacao": "2024-08-31"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0005",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0002",
+      "instituicao": "https://example.org/oris-es/dados/g02-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g02-psicologa",
+      "atuacao": "https://example.org/oris-es/dados/g02-atuacao-psicologa",
+      "inicioAtuacao": "2024-02-29",
+      "fimAtuacao": "2024-08-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0004",
+      "saida": "https://example.org/oris-es/dados/saida-0006",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0002",
+      "instituicao": "https://example.org/oris-es/dados/g02-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g02-advogado",
+      "atuacao": "https://example.org/oris-es/dados/g02-atuacao-advogado",
+      "inicioAtuacao": "2025-03-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0009",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0003",
+      "instituicao": "https://example.org/oris-es/dados/g03-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g03-dentista",
+      "atuacao": "https://example.org/oris-es/dados/g03-atuacao-dentista",
+      "inicioAtuacao": "2024-08-02",
+      "fimAtuacao": "2024-08-31"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0009",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0003",
+      "instituicao": "https://example.org/oris-es/dados/g03-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g03-psicologa",
+      "atuacao": "https://example.org/oris-es/dados/g03-atuacao-psicologa",
+      "inicioAtuacao": "2024-02-29",
+      "fimAtuacao": "2024-08-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0007",
+      "saida": "https://example.org/oris-es/dados/saida-0010",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0003",
+      "instituicao": "https://example.org/oris-es/dados/g03-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g03-advogado",
+      "atuacao": "https://example.org/oris-es/dados/g03-atuacao-advogado",
+      "inicioAtuacao": "2025-03-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0013",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0004",
+      "instituicao": "https://example.org/oris-es/dados/g04-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g04-dentista",
+      "atuacao": "https://example.org/oris-es/dados/g04-atuacao-dentista",
+      "inicioAtuacao": "2024-08-02",
+      "fimAtuacao": "2024-08-31"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0013",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0004",
+      "instituicao": "https://example.org/oris-es/dados/g04-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g04-psicologa",
+      "atuacao": "https://example.org/oris-es/dados/g04-atuacao-psicologa",
+      "inicioAtuacao": "2024-02-29",
+      "fimAtuacao": "2024-08-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0010",
+      "saida": "https://example.org/oris-es/dados/saida-0014",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0004",
+      "instituicao": "https://example.org/oris-es/dados/g04-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g04-advogado",
+      "atuacao": "https://example.org/oris-es/dados/g04-atuacao-advogado",
+      "inicioAtuacao": "2025-03-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0017",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0005",
+      "instituicao": "https://example.org/oris-es/dados/g05-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g05-dentista",
+      "atuacao": "https://example.org/oris-es/dados/g05-atuacao-dentista",
+      "inicioAtuacao": "2024-08-02",
+      "fimAtuacao": "2024-08-31"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0017",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0005",
+      "instituicao": "https://example.org/oris-es/dados/g05-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g05-psicologa",
+      "atuacao": "https://example.org/oris-es/dados/g05-atuacao-psicologa",
+      "inicioAtuacao": "2024-02-29",
+      "fimAtuacao": "2024-08-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0013",
+      "saida": "https://example.org/oris-es/dados/saida-0018",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0005",
+      "instituicao": "https://example.org/oris-es/dados/g05-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g05-advogado",
+      "atuacao": "https://example.org/oris-es/dados/g05-atuacao-advogado",
+      "inicioAtuacao": "2025-03-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0021",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0006",
+      "instituicao": "https://example.org/oris-es/dados/g06-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g06-dentista",
+      "atuacao": "https://example.org/oris-es/dados/g06-atuacao-dentista",
+      "inicioAtuacao": "2024-08-02",
+      "fimAtuacao": "2024-08-31"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0021",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0006",
+      "instituicao": "https://example.org/oris-es/dados/g06-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g06-psicologa",
+      "atuacao": "https://example.org/oris-es/dados/g06-atuacao-psicologa",
+      "inicioAtuacao": "2024-02-29",
+      "fimAtuacao": "2024-08-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0016",
+      "saida": "https://example.org/oris-es/dados/saida-0022",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0006",
+      "instituicao": "https://example.org/oris-es/dados/g06-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g06-advogado",
+      "atuacao": "https://example.org/oris-es/dados/g06-atuacao-advogado",
+      "inicioAtuacao": "2025-03-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0025",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0007",
+      "instituicao": "https://example.org/oris-es/dados/g07-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g07-dentista",
+      "atuacao": "https://example.org/oris-es/dados/g07-atuacao-dentista",
+      "inicioAtuacao": "2024-08-02",
+      "fimAtuacao": "2024-08-31"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0025",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0007",
+      "instituicao": "https://example.org/oris-es/dados/g07-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g07-psicologa",
+      "atuacao": "https://example.org/oris-es/dados/g07-atuacao-psicologa",
+      "inicioAtuacao": "2024-02-29",
+      "fimAtuacao": "2024-08-01"
+    },
+    {
+      "pessoa": "https://example.org/oris-es/dados/pessoa-ficticia-0019",
+      "saida": "https://example.org/oris-es/dados/saida-0026",
+      "acompanhamento": "https://example.org/oris-es/dados/acompanhamento-0007",
+      "instituicao": "https://example.org/oris-es/dados/g07-instituicao",
+      "profissional": "https://example.org/oris-es/dados/g07-advogado",
+      "atuacao": "https://example.org/oris-es/dados/g07-atuacao-advogado",
+      "inicioAtuacao": "2025-03-01"
+    }
+  ]
+}

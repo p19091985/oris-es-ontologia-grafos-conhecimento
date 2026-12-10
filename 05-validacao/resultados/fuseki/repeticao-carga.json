@@ -1,0 +1,10 @@
+{
+  "grafo_antes": 0,
+  "apos_primeira_carga": 949,
+  "apos_segunda_carga": 949,
+  "grafos_isomorfos": true,
+  "respostas_iguais": true,
+  "operacao": "PUT no grafo padrão dedicado",
+  "triplas_instancias": 141,
+  "csv_equivalente_ao_rdf": true
+}

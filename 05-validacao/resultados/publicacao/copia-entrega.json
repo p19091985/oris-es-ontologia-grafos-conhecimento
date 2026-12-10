@@ -1,0 +1,15 @@
+{
+  "data": "2026-12-10T22:54:00.773447-03:00",
+  "testes_aprovados": [
+    "Fontes de entrega com scripts locais reproduzem o site, o pacote e as oito pastas",
+    "Checklist, verificação do PDF e Markdown de apoio permanecem na origem e ficam fora do ZIP e do destino",
+    "Reinclusão acidental de apoio local na lista é recusada antes de alterar o destino",
+    "Nova cópia remove os arquivos internos anteriormente gerenciados e preserva os originais",
+    "Alteração no Turtle propaga para pyLODE das duas distribuições e RDF/XML",
+    "Edição externa no destino é recusada e permanece intacta",
+    "Destino não vazio sem controle de entrega é recusado sem perda de dados"
+  ],
+  "quantidade_testes": 7,
+  "isolamento": "Somente cópias temporárias; não altera o Turtle canônico nem faz push.",
+  "sha256_script": "c69197aeecd85ae26fa08bc734fa237532e4f820589f5b3392e72e93245433f7"
+}

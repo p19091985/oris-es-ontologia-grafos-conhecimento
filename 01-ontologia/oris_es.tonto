@@ -1,0 +1,243 @@
+/// Ontologia de referência para o recorte de reinserção social da proposta ORIS-ES.
+/// @label ORIS-ES
+/// @namespace https://w3id.org/oris-es#
+ontology oris_es
+
+// Base desta revisão: proposta de Fabio e Patrik, desenho anotado e áudio.
+// O áudio explicita Organizacao como kind, com Instituicao e Empregador como
+// papéis compatíveis. As demais decisões abaixo conciliam o desenho com as CQs.
+// O recorte temporal é aplicado nas consultas, com uma saída de referência
+// escolhida explicitamente; não restringe toda a vida dos indivíduos a um ano.
+
+// ---------------------------------------------------------------------
+// Pessoas, organizações e atuação profissional
+// ---------------------------------------------------------------------
+
+kind Pessoa
+
+/// Pessoa que, após a experiência prisional, necessita de políticas públicas
+/// em decorrência dessa experiência, no recorte definido pela proposta.
+/// Ter saído da prisão, isoladamente, não afirma a necessidade de apoio.
+role PessoaEgressa specializes Pessoa
+
+/// Pessoa no exercício de atuação profissional no acompanhamento.
+role Profissional specializes Pessoa
+
+/// Tipos de atuação profissional; as instâncias deste tipo são os papéis abaixo.
+/// A classificação admite outras atuações e mais de uma atuação por pessoa.
+type TipoProfissional
+
+role Advogado (instanceOf TipoProfissional) specializes Profissional
+role Dentista (instanceOf TipoProfissional) specializes Profissional
+role Psicologo (instanceOf TipoProfissional) specializes Profissional
+
+// Lista aberta e sobreponível: não é uma partição completa nem disjunta.
+genset AtuacoesProfissionais {
+    general Profissional
+    categorizer TipoProfissional
+    specifics Advogado, Dentista, Psicologo
+}
+
+kind Organizacao {
+    nome: string [1..*]
+}
+
+/// Organização que oferece programas/serviços ou promove o acompanhamento.
+role Instituicao specializes Organizacao
+
+/// Organização que emprega uma pessoa em uma inserção laboral.
+role Empregador specializes Organizacao
+
+// Instituicao e Empregador não são disjuntos e um não especializa o outro.
+// Uma mesma organização pode exercer ambos os papéis na mesma inserção.
+
+kind ProgramaServico {
+    nome: string [1..*]
+}
+
+/// Oferta formativa identificável, como um curso ou uma turma ofertada.
+/// Várias pessoas podem participar da mesma capacitação em processos distintos.
+/// Os eventos são os marcos da participação; não se confundem com a oferta.
+kind Capacitacao {
+    nome: string [1..*]
+}
+
+// ---------------------------------------------------------------------
+// Saída prisional e história da pessoa
+// ---------------------------------------------------------------------
+
+event SaidaSistemaPrisional {
+    @begin @end ocorreuEm: const date
+}
+
+// Cada saída pertence a exatamente uma pessoa; uma pessoa pode ter várias.
+// A história permanece vinculada a Pessoa mesmo quando seus papéis terminam.
+@participation relation Pessoa (const) [1] -- saiuEm -- [0..*] (addOnly) SaidaSistemaPrisional
+
+// ---------------------------------------------------------------------
+// Disponibilização de programas e serviços — CQ01
+// ---------------------------------------------------------------------
+
+/// Disponibilização de um programa ou serviço a uma pessoa por uma instituição.
+/// Disponibilização não implica encaminhamento, participação ou atendimento.
+relator DisponibilizacaoServico {
+    @mediation [0..*] -- beneficia -- [1] (const pessoaBeneficiaria) PessoaEgressa
+    @mediation [0..*] -- temInstituicaoResponsavel -- [1] (const instituicaoResponsavel) Instituicao
+    @mediation [0..*] -- disponibiliza -- [1] (const programaDisponibilizado) ProgramaServico
+
+    @begin dataInicio: const date
+    @end dataFim: const date [0..1]
+}
+
+// ---------------------------------------------------------------------
+// Capacitação: oferta, processo individual, eventos e fases — CQ02/CQ04
+// ---------------------------------------------------------------------
+
+/// Marco efetivamente ocorrido na participação de uma pessoa em capacitação.
+/// Cada marco constitui um único processo individual.
+category EventoParticipacaoCapacitacao of events {
+    @begin @end ocorreuEm: const date
+}
+
+event InicioCapacitacao specializes EventoParticipacaoCapacitacao
+event ConclusaoCapacitacao specializes EventoParticipacaoCapacitacao
+
+// Não completo: outros eventos podem constituir a participação.
+disjoint genset MarcosParticipacao where InicioCapacitacao, ConclusaoCapacitacao specializes EventoParticipacaoCapacitacao
+
+/// Processo individual de participação em uma única oferta de capacitação.
+/// Acumula eventos já ocorridos, com um início e no máximo uma conclusão.
+process ParticipacaoCapacitacao {
+    @constitution (const) [1] -- [1..*] (addOnly eventos) EventoParticipacaoCapacitacao
+    @constitution (const) [1] -- [1] (const inicio subsets eventos) InicioCapacitacao
+    @constitution (const) [1] -- [0..1] (addOnly conclusao subsets eventos) ConclusaoCapacitacao
+
+    [0..*] -- correspondeA -- [1] (const capacitacao) Capacitacao
+}
+
+// A pessoa participa da capacitação no papel de pessoa egressa.
+@participation relation PessoaEgressa (const) [1] -- realizaCapacitacao -- [0..*] (addOnly) ParticipacaoCapacitacao
+
+/// Participação iniciada e em andamento, inclusive após uma retomada.
+phase ParticipacaoIniciada specializes ParticipacaoCapacitacao
+
+/// Participação concluída com êxito; requer o evento de conclusão.
+phase ParticipacaoConcluida specializes ParticipacaoCapacitacao {
+    @constitution (const) [1] -- [1] (const conclusaoEfetiva subsets ParticipacaoCapacitacao.conclusao) ConclusaoCapacitacao
+}
+
+/// Participação encerrada sem conclusão.
+phase ParticipacaoInterrompida specializes ParticipacaoCapacitacao
+
+/// Participação temporariamente suspensa, passível de retomada.
+phase ParticipacaoSuspensa specializes ParticipacaoCapacitacao
+
+disjoint complete genset FasesParticipacaoCapacitacao where ParticipacaoIniciada, ParticipacaoConcluida, ParticipacaoInterrompida, ParticipacaoSuspensa specializes ParticipacaoCapacitacao
+
+// As datas de início e conclusão vêm de inicio.ocorreuEm e conclusao.ocorreuEm.
+// Não são duplicadas como atributos independentes do processo.
+// A fase atual não substitui o histórico: uma participação hoje concluída
+// também responde à pergunta sobre o início quando esse evento está na janela.
+
+// ---------------------------------------------------------------------
+// Inserção laboral e suas modalidades — CQ03/CQ04
+// ---------------------------------------------------------------------
+
+/// Vínculo laboral de uma pessoa egressa, promovido por uma instituição.
+/// A instituição promotora também pode exercer o papel de empregador.
+relator InsercaoLaboral {
+    @mediation [0..*] -- envolveTrabalhador -- [1] (const trabalhador) PessoaEgressa
+    @mediation [0..*] -- temInstituicaoPromotora -- [1] (const instituicaoPromotora) Instituicao
+    @mediation [1..*] -- envolveEmpregador -- [1..*] (const empregadores) Empregador
+
+    @begin dataInicio: const date
+    @end dataFim: const date [0..1]
+}
+
+/// Inserção cuja relação de emprego é formal.
+subkind InsercaoLaboralFormal specializes InsercaoLaboral
+
+/// Inserção cuja relação de trabalho é informal.
+subkind InsercaoLaboralInformal specializes InsercaoLaboral
+
+// Leitura adotada para "subkind" junto a InsercaoLaboral.
+// Toda inserção laboral pertence a exatamente uma das modalidades, formal ou informal.
+// Ausência de classificação como formal não autoriza classificá-la como informal.
+disjoint complete genset ModalidadesInsercaoLaboral where InsercaoLaboralFormal, InsercaoLaboralInformal specializes InsercaoLaboral
+
+// ---------------------------------------------------------------------
+// Acompanhamento institucional e atuação datada — CQ05
+// ---------------------------------------------------------------------
+
+/// Relação de acompanhamento de uma pessoa egressa por uma instituição.
+relator AcompanhamentoInstitucional {
+    @mediation [0..*] -- acompanha -- [1] (const pessoaAcompanhada) PessoaEgressa
+    @mediation [0..*] -- temInstituicaoResponsavel -- [1] (const instituicaoResponsavel) Instituicao
+
+    @begin dataInicio: const date
+    @end dataFim: const date [0..1]
+}
+
+/// Vínculo de um profissional com uma instituição.
+/// Não se presume que todo vínculo seja empregatício: pode haver outras formas.
+relator VinculoProfissional {
+    @mediation [0..*] -- vinculaInstituicao -- [1] (const instituicao) Instituicao
+    @mediation [1..*] -- vinculaProfissional -- [1] (const profissional) Profissional
+
+    @begin dataInicio: const date
+    @end dataFim: const date [0..1]
+}
+
+/// Atuação de um profissional em um acompanhamento durante determinado período.
+/// Permite distinguir quem atuou no primeiro ano de quem ingressou depois.
+relator AtuacaoProfissional {
+    @mediation [1..*] -- integraAcompanhamento -- [1] (const acompanhamento) AcompanhamentoInstitucional
+    @mediation [1..*] -- envolveProfissional -- [1] (const profissional) Profissional
+
+    @begin dataInicio: const date
+    @end dataFim: const date [0..1]
+}
+
+@material relation AcompanhamentoInstitucional [1..*] -- contaCom -- [1..*] Profissional derivedFrom AtuacaoProfissional
+
+// ---------------------------------------------------------------------
+// Cobertura das questões e regras para a avaliação com exemplos
+// ---------------------------------------------------------------------
+
+// Parâmetros obrigatórios das consultas: pessoa e saída de referência.
+// A saída escolhida deve estar ligada à própria pessoa por Pessoa.saiuEm.
+// Não escolher implicitamente a última saída nem misturar janelas de saídas.
+// Identificar a saída de referência também nos resultados.
+//
+// Convenção operacional desta versão: primeiro ano = [S, aniversario(S)).
+// S é a data da saída escolhida. O aniversário é um ano de calendário depois;
+// para 29/02 sem correspondente no ano seguinte, adota-se 28/02.
+// Como os valores são datas, fatos no mesmo dia da saída entram na janela;
+// a ordem dentro de um mesmo dia não é inferida. Não se usa "365 dias".
+//
+// CQ01: DisponibilizacaoServico beneficia a pessoa; dataInicio na janela.
+// Retornar programaDisponibilizado e instituicaoResponsavel.
+// CQ02: a pessoa realizaCapacitacao; inicio/conclusao.ocorreuEm na janela.
+// Retornar a Capacitacao ligada por correspondeA e distinguir início/conclusão.
+// CQ03: InsercaoLaboralFormal envolveTrabalhador e dataInicio na janela.
+// CQ04: conclusão de uma participação e início de uma inserção da mesma pessoa,
+// ambos na janela, com inicioLaboral > conclusao.ocorreuEm.
+// CQ05: acompanhamento da pessoa e atuação profissional com interseção temporal
+// não vazia com a janela. Retornar instituição e profissionais desses períodos.
+// Em consultas por datas, dataFim é o último dia considerado no período;
+// um fim ausente deixa o período aberto. Não inferir horários a partir das datas.
+// Participação profissional não é sinônimo de presença em atendimento pontual.
+//
+// Restrições de domínio adicionais, não todas expressáveis nesta sintaxe:
+// - a pessoa participou como egressa no contexto temporal considerado;
+// - datas finais não precedem datas iniciais;
+// - a conclusão não precede o início e corresponde à fase concluída;
+// - fases iniciada, suspensa e interrompida não têm conclusão bem-sucedida;
+// - a atuação profissional está contida no período do acompanhamento;
+// - o profissional possui vínculo com a mesma instituição nesse período.
+// A validação Tonto verifica o modelo; esses critérios também precisam ser
+// verificados nos exemplos/consultas. Eles não são executados por comentários.
+//
+// Fora do escopo: trajetória prisional, preparação para a liberdade,
+// encaminhamentos, atendimentos pontuais, acesso efetivo aos demais serviços,
+// acompanhamento de familiares e integração técnica de bases.

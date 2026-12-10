@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.entrega-gerenciada.json
+*.aux
+/02-documentacao/relatorio/*.log
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk

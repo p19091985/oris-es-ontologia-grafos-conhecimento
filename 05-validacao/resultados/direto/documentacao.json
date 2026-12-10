@@ -1,0 +1,19 @@
+{
+  "gerador": "pyLODE 3.6.1",
+  "titulo_unico": true,
+  "turtle_sha256": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+  "ajuste_editorial": "Tooltips de VANN e de idioma, modificação e citação em DCTERMS substituídos por descrições explícitas; nenhuma alteração de axiomas.",
+  "tooltips_indefinidos": 0,
+  "diagramas_conceituais": 4,
+  "grafos_instancias": 3,
+  "grafo_complementar_gephi": 1,
+  "implementacoes_complementares": [
+    "Fuseki/TDB2",
+    "Neo4j",
+    "Gephi"
+  ],
+  "consultas_sparql": 5,
+  "consultas_cypher": 5,
+  "tabelas_resultados": 5,
+  "origem_resultados": "CSVs das execuções SPARQL e Neo4j; não são resultados calculados pelo navegador."
+}

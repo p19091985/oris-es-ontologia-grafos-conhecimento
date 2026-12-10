@@ -1,0 +1,330 @@
+@prefix oris: <https://w3id.org/oris-es#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+oris:AcompanhamentoInstitucionalShape a sh:NodeShape ;
+    sh:property [ sh:class oris:PessoaEgressa ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:AcompanhamentoInstitucional.acompanha ],
+        [ sh:class oris:AtuacaoProfissional ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:AtuacaoProfissional.integraAcompanhamento ] ],
+        [ sh:class oris:Profissional ;
+            sh:minCount 1 ;
+            sh:path oris:AcompanhamentoInstitucional.contaCom ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 0 ;
+            sh:path oris:AcompanhamentoInstitucional.dataFim ],
+        [ sh:class oris:Instituicao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:AcompanhamentoInstitucional.dataInicio ] ;
+    sh:sparql [ sh:message "Cada profissional declarado em contaCom deve ter atuação neste acompanhamento."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:AcompanhamentoInstitucional.contaCom ?p . FILTER NOT EXISTS { ?a oris:AtuacaoProfissional.integraAcompanhamento $this ; oris:AtuacaoProfissional.envolveProfissional ?p . } }""" ],
+        [ sh:message "O fim deve ser igual ou posterior ao início."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:AcompanhamentoInstitucional.dataInicio ?i ; oris:AcompanhamentoInstitucional.dataFim ?f . FILTER(?f < ?i) }""" ] ;
+    sh:targetClass oris:AcompanhamentoInstitucional .
+
+oris:AtuacaoProfissionalShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 0 ;
+            sh:path oris:AtuacaoProfissional.dataFim ],
+        [ sh:class oris:Profissional ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:AtuacaoProfissional.envolveProfissional ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:AtuacaoProfissional.dataInicio ],
+        [ sh:class oris:AcompanhamentoInstitucional ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:AtuacaoProfissional.integraAcompanhamento ] ;
+    sh:sparql [ sh:message "O fim deve ser igual ou posterior ao início."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:AtuacaoProfissional.dataInicio ?i ; oris:AtuacaoProfissional.dataFim ?f . FILTER(?f < ?i) }""" ],
+        [ sh:message "Um vínculo com a mesma instituição deve cobrir todo o período da atuação."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:AtuacaoProfissional.integraAcompanhamento ?a ; oris:AtuacaoProfissional.envolveProfissional ?p ; oris:AtuacaoProfissional.dataInicio ?i . ?a oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ?inst . OPTIONAL {$this oris:AtuacaoProfissional.dataFim ?f} FILTER NOT EXISTS {?v a oris:VinculoProfissional ; oris:VinculoProfissional.vinculaProfissional ?p ; oris:VinculoProfissional.vinculaInstituicao ?inst ; oris:VinculoProfissional.dataInicio ?vi . OPTIONAL {?v oris:VinculoProfissional.dataFim ?vf} FILTER(?vi <= ?i && (!BOUND(?vf) || (BOUND(?f) && ?vf >= ?f)))} }""" ],
+        [ sh:message "A atuação deve estar contida no acompanhamento."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:AtuacaoProfissional.integraAcompanhamento ?a ; oris:AtuacaoProfissional.dataInicio ?i . ?a oris:AcompanhamentoInstitucional.dataInicio ?ai . OPTIONAL {$this oris:AtuacaoProfissional.dataFim ?f} OPTIONAL {?a oris:AcompanhamentoInstitucional.dataFim ?af} FILTER(?i < ?ai || (BOUND(?af) && (!BOUND(?f) || ?f > ?af))) }""" ] ;
+    sh:targetClass oris:AtuacaoProfissional .
+
+oris:CapacitacaoShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:minCount 1 ;
+            sh:path oris:Capacitacao.nome ],
+        [ sh:class oris:ParticipacaoCapacitacao ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:ParticipacaoCapacitacao.correspondeA ] ] ;
+    sh:targetClass oris:Capacitacao .
+
+oris:ConclusaoCapacitacaoShape a sh:NodeShape ;
+    sh:property [ sh:class oris:ParticipacaoCapacitacao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ] ],
+        [ sh:class oris:ParticipacaoConcluida ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ] ] ;
+    sh:sparql [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:InicioCapacitacao . }""" ] ;
+    sh:targetClass oris:ConclusaoCapacitacao .
+
+oris:DisponibilizacaoServicoShape a sh:NodeShape ;
+    sh:property [ sh:class oris:ProgramaServico ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:DisponibilizacaoServico.disponibiliza ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:DisponibilizacaoServico.dataInicio ],
+        [ sh:class oris:PessoaEgressa ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:DisponibilizacaoServico.beneficia ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 0 ;
+            sh:path oris:DisponibilizacaoServico.dataFim ],
+        [ sh:class oris:Instituicao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:DisponibilizacaoServico.temInstituicaoResponsavel ] ;
+    sh:sparql [ sh:message "O fim deve ser igual ou posterior ao início."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:DisponibilizacaoServico.dataInicio ?i ; oris:DisponibilizacaoServico.dataFim ?f . FILTER(?f < ?i) }""" ] ;
+    sh:targetClass oris:DisponibilizacaoServico .
+
+oris:EmpregadorShape a sh:NodeShape ;
+    sh:property [ sh:class oris:InsercaoLaboral ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:InsercaoLaboral.envolveEmpregador ] ] ;
+    sh:targetClass oris:Empregador .
+
+oris:EventoParticipacaoCapacitacaoShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:EventoParticipacaoCapacitacao.ocorreuEm ],
+        [ sh:class oris:ParticipacaoCapacitacao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ] ] ;
+    sh:targetClass oris:EventoParticipacaoCapacitacao .
+
+oris:InicioCapacitacaoShape a sh:NodeShape ;
+    sh:property [ sh:class oris:ParticipacaoCapacitacao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ] ] ;
+    sh:targetClass oris:InicioCapacitacao .
+
+oris:InsercaoLaboralFormalShape a sh:NodeShape ;
+    sh:sparql [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:InsercaoLaboralInformal . }""" ] ;
+    sh:targetClass oris:InsercaoLaboralFormal .
+
+oris:InsercaoLaboralShape a sh:NodeShape ;
+    sh:property [ sh:class oris:PessoaEgressa ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:InsercaoLaboral.envolveTrabalhador ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:InsercaoLaboral.dataInicio ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 0 ;
+            sh:path oris:InsercaoLaboral.dataFim ],
+        [ sh:class oris:Instituicao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:InsercaoLaboral.temInstituicaoPromotora ],
+        [ sh:class oris:Empregador ;
+            sh:minCount 1 ;
+            sh:path oris:InsercaoLaboral.envolveEmpregador ] ;
+    sh:sparql [ sh:message "O fim deve ser igual ou posterior ao início."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:InsercaoLaboral.dataInicio ?i ; oris:InsercaoLaboral.dataFim ?f . FILTER(?f < ?i) }""" ] ;
+    sh:targetClass oris:InsercaoLaboral .
+
+oris:InstituicaoShape a sh:NodeShape ;
+    sh:property [ sh:class oris:DisponibilizacaoServico ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:DisponibilizacaoServico.temInstituicaoResponsavel ] ],
+        [ sh:class oris:AcompanhamentoInstitucional ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:AcompanhamentoInstitucional.temInstituicaoResponsavel ] ],
+        [ sh:class oris:InsercaoLaboral ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:InsercaoLaboral.temInstituicaoPromotora ] ],
+        [ sh:class oris:VinculoProfissional ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:VinculoProfissional.vinculaInstituicao ] ] ;
+    sh:targetClass oris:Instituicao .
+
+oris:OrganizacaoShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:minCount 1 ;
+            sh:path oris:Organizacao.nome ] ;
+    sh:targetClass oris:Organizacao .
+
+oris:ParticipacaoCapacitacaoShape a sh:NodeShape ;
+    sh:property [ sh:class oris:PessoaEgressa ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:PessoaEgressa.realizaCapacitacao ] ],
+        [ sh:class oris:InicioCapacitacao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao ],
+        [ sh:class oris:Capacitacao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:ParticipacaoCapacitacao.correspondeA ],
+        [ sh:class oris:ConclusaoCapacitacao ;
+            sh:maxCount 1 ;
+            sh:minCount 0 ;
+            sh:path oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ],
+        [ sh:class oris:EventoParticipacaoCapacitacao ;
+            sh:minCount 1 ;
+            sh:path oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao ] ;
+    sh:sparql [ sh:message "A conclusão deve ocorrer após ou no dia do início."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao/oris:EventoParticipacaoCapacitacao.ocorreuEm ?i ; oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao/oris:EventoParticipacaoCapacitacao.ocorreuEm ?f . FILTER(?f < ?i) }""" ] ;
+    sh:targetClass oris:ParticipacaoCapacitacao ;
+    sh:xone ( [ sh:class oris:ParticipacaoIniciada ] [ sh:class oris:ParticipacaoConcluida ] [ sh:class oris:ParticipacaoInterrompida ] [ sh:class oris:ParticipacaoSuspensa ] ) .
+
+oris:ParticipacaoConcluidaShape a sh:NodeShape ;
+    sh:property [ sh:class oris:ConclusaoCapacitacao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao ] ;
+    sh:sparql [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:ParticipacaoIniciada . }""" ],
+        [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:ParticipacaoSuspensa . }""" ],
+        [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:ParticipacaoInterrompida . }""" ] ;
+    sh:targetClass oris:ParticipacaoConcluida .
+
+oris:ParticipacaoIniciadaShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 0 ;
+            sh:path oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ] ;
+    sh:sparql [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:ParticipacaoSuspensa . }""" ],
+        [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:ParticipacaoInterrompida . }""" ] ;
+    sh:targetClass oris:ParticipacaoIniciada .
+
+oris:ParticipacaoInterrompidaShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 0 ;
+            sh:path oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ] ;
+    sh:sparql [ sh:message "Tipos disjuntos foram atribuídos à mesma instância."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this a oris:ParticipacaoSuspensa . }""" ] ;
+    sh:targetClass oris:ParticipacaoInterrompida .
+
+oris:ParticipacaoSuspensaShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 0 ;
+            sh:path oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao ] ;
+    sh:targetClass oris:ParticipacaoSuspensa .
+
+oris:PessoaEgressaShape a sh:NodeShape ;
+    sh:property [ sh:class oris:InsercaoLaboral ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:InsercaoLaboral.envolveTrabalhador ] ],
+        [ sh:class oris:AcompanhamentoInstitucional ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:AcompanhamentoInstitucional.acompanha ] ],
+        [ sh:class oris:DisponibilizacaoServico ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:DisponibilizacaoServico.beneficia ] ],
+        [ sh:class oris:ParticipacaoCapacitacao ;
+            sh:minCount 0 ;
+            sh:path oris:PessoaEgressa.realizaCapacitacao ] ;
+    sh:targetClass oris:PessoaEgressa .
+
+oris:PessoaShape a sh:NodeShape ;
+    sh:property [ sh:class oris:SaidaSistemaPrisional ;
+            sh:minCount 0 ;
+            sh:path oris:Pessoa.saiuEm ] ;
+    sh:targetClass oris:Pessoa .
+
+oris:ProfissionalShape a sh:NodeShape ;
+    sh:property [ sh:class oris:AcompanhamentoInstitucional ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:AcompanhamentoInstitucional.contaCom ] ],
+        [ sh:class oris:AtuacaoProfissional ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:AtuacaoProfissional.envolveProfissional ] ],
+        [ sh:class oris:VinculoProfissional ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:VinculoProfissional.vinculaProfissional ] ] ;
+    sh:targetClass oris:Profissional .
+
+oris:ProgramaServicoShape a sh:NodeShape ;
+    sh:property [ sh:class oris:DisponibilizacaoServico ;
+            sh:minCount 0 ;
+            sh:path [ sh:inversePath oris:DisponibilizacaoServico.disponibiliza ] ],
+        [ sh:datatype xsd:string ;
+            sh:minCount 1 ;
+            sh:path oris:ProgramaServico.nome ] ;
+    sh:targetClass oris:ProgramaServico .
+
+oris:SaidaSistemaPrisionalShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:SaidaSistemaPrisional.ocorreuEm ],
+        [ sh:class oris:Pessoa ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath oris:Pessoa.saiuEm ] ] ;
+    sh:targetClass oris:SaidaSistemaPrisional .
+
+oris:VinculoProfissionalShape a sh:NodeShape ;
+    sh:property [ sh:class oris:Instituicao ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:VinculoProfissional.vinculaInstituicao ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 0 ;
+            sh:path oris:VinculoProfissional.dataFim ],
+        [ sh:class oris:Profissional ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:VinculoProfissional.vinculaProfissional ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path oris:VinculoProfissional.dataInicio ] ;
+    sh:sparql [ sh:message "O fim deve ser igual ou posterior ao início."@pt-BR ;
+            sh:select """PREFIX oris: <https://w3id.org/oris-es#>
+SELECT $this WHERE { $this oris:VinculoProfissional.dataInicio ?i ; oris:VinculoProfissional.dataFim ?f . FILTER(?f < ?i) }""" ] ;
+    sh:targetClass oris:VinculoProfissional .
+

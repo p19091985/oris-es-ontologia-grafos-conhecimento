@@ -1,0 +1,6 @@
+id,pessoa,capacitacao,fase,inicio,conclusao
+part-ana-2,ana,curso,iniciada,2025-06-02,
+part-ana,ana,curso,concluida,2024-03-10,2024-06-10
+part-bruno,bruno,curso,concluida,2024-02-01,2024-05-01
+part-carla,carla,curso,suspensa,2024-03-20,
+part-interrompida,bruno,curso,interrompida,2024-07-01,

@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-10T16:51:31.385770-03:00",
+  "arquivo": "07-relatorio/relatorio.docx",
+  "sha256": "840169671b64f8093684f54c434fac0b8afb923bb5f4f43e8f84dc7bcd8839c2",
+  "fonte": "02-documentacao/relatorio/relatorio.tex",
+  "sha256_fonte": "202ee8c133a2c550a43cab5d03ca10d8454c304164ac98bcc58ca54887e25440",
+  "modelo": "02-documentacao/relatorio/word/CEUR-Template-1col.odt",
+  "sha256_modelo": "1a5e8c6ae76beb61e21299c75c1347b7fd1d045082dc93edcb9bc7a372c42b19",
+  "paginas_renderizadas_inspecionadas": 20,
+  "tabelas_comparadas_celula_a_celula": 5,
+  "figuras": 6,
+  "consultas_textualmente_identicas": 5,
+  "estilos_e_numeracao_template_preservados": true,
+  "secoes": 3,
+  "pagina_paisagem": [
+    7
+  ],
+  "nota": "Limpeza dos metadados internos e das imagens incorporadas. As 20 páginas renderizadas são pixel a pixel idênticas à versão anterior; corpo, estilos, numeração, cinco tabelas, seis figuras, cinco consultas e 11 referências preservados.",
+  "referencias": 11,
+  "metadados_documentais_vazios": true,
+  "metadados_documentais_e_imagens_incorporadas_limpos": true
+}

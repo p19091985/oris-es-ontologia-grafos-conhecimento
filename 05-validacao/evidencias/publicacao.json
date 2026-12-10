@@ -1,0 +1,89 @@
+{
+  "verificado_em": "2026-12-05T18:20:55.972569-03:00",
+  "item": "R20",
+  "situacao": "Parcial",
+  "escopo": "Hospedagem no repositório renomeado e regras w3id preparadas; os testes locais não ativam o identificador público.",
+  "http": [
+    {
+      "url": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "location": null
+    },
+    {
+      "url": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/01-ontologia/oris_es.ttl",
+      "status": 200,
+      "content_type": "text/turtle; charset=utf-8",
+      "location": null,
+      "sha256": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889"
+    },
+    {
+      "url": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/01-ontologia/oris_es.owl",
+      "status": 200,
+      "content_type": "application/rdf+xml",
+      "location": null,
+      "sha256": "8c329b0148aa8771d0bd4c17dffd85da9ce432de3c3116aefd9a9c99ef181565"
+    },
+    {
+      "url": "https://w3id.org/oris-es",
+      "status": 404,
+      "location": null
+    },
+    {
+      "url": "https://w3id.org/oris-es/1.1.0-direta",
+      "status": 404,
+      "location": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/p19091985/oris-es-ontologia-grafos-conhecimento/d0fd4f67443f22a31ef9fb4177a7d6f69dbbc856/01-ontologia/oris_es.ttl",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "location": null,
+      "sha256": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889"
+    },
+    {
+      "url": "https://prefix.cc/oris-es",
+      "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+    }
+  ],
+  "w3id": {
+    "solicitacao_enviada": false,
+    "registro_prefixo_realizado": false,
+    "repositorio_regras": "https://github.com/perma-id/w3id.org",
+    "revisao_ferramentas": "56c625b6dd00637ea3d323ad64dd870f08120de8",
+    "checker": "Checked ids/oris-es (2 files, 2 not yet committed) against 42 rules. No problems found.",
+    "apache": "Server version: Apache/2.4.71 (Unix)\nServer built:   Nov 24 2026 04:15:33",
+    "testes_locais": [
+      {
+        "url": "http://127.0.0.1:32775/oris-es",
+        "status": 301,
+        "location": "http://127.0.0.1:32775/oris-es/"
+      },
+      {
+        "url": "http://127.0.0.1:32775/oris-es/",
+        "status": 302,
+        "location": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/01-ontologia/oris_es.ttl"
+      },
+      {
+        "url": "http://127.0.0.1:32775/oris-es/1.1.0-direta",
+        "status": 302,
+        "location": "https://raw.githubusercontent.com/p19091985/oris-es-ontologia-grafos-conhecimento/d0fd4f67443f22a31ef9fb4177a7d6f69dbbc856/01-ontologia/oris_es.ttl"
+      },
+      {
+        "url": "http://127.0.0.1:32775/oris-es/1.1.0-direta/",
+        "status": 302,
+        "location": "https://raw.githubusercontent.com/p19091985/oris-es-ontologia-grafos-conhecimento/d0fd4f67443f22a31ef9fb4177a7d6f69dbbc856/01-ontologia/oris_es.ttl"
+      },
+      {
+        "url": "http://127.0.0.1:32775/oris-es/inexistente",
+        "status": 404,
+        "location": null
+      }
+    ],
+    "nota_barra_final": "HTTP 301 do diretório é emitido pelo Apache DirectorySlash; as duas regras da ontologia usam HTTP 302.",
+    "arquivos_sha256": {
+      "04-implementacoes/publicacao/w3id/.htaccess": "46c6ecca95f858e46facbb15dd8b4eb422abab41ba8aca5f67bf64ec4206d3f7",
+      "04-implementacoes/publicacao/w3id/README.md": "67ed6409e83a076f8fe542dadb00152fcd191532d4e16e8e3649c54310e11750"
+    }
+  }
+}

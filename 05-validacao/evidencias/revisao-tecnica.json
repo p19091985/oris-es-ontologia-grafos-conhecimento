@@ -1,0 +1,1369 @@
+{
+  "data": "2026-12-02",
+  "dominio_e_parametros": [
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana-2 CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana-2 CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana-2 CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana-2 CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto ana/saida-ana-2 CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto bruno/saida-bruno CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto bruno/saida-bruno CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto bruno/saida-bruno CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto bruno/saida-bruno CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto bruno/saida-bruno CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto carla/saida-carla CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto carla/saida-carla CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto carla/saida-carla CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto carla/saida-carla CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "direto carla/saida-carla CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto JSON CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto CSV CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto JSON CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto CSV CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto JSON CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto CSV CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto JSON CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto CSV CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto JSON CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "direto CSV CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto virada SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto virada CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto virada CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto virada CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto virada CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto virada CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto após 29/02 SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto após 29/02 CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto após 29/02 CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto após 29/02 CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto após 29/02 CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto após 29/02 CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto acompanhamento sem atuação na janela SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto acompanhamento sem atuação na janela CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto acompanhamento sem atuação na janela CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto acompanhamento sem atuação na janela CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto acompanhamento sem atuação na janela CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "direto acompanhamento sem atuação na janela CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "direto CQ01 explícito SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "direto CQ01 inferível SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "direto CQ01 respostas",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "direto CQ04 explícito SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "direto CQ04 inferível SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "direto CQ04 respostas",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "direto duas pessoas na saída",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "direto ausência de data",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "direto dois inícios",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "direto atuação aberta após fim",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "direto instituição divergente",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "direto participação suspensa com conclusão",
+      "passou": true
+    },
+    {
+      "grupo": "relação derivada",
+      "teste": "direto dois acompanhamentos",
+      "passou": true
+    },
+    {
+      "grupo": "relação derivada",
+      "teste": "direto profissional sem atuação",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "direto ana/None",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "direto None/saida-ana",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "direto bruno/saida-ana",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "direto com espaço/saida-ana",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana-2 CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana-2 CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana-2 CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana-2 CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo ana/saida-ana-2 CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo bruno/saida-bruno CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo bruno/saida-bruno CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo bruno/saida-bruno CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo bruno/saida-bruno CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo bruno/saida-bruno CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo carla/saida-carla CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo carla/saida-carla CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo carla/saida-carla CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo carla/saida-carla CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "base pelos CSV",
+      "teste": "gufo carla/saida-carla CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo JSON CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo CSV CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo JSON CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo CSV CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo JSON CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo CSV CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo JSON CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo CSV CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo JSON CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "arquivos da entrega",
+      "teste": "gufo CSV CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo virada SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo virada CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo virada CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo virada CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo virada CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo virada CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo após 29/02 SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo após 29/02 CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo após 29/02 CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo após 29/02 CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo após 29/02 CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo após 29/02 CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo acompanhamento sem atuação na janela SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo acompanhamento sem atuação na janela CQ01",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo acompanhamento sem atuação na janela CQ02",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo acompanhamento sem atuação na janela CQ03",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo acompanhamento sem atuação na janela CQ04",
+      "passou": true
+    },
+    {
+      "grupo": "bordas",
+      "teste": "gufo acompanhamento sem atuação na janela CQ05",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "gufo CQ01 explícito SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "gufo CQ01 inferível SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "gufo CQ01 respostas",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "gufo CQ04 explícito SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "gufo CQ04 inferível SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "tipos inferíveis",
+      "teste": "gufo CQ04 respostas",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "gufo duas pessoas na saída",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "gufo ausência de data",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "gufo dois inícios",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "gufo atuação aberta após fim",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "gufo instituição divergente",
+      "passou": true
+    },
+    {
+      "grupo": "negativos SHACL",
+      "teste": "gufo participação suspensa com conclusão",
+      "passou": true
+    },
+    {
+      "grupo": "relação derivada",
+      "teste": "gufo dois acompanhamentos",
+      "passou": true
+    },
+    {
+      "grupo": "relação derivada",
+      "teste": "gufo profissional sem atuação",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "gufo ana/None",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "gufo None/saida-ana",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "gufo bruno/saida-ana",
+      "passou": true
+    },
+    {
+      "grupo": "parâmetros",
+      "teste": "gufo com espaço/saida-ana",
+      "passou": true
+    },
+    {
+      "grupo": "identificador CSV",
+      "teste": "ID -ana aceito pelo SHACL",
+      "passou": true
+    },
+    {
+      "grupo": "identificador CSV",
+      "teste": "ID -ana consultado pela CLI",
+      "passou": true
+    }
+  ],
+  "servidor": [
+    {
+      "teste": "direto CQ01 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "direto CQ02 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-06-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "participacao": "https://example.org/oris-es/dados/part-ana-2",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2025-06-02"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-05-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-02-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-interrompida",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-07-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/carla",
+          "saida": "https://example.org/oris-es/dados/saida-carla",
+          "participacao": "https://example.org/oris-es/dados/part-carla",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-20"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-06-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "participacao": "https://example.org/oris-es/dados/part-ana-2",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2025-06-02"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-05-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-02-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-interrompida",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-07-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/carla",
+          "saida": "https://example.org/oris-es/dados/saida-carla",
+          "participacao": "https://example.org/oris-es/dados/part-carla",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-20"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "direto CQ03 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "empregador": "https://example.org/oris-es/dados/empresa",
+          "data": "2024-07-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "empregador": "https://example.org/oris-es/dados/empresa",
+          "data": "2024-07-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "direto CQ04 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "direto CQ05 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/dentista",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-dentista",
+          "inicioAtuacao": "2024-08-02",
+          "fimAtuacao": "2024-08-31"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/psicologa",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-psicologa",
+          "inicioAtuacao": "2024-02-29",
+          "fimAtuacao": "2024-08-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/advogado",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-advogado",
+          "inicioAtuacao": "2025-03-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/dentista",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-dentista",
+          "inicioAtuacao": "2024-08-02",
+          "fimAtuacao": "2024-08-31"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/psicologa",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-psicologa",
+          "inicioAtuacao": "2024-02-29",
+          "fimAtuacao": "2024-08-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/advogado",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-advogado",
+          "inicioAtuacao": "2025-03-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "direto CQ01 tipos inferíveis",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "direto CQ04 tipos inferíveis",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "gufo CQ01 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "gufo CQ02 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-06-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "participacao": "https://example.org/oris-es/dados/part-ana-2",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2025-06-02"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-05-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-02-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-interrompida",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-07-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/carla",
+          "saida": "https://example.org/oris-es/dados/saida-carla",
+          "participacao": "https://example.org/oris-es/dados/part-carla",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-20"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-06-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-10"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "participacao": "https://example.org/oris-es/dados/part-ana-2",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2025-06-02"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "conclusao",
+          "data": "2024-05-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-bruno",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-02-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/bruno",
+          "saida": "https://example.org/oris-es/dados/saida-bruno",
+          "participacao": "https://example.org/oris-es/dados/part-interrompida",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-07-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/carla",
+          "saida": "https://example.org/oris-es/dados/saida-carla",
+          "participacao": "https://example.org/oris-es/dados/part-carla",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "marco": "inicio",
+          "data": "2024-03-20"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "gufo CQ03 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "empregador": "https://example.org/oris-es/dados/empresa",
+          "data": "2024-07-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "empregador": "https://example.org/oris-es/dados/empresa",
+          "data": "2024-07-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "gufo CQ04 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "gufo CQ05 linhas completas",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/dentista",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-dentista",
+          "inicioAtuacao": "2024-08-02",
+          "fimAtuacao": "2024-08-31"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/psicologa",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-psicologa",
+          "inicioAtuacao": "2024-02-29",
+          "fimAtuacao": "2024-08-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/advogado",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-advogado",
+          "inicioAtuacao": "2025-03-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/dentista",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-dentista",
+          "inicioAtuacao": "2024-08-02",
+          "fimAtuacao": "2024-08-31"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/psicologa",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-psicologa",
+          "inicioAtuacao": "2024-02-29",
+          "fimAtuacao": "2024-08-01"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "acompanhamento": "https://example.org/oris-es/dados/acomp-ana",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "profissional": "https://example.org/oris-es/dados/advogado",
+          "atuacao": "https://example.org/oris-es/dados/atuacao-advogado",
+          "inicioAtuacao": "2025-03-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "gufo CQ01 tipos inferíveis",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2024-02-29"
+        },
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana-2",
+          "disponibilizacao": "https://example.org/oris-es/dados/disp-ana-2",
+          "programa": "https://example.org/oris-es/dados/servico",
+          "instituicao": "https://example.org/oris-es/dados/instituicao",
+          "data": "2025-06-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "gufo CQ04 tipos inferíveis",
+      "esperado": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "obtido": [
+        {
+          "pessoa": "https://example.org/oris-es/dados/ana",
+          "saida": "https://example.org/oris-es/dados/saida-ana",
+          "participacao": "https://example.org/oris-es/dados/part-ana",
+          "capacitacao": "https://example.org/oris-es/dados/curso",
+          "conclusao": "2024-06-10",
+          "insercao": "https://example.org/oris-es/dados/trab-ana",
+          "inicioLaboral": "2024-07-01"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Carga inválida rejeitada antes do PUT",
+      "esperado": true,
+      "obtido": true,
+      "passou": true
+    },
+    {
+      "teste": "Dataset preservado após carga inválida",
+      "esperado": true,
+      "obtido": true,
+      "passou": true
+    }
+  ]
+}

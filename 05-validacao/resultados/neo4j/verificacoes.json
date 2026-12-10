@@ -1,0 +1,175 @@
+{
+  "data": "2026-12-10T22:51:30.209240-03:00",
+  "imagem": "neo4j:5.26.34-community@sha256:0bf0ec1c55ca60ea3841fe33615921909b3dd355cd77c1f37ef121fb7192cc88",
+  "componentes": {
+    "colunas": [
+      "name",
+      "versions",
+      "edition"
+    ],
+    "linhas": [
+      [
+        "Neo4j Kernel",
+        [
+          "5.26.34"
+        ],
+        "community"
+      ]
+    ]
+  },
+  "triplas_rdf": 141,
+  "nos": 40,
+  "relacoes": 68,
+  "testes": [
+    {
+      "verificacao": "Dez CSVs geram o mesmo RDF do exemplo",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ01 coincide em colunas e valores com o CSV SPARQL",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ02 coincide em colunas e valores com o CSV SPARQL",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ03 coincide em colunas e valores com o CSV SPARQL",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ04 coincide em colunas e valores com o CSV SPARQL",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ05 coincide em colunas e valores com o CSV SPARQL",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Importação contém 40 indivíduos e 68 relações",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Repetição da importação preserva todo o grafo sem duplicar",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Reinício real preserva nós, rótulos, propriedades e relações",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ01 preservada após reinício",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ02 preservada após reinício",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ03 preservada após reinício",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ04 preservada após reinício",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "CQ05 preservada após reinício",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Aniversário de 29/02/2024 é 28/02/2025",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Conclusão apenas na subpropriedade específica / CQ01",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Conclusão apenas na subpropriedade específica / CQ02",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Conclusão apenas na subpropriedade específica / CQ03",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Conclusão apenas na subpropriedade específica / CQ04",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Conclusão apenas na subpropriedade específica / CQ05",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Emprego formal por subclasse / CQ01",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Emprego formal por subclasse / CQ02",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Emprego formal por subclasse / CQ03",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Emprego formal por subclasse / CQ04",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Emprego formal por subclasse / CQ05",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Acompanhamento sem atuação mantém OPTIONAL de CQ05 / CQ01",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Acompanhamento sem atuação mantém OPTIONAL de CQ05 / CQ02",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Acompanhamento sem atuação mantém OPTIONAL de CQ05 / CQ03",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Acompanhamento sem atuação mantém OPTIONAL de CQ05 / CQ04",
+      "resultado": "passou"
+    },
+    {
+      "verificacao": "Acompanhamento sem atuação mantém OPTIONAL de CQ05 / CQ05",
+      "resultado": "passou"
+    }
+  ],
+  "quantidade_testes": 30,
+  "resultados_cq": {
+    "CQ01": 2,
+    "CQ02": 7,
+    "CQ03": 1,
+    "CQ04": 1,
+    "CQ05": 3
+  },
+  "reinicio_real": true,
+  "reimportacao_idempotente": true,
+  "isolamento": "Contêiner de teste exclusivo, porta HTTP aleatória em loopback; removido ao terminar.",
+  "limite": "Projeção de instâncias e fechamento RDFS selecionado. Não implementa o raciocínio OWL nem as restrições SHACL dentro do Neo4j. Os CSVs são validados em SHACL antes da carga regular.",
+  "sha256_entradas": {
+    "04-implementacoes/exemplos/csv/acompanhamentos.csv": "56268d721ded5d126ca4685934ac05488a8ed5abb5662fa9b2be748f0826e27e",
+    "04-implementacoes/exemplos/csv/atuacoes.csv": "eeebbc8c049402092e127f7cfe6031d4263c5d9f6315208a1128dff465208da1",
+    "04-implementacoes/exemplos/csv/disponibilizacoes.csv": "d3dac741cd7e0cfe3b1c1ae3088399ced94e6ba967624e5c10b341c52ba43971",
+    "04-implementacoes/exemplos/csv/insercoes.csv": "3403955baee7c3c391b9260912d6d9b711e46ad18796b57521f150822e8df4da",
+    "04-implementacoes/exemplos/csv/ofertas_e_organizacoes.csv": "aadedcbc1bcc4dffa29149d31f35c3c559402052494d6906d73b378346a10130",
+    "04-implementacoes/exemplos/csv/participacoes.csv": "706c131fe8dc68d4e6a837b61ce18bb13da0f34a6d8963b840709b9cb21cf559",
+    "04-implementacoes/exemplos/csv/pessoas.csv": "7ba7565247305f22ecbdee48ffcb6493f0684b83a027bb4e0b453f2f4b6b8bd6",
+    "04-implementacoes/exemplos/csv/profissionais.csv": "1d75e2853be2b5be020d5eb13565caffe6515a456faf9745ca6221ab6ff64f4f",
+    "04-implementacoes/exemplos/csv/saidas.csv": "bd8955059b502e98777fd568aef2ff605d8c5e09d2862a3f445b7aa862abc2dd",
+    "04-implementacoes/exemplos/csv/vinculos.csv": "5beaf1edb834263e2a9e0aea7e0a4115235da8435400a4d31c3bcb5f0b53af8f",
+    "01-ontologia/oris_es.ttl": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+    "04-implementacoes/neo4j/modelo.py": "91fa1b29f6a32e18411587fa5a1c6f83dc93758ee291a6ecddb961c17aeb6065",
+    "04-implementacoes/neo4j/cliente.py": "982ba6a791f837f4074f52ac663260b9abed63d33d6d8848f6119095edb63faa",
+    "04-implementacoes/neo4j/servidor.py": "268986d267fc36c329e8c845416198eaada70aac2b24abd9c227727cc081a3da",
+    "04-implementacoes/neo4j/consultas.cypher": "301724909416f01114d4c22b4316d19e083552f62eb727868f3ca0b4904da21a",
+    "05-validacao/testes/testar_neo4j.py": "ec721256968ddd8c8f19f896a7a0bd35de51b335fe39ebf6a3896a45f1eca8e5"
+  }
+}

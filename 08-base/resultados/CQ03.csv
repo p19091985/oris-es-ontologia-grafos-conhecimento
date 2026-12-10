@@ -1,0 +1,8 @@
+pessoa,saida,insercao,empregador,data
+https://example.org/oris-es/dados/pessoa-ficticia-0001,https://example.org/oris-es/dados/saida-0001,https://example.org/oris-es/dados/insercao-0001,https://example.org/oris-es/dados/g01-empresa,2024-07-01
+https://example.org/oris-es/dados/pessoa-ficticia-0004,https://example.org/oris-es/dados/saida-0005,https://example.org/oris-es/dados/insercao-0005,https://example.org/oris-es/dados/g02-empresa,2024-07-01
+https://example.org/oris-es/dados/pessoa-ficticia-0007,https://example.org/oris-es/dados/saida-0009,https://example.org/oris-es/dados/insercao-0009,https://example.org/oris-es/dados/g03-empresa,2024-07-01
+https://example.org/oris-es/dados/pessoa-ficticia-0010,https://example.org/oris-es/dados/saida-0013,https://example.org/oris-es/dados/insercao-0013,https://example.org/oris-es/dados/g04-empresa,2024-07-01
+https://example.org/oris-es/dados/pessoa-ficticia-0013,https://example.org/oris-es/dados/saida-0017,https://example.org/oris-es/dados/insercao-0017,https://example.org/oris-es/dados/g05-empresa,2024-07-01
+https://example.org/oris-es/dados/pessoa-ficticia-0016,https://example.org/oris-es/dados/saida-0021,https://example.org/oris-es/dados/insercao-0021,https://example.org/oris-es/dados/g06-empresa,2024-07-01
+https://example.org/oris-es/dados/pessoa-ficticia-0019,https://example.org/oris-es/dados/saida-0025,https://example.org/oris-es/dados/insercao-0025,https://example.org/oris-es/dados/g07-empresa,2024-07-01

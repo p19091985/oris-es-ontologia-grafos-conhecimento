@@ -1,0 +1,9 @@
+{
+  "reinicio_real": true,
+  "mesmo_diretorio_tdb2": true,
+  "triplas_antes": 949,
+  "triplas_depois": 949,
+  "grafos_isomorfos": true,
+  "cinco_consultas_iguais": true,
+  "isolamento": "Base de teste exclusiva; nenhum dataset existente alterado."
+}

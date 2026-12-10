@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:oris="https://w3id.org/oris-es#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="https://example.org/oris-es/demonstracao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-carla">
+    <oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao rdf:resource="https://example.org/oris-es/dados/part-carla-inicio"/>
+    <oris:ParticipacaoCapacitacao.correspondeA rdf:resource="https://example.org/oris-es/dados/curso"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ParticipacaoSuspensa"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-carla-inicio"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/disp-ana">
+    <oris:DisponibilizacaoServico.temInstituicaoResponsavel rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <oris:DisponibilizacaoServico.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-29</oris:DisponibilizacaoServico.dataInicio>
+    <oris:DisponibilizacaoServico.disponibiliza rdf:resource="https://example.org/oris-es/dados/servico"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <oris:DisponibilizacaoServico.beneficia rdf:resource="https://example.org/oris-es/dados/ana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/vinc-dentista">
+    <oris:VinculoProfissional.vinculaProfissional rdf:resource="https://example.org/oris-es/dados/dentista"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <oris:VinculoProfissional.dataFim rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-31</oris:VinculoProfissional.dataFim>
+    <oris:VinculoProfissional.vinculaInstituicao rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <oris:VinculoProfissional.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-02</oris:VinculoProfissional.dataInicio>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/atuacao-advogado">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <oris:AtuacaoProfissional.envolveProfissional rdf:resource="https://example.org/oris-es/dados/advogado"/>
+    <oris:AtuacaoProfissional.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-01</oris:AtuacaoProfissional.dataInicio>
+    <oris:AtuacaoProfissional.integraAcompanhamento rdf:resource="https://example.org/oris-es/dados/acomp-ana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/trab-limite">
+    <oris:InsercaoLaboral.temInstituicaoPromotora rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <oris:InsercaoLaboral.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-02-28</oris:InsercaoLaboral.dataInicio>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InsercaoLaboralFormal"/>
+    <oris:InsercaoLaboral.envolveTrabalhador rdf:resource="https://example.org/oris-es/dados/ana"/>
+    <oris:InsercaoLaboral.envolveEmpregador rdf:resource="https://example.org/oris-es/dados/empresa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-ana">
+    <oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-inicio"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-fim"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-inicio"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-fim"/>
+    <oris:ParticipacaoCapacitacao.correspondeA rdf:resource="https://example.org/oris-es/dados/curso"/>
+    <oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-fim"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/vinc-advogado">
+    <oris:VinculoProfissional.vinculaProfissional rdf:resource="https://example.org/oris-es/dados/advogado"/>
+    <oris:VinculoProfissional.vinculaInstituicao rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <oris:VinculoProfissional.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-01</oris:VinculoProfissional.dataInicio>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-bruno">
+    <oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao rdf:resource="https://example.org/oris-es/dados/part-bruno-inicio"/>
+    <oris:ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-bruno-fim"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-bruno-fim"/>
+    <oris:ParticipacaoCapacitacao.correspondeA rdf:resource="https://example.org/oris-es/dados/curso"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-bruno-inicio"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-bruno-fim"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/trab-ana">
+    <oris:InsercaoLaboral.temInstituicaoPromotora rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <oris:InsercaoLaboral.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-07-01</oris:InsercaoLaboral.dataInicio>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InsercaoLaboralFormal"/>
+    <oris:InsercaoLaboral.envolveEmpregador rdf:resource="https://example.org/oris-es/dados/empresa"/>
+    <oris:InsercaoLaboral.envolveTrabalhador rdf:resource="https://example.org/oris-es/dados/ana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/acomp-ana">
+    <oris:AcompanhamentoInstitucional.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-29</oris:AcompanhamentoInstitucional.dataInicio>
+    <oris:AcompanhamentoInstitucional.contaCom rdf:resource="https://example.org/oris-es/dados/dentista"/>
+    <oris:AcompanhamentoInstitucional.contaCom rdf:resource="https://example.org/oris-es/dados/advogado"/>
+    <oris:AcompanhamentoInstitucional.contaCom rdf:resource="https://example.org/oris-es/dados/psicologa"/>
+    <oris:AcompanhamentoInstitucional.temInstituicaoResponsavel rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <oris:AcompanhamentoInstitucional.acompanha rdf:resource="https://example.org/oris-es/dados/ana"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/bruno">
+    <oris:PessoaEgressa.realizaCapacitacao rdf:resource="https://example.org/oris-es/dados/part-bruno"/>
+    <oris:PessoaEgressa.realizaCapacitacao rdf:resource="https://example.org/oris-es/dados/part-interrompida"/>
+    <oris:Pessoa.saiuEm rdf:resource="https://example.org/oris-es/dados/saida-bruno"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/trab-carla">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <oris:InsercaoLaboral.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-04-01</oris:InsercaoLaboral.dataInicio>
+    <oris:InsercaoLaboral.envolveTrabalhador rdf:resource="https://example.org/oris-es/dados/carla"/>
+    <oris:InsercaoLaboral.envolveEmpregador rdf:resource="https://example.org/oris-es/dados/empresa"/>
+    <oris:InsercaoLaboral.temInstituicaoPromotora rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/ana">
+    <oris:Pessoa.saiuEm rdf:resource="https://example.org/oris-es/dados/saida-ana"/>
+    <oris:Pessoa.saiuEm rdf:resource="https://example.org/oris-es/dados/saida-ana-2"/>
+    <oris:PessoaEgressa.realizaCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-2"/>
+    <oris:PessoaEgressa.realizaCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-interrompida">
+    <oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao rdf:resource="https://example.org/oris-es/dados/part-interrompida-inicio"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ParticipacaoInterrompida"/>
+    <oris:ParticipacaoCapacitacao.correspondeA rdf:resource="https://example.org/oris-es/dados/curso"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-interrompida-inicio"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/empresa">
+    <oris:Organizacao.nome rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Empresa Beta fictícia</oris:Organizacao.nome>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#Empregador"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-bruno-inicio">
+    <oris:EventoParticipacaoCapacitacao.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-01</oris:EventoParticipacaoCapacitacao.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/atuacao-dentista">
+    <oris:AtuacaoProfissional.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-02</oris:AtuacaoProfissional.dataInicio>
+    <oris:AtuacaoProfissional.envolveProfissional rdf:resource="https://example.org/oris-es/dados/dentista"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <oris:AtuacaoProfissional.dataFim rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-31</oris:AtuacaoProfissional.dataFim>
+    <oris:AtuacaoProfissional.integraAcompanhamento rdf:resource="https://example.org/oris-es/dados/acomp-ana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/dentista">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#Dentista"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/saida-carla">
+    <oris:SaidaSistemaPrisional.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-01</oris:SaidaSistemaPrisional.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/disp-ana-2">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <oris:DisponibilizacaoServico.temInstituicaoResponsavel rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <oris:DisponibilizacaoServico.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-01</oris:DisponibilizacaoServico.dataInicio>
+    <oris:DisponibilizacaoServico.disponibiliza rdf:resource="https://example.org/oris-es/dados/servico"/>
+    <oris:DisponibilizacaoServico.beneficia rdf:resource="https://example.org/oris-es/dados/ana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/vinc-psicologa">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <oris:VinculoProfissional.vinculaProfissional rdf:resource="https://example.org/oris-es/dados/psicologa"/>
+    <oris:VinculoProfissional.dataFim rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-01</oris:VinculoProfissional.dataFim>
+    <oris:VinculoProfissional.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-29</oris:VinculoProfissional.dataInicio>
+    <oris:VinculoProfissional.vinculaInstituicao rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/saida-ana">
+    <oris:SaidaSistemaPrisional.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-29</oris:SaidaSistemaPrisional.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-ana-2">
+    <oris:ParticipacaoCapacitacao.correspondeA rdf:resource="https://example.org/oris-es/dados/curso"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-2-inicio"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ParticipacaoIniciada"/>
+    <oris:ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao rdf:resource="https://example.org/oris-es/dados/part-ana-2-inicio"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/carla">
+    <oris:Pessoa.saiuEm rdf:resource="https://example.org/oris-es/dados/saida-carla"/>
+    <oris:PessoaEgressa.realizaCapacitacao rdf:resource="https://example.org/oris-es/dados/part-carla"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/disp-limite">
+    <oris:DisponibilizacaoServico.disponibiliza rdf:resource="https://example.org/oris-es/dados/servico"/>
+    <oris:DisponibilizacaoServico.temInstituicaoResponsavel rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+    <oris:DisponibilizacaoServico.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-02-28</oris:DisponibilizacaoServico.dataInicio>
+    <oris:DisponibilizacaoServico.beneficia rdf:resource="https://example.org/oris-es/dados/ana"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-carla-inicio">
+    <oris:EventoParticipacaoCapacitacao.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-20</oris:EventoParticipacaoCapacitacao.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-ana-inicio">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+    <oris:EventoParticipacaoCapacitacao.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-10</oris:EventoParticipacaoCapacitacao.ocorreuEm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-bruno-fim">
+    <oris:EventoParticipacaoCapacitacao.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-05-01</oris:EventoParticipacaoCapacitacao.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/curso">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#Capacitacao"/>
+    <oris:Capacitacao.nome rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Curso fictício de informática</oris:Capacitacao.nome>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-ana-fim">
+    <oris:EventoParticipacaoCapacitacao.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-10</oris:EventoParticipacaoCapacitacao.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/servico">
+    <oris:ProgramaServico.nome rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Programa fictício de apoio</oris:ProgramaServico.nome>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#ProgramaServico"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/trab-bruno">
+    <oris:InsercaoLaboral.envolveEmpregador rdf:resource="https://example.org/oris-es/dados/empresa"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InsercaoLaboralInformal"/>
+    <oris:InsercaoLaboral.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-05-01</oris:InsercaoLaboral.dataInicio>
+    <oris:InsercaoLaboral.envolveTrabalhador rdf:resource="https://example.org/oris-es/dados/bruno"/>
+    <oris:InsercaoLaboral.temInstituicaoPromotora rdf:resource="https://example.org/oris-es/dados/instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/saida-ana-2">
+    <oris:SaidaSistemaPrisional.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-01</oris:SaidaSistemaPrisional.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/advogado">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#Advogado"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/saida-bruno">
+    <oris:SaidaSistemaPrisional.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-10</oris:SaidaSistemaPrisional.ocorreuEm>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-interrompida-inicio">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+    <oris:EventoParticipacaoCapacitacao.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-07-01</oris:EventoParticipacaoCapacitacao.ocorreuEm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/atuacao-psicologa">
+    <oris:AtuacaoProfissional.dataInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-29</oris:AtuacaoProfissional.dataInicio>
+    <oris:AtuacaoProfissional.envolveProfissional rdf:resource="https://example.org/oris-es/dados/psicologa"/>
+    <oris:AtuacaoProfissional.integraAcompanhamento rdf:resource="https://example.org/oris-es/dados/acomp-ana"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <oris:AtuacaoProfissional.dataFim rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-08-01</oris:AtuacaoProfissional.dataFim>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/instituicao">
+    <oris:Organizacao.nome rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Instituição Alfa fictícia</oris:Organizacao.nome>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/part-ana-2-inicio">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+    <oris:EventoParticipacaoCapacitacao.ocorreuEm rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-02</oris:EventoParticipacaoCapacitacao.ocorreuEm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/oris-es/dados/psicologa">
+    <rdf:type rdf:resource="https://w3id.org/oris-es#Psicologo"/>
+  </rdf:Description>
+</rdf:RDF>

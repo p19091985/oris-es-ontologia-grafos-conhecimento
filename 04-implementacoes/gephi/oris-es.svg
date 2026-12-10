@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" contentScriptType="text/ecmascript" width="2105.30127" zoomAndPan="magnify" contentStyleType="text/css" viewBox="-1176.134644 -602.0 2105.30127 1360.457336" height="1360.457336" preserveAspectRatio="xMidYMid meet" version="1.1">
+    <g id="edges">
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/ana" d="M 564.963928,57.152550 A 460.506065,460.506065 0,0 1,79.363419,-154.916687" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/advogado" d="M 589.965088,55.183182 A 97.418088,97.418088 0,0 1,666.981323,112.137604" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/dentista" d="M 575.918396,41.874264 A 115.710572,115.710572 0,0 1,630.089355,-62.822952" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/psicologa" d="M 584.926636,64.575317 A 158.048089,158.048089 0,0 1,591.692993,233.333038" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/instituicao" d="M 567.191467,62.029797 A 258.789739,258.789739 0,0 1,279.933502,70.296303" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/saida-ana" d="M 65.652489,-180.166504 A 117.577777,117.577777 0,0 1,81.992706,-299.875214" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/saida-ana-2" d="M 59.926929,-174.700546 A 101.749143,101.749143 0,0 1,13.421190,-265.161102" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/part-ana" d="M 58.482254,-165.757599 A 399.935643,399.935643 0,0 1,-355.639130,-360.122864" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/part-ana-2" d="M 61.298084,-159.749939 A 315.925611,315.925611 0,0 1,-295.540100,-135.751877" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/atuacao-advogado id_https://example.org/oris-es/dados/advogado" d="M 742.151428,101.709129 A 68.559962,68.559962 0,0 1,683.724792,126.116447" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/atuacao-advogado id_https://example.org/oris-es/dados/acomp-ana" d="M 738.774170,97.406296 A 145.852846,145.852846 0,0 1,587.405090,65.233871" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/atuacao-dentista id_https://example.org/oris-es/dados/dentista" d="M 709.658508,-35.029945 A 70.455447,70.455447 0,0 1,648.466003,-58.726860" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/atuacao-dentista id_https://example.org/oris-es/dados/acomp-ana" d="M 715.575256,-27.748255 A 140.669779,140.669779 0,0 1,592.083374,54.742134" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/atuacao-psicologa id_https://example.org/oris-es/dados/psicologa" d="M 664.681091,219.874634 A 76.091528,76.091528 0,0 1,597.289856,246.485901" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/atuacao-psicologa id_https://example.org/oris-es/dados/acomp-ana" d="M 661.549438,207.899994 A 152.498710,152.498710 0,0 1,576.431091,69.181717" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/bruno id_https://example.org/oris-es/dados/saida-bruno" d="M -632.911377,99.221153 A 85.130752,85.130752 0,0 1,-676.663879,170.520813" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/bruno id_https://example.org/oris-es/dados/part-bruno" d="M -644.167419,89.278076 A 253.976354,253.976354 0,0 1,-890.796387,-51.710548" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/bruno id_https://example.org/oris-es/dados/part-interrompida" d="M -643.140503,92.973297 A 103.511450,103.511450 0,0 1,-746.333130,79.073883" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/carla id_https://example.org/oris-es/dados/saida-carla" d="M -269.519165,379.032562 A 84.452225,84.452225 0,0 1,-284.785400,460.922333" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/carla id_https://example.org/oris-es/dados/part-carla" d="M -283.819336,371.275787 A 200.223279,200.223279 0,0 1,-484.944611,279.659760" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-ana id_https://example.org/oris-es/dados/ana" d="M 213.838928,-184.495773 A 126.409729,126.409729 0,0 1,85.613541,-161.839691" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-ana id_https://example.org/oris-es/dados/servico" d="M 227.260391,-200.382416 A 76.710666,76.710666 0,0 1,293.598267,-229.988983" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-ana id_https://example.org/oris-es/dados/instituicao" d="M 228.924316,-184.368393 A 214.387453,214.387453 0,0 1,273.411530,47.233898" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-ana-2 id_https://example.org/oris-es/dados/ana" d="M 282.648285,-128.243912 A 186.072342,186.072342 0,0 1,82.743385,-157.591553" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-ana-2 id_https://example.org/oris-es/dados/servico" d="M 287.656097,-142.355118 A 80.173756,80.173756 0,0 1,297.813751,-218.521698" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-ana-2 id_https://example.org/oris-es/dados/instituicao" d="M 296.898621,-123.585732 A 163.348102,163.348102 0,0 1,277.285583,49.753979" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-limite id_https://example.org/oris-es/dados/ana" d="M 202.699036,-99.198654 A 130.568601,130.568601 0,0 1,79.530525,-155.015854" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-limite id_https://example.org/oris-es/dados/servico" d="M 213.320190,-111.314590 A 131.292287,131.292287 0,0 1,294.182434,-223.807251" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/disp-limite id_https://example.org/oris-es/dados/instituicao" d="M 221.399979,-94.572556 A 142.569549,142.569549 0,0 1,271.031891,46.368591" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/curso" d="M -362.559998,-360.425629 A 315.095507,315.095507 0,0 1,-569.595154,-69.455292" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-fim" d="M -369.187866,-383.096191 A 82.329111,82.329111 0,0 1,-369.047607,-460.937622" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-fim" d="M -369.187866,-383.096191 A 82.329111,82.329111 0,0 1,-369.047607,-460.937622" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-inicio" d="M -374.858704,-373.660706 A 88.336928,88.336928 0,0 1,-442.920959,-425.701324" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-inicio" d="M -374.858704,-373.660706 A 88.336928,88.336928 0,0 1,-442.920959,-425.701324" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-fim" d="M -369.187866,-383.096191 A 82.329111,82.329111 0,0 1,-369.047607,-460.937622" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana-2 id_https://example.org/oris-es/dados/curso" d="M -313.555359,-134.077545 A 238.728857,238.728857 0,0 1,-569.650696,-60.541321" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana-2 id_https://example.org/oris-es/dados/part-ana-2-inicio" d="M -317.612640,-141.516464 A 63.337470,63.337470 0,0 1,-368.596954,-165.847137" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-ana-2 id_https://example.org/oris-es/dados/part-ana-2-inicio" d="M -317.612640,-141.516464 A 63.337470,63.337470 0,0 1,-368.596954,-165.847137" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/curso" d="M -886.793884,-71.945366 A 261.957489,261.957489 0,0 1,-593.514221,-72.927467" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-fim" d="M -909.060547,-65.527458 A 82.604163,82.604163 0,0 1,-972.362671,-111.398735" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-fim" d="M -909.060547,-65.527458 A 82.604163,82.604163 0,0 1,-972.362671,-111.398735" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-inicio" d="M -904.732727,-55.412807 A 90.316680,90.316680 0,0 1,-989.105957,-30.152580" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-inicio" d="M -904.732727,-55.412807 A 90.316680,90.316680 0,0 1,-989.105957,-30.152580" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-fim" d="M -909.060547,-65.527458 A 82.604163,82.604163 0,0 1,-972.362671,-111.398735" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-carla id_https://example.org/oris-es/dados/curso" d="M -500.073914,261.412384 A 287.986159,287.986159 0,0 1,-587.143188,-52.346249" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-carla id_https://example.org/oris-es/dados/part-carla-inicio" d="M -490.934052,279.314850 A 74.859597,74.859597 0,0 1,-525.363037,340.823914" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-carla id_https://example.org/oris-es/dados/part-carla-inicio" d="M -490.934052,279.314850 A 74.859597,74.859597 0,0 1,-525.363037,340.823914" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-interrompida id_https://example.org/oris-es/dados/curso" d="M -752.948120,59.869194 A 183.570994,183.570994 0,0 1,-595.993042,-64.320663" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-interrompida id_https://example.org/oris-es/dados/part-interrompida-inicio" d="M -760.752747,80.382866 A 77.932673,77.932673 0,0 1,-823.165649,120.537277" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/part-interrompida id_https://example.org/oris-es/dados/part-interrompida-inicio" d="M -760.752747,80.382866 A 77.932673,77.932673 0,0 1,-823.165649,120.537277" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-ana id_https://example.org/oris-es/dados/empresa" d="M 71.146919,9.303249 A 136.418350,136.418350 0,0 1,-2.659422,133.250259" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-ana id_https://example.org/oris-es/dados/ana" d="M 64.630402,-9.781195 A 139.242396,139.242396 0,0 1,62.938595,-155.450821" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-ana id_https://example.org/oris-es/dados/instituicao" d="M 80.520615,-4.275187 A 171.741619,171.741619 0,0 1,257.165680,49.149548" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-bruno id_https://example.org/oris-es/dados/empresa" d="M -149.681000,110.208893 A 122.152018,122.152018 0,0 1,-24.116762,129.718948" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-bruno id_https://example.org/oris-es/dados/bruno" d="M -167.950882,120.312897 A 395.654103,395.654103 0,0 1,-623.052979,96.488846" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-bruno id_https://example.org/oris-es/dados/instituicao" d="M -151.531311,107.470810 A 357.770524,357.770524 0,0 1,253.036804,54.030342" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-carla id_https://example.org/oris-es/dados/empresa" d="M -17.446301,249.400681 A 99.400173,99.400173 0,0 1,-21.431112,149.856705" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-carla id_https://example.org/oris-es/dados/carla" d="M -16.833151,266.867096 A 237.371664,237.371664 0,0 1,-261.256042,372.049438" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-carla id_https://example.org/oris-es/dados/instituicao" d="M -7.985188,248.036240 A 283.814355,283.814355 0,0 1,251.129272,61.521046" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-limite id_https://example.org/oris-es/dados/empresa" d="M 104.401352,76.780350 A 118.859337,118.859337 0,0 1,-1.501873,139.538788" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-limite id_https://example.org/oris-es/dados/ana" d="M 101.611382,59.866531 A 198.766840,198.766840 0,0 1,64.901756,-154.324524" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/trab-limite id_https://example.org/oris-es/dados/instituicao" d="M 117.318993,61.093040 A 131.700180,131.700180 0,0 1,253.424774,53.356293" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/vinc-advogado id_https://example.org/oris-es/dados/instituicao" d="M 470.694061,134.387039 A 186.998551,186.998551 0,0 1,276.414276,74.041306" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/vinc-advogado id_https://example.org/oris-es/dados/advogado" d="M 487.893829,125.514778 A 159.518058,159.518058 0,0 1,660.740601,117.193298" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/vinc-dentista id_https://example.org/oris-es/dados/instituicao" d="M 479.025696,-37.991726 A 201.903259,201.903259 0,0 1,282.438416,63.758839" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/vinc-dentista id_https://example.org/oris-es/dados/dentista" d="M 490.853271,-53.345192 A 132.507955,132.507955 0,0 1,629.806702,-74.427353" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/vinc-psicologa id_https://example.org/oris-es/dados/instituicao" d="M 426.539215,223.091263 A 195.902944,195.902944 0,0 1,270.008484,76.954849" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+        <path stroke-linecap="round" fill="none" class="id_https://example.org/oris-es/dados/vinc-psicologa id_https://example.org/oris-es/dados/psicologa" d="M 445.003876,220.048798 A 124.987381,124.987381 0,0 1,575.562744,235.642136" stroke="#788899" stroke-width="0.7" stroke-opacity="0.54901963" />
+    </g>
+    <g id="arrows">
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/ana" points="78.303093,-156.729340 80.269745,-155.446854 78.457092,-154.386520" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/advogado" points="667.712341,114.106262 665.997009,112.503113 667.965637,111.772095" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/dentista" points="631.927734,-63.838104 630.596924,-61.903786 629.581787,-63.742119" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/psicologa" points="590.571472,235.108490 590.805237,232.772293 592.580750,233.893784" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/acomp-ana id_https://example.org/oris-es/dados/instituicao" points="278.188843,69.127464 280.517914,69.423973 279.349091,71.168633" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/saida-ana" points="83.381317,-301.450562 82.780396,-299.180908 81.205032,-300.569519" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/saida-ana-2" points="13.637344,-267.249939 14.465613,-265.053040 12.376767,-265.269165" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/part-ana" points="-356.655365,-361.960602 -354.720276,-360.630981 -356.557983,-359.614746" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/ana id_https://example.org/oris-es/dados/part-ana-2" points="-297.324615,-136.858917 -294.986572,-136.644135 -296.093628,-134.859619" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/atuacao-advogado id_https://example.org/oris-es/dados/advogado" points="681.657288,125.748634 683.908691,125.082680 683.540894,127.150215" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/atuacao-advogado id_https://example.org/oris-es/dados/acomp-ana" points="585.971252,63.699570 588.172241,64.516945 586.637939,65.950798" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/atuacao-dentista id_https://example.org/oris-es/dados/dentista" points="647.232788,-60.426640 649.315918,-59.343452 647.616089,-58.110268" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/atuacao-dentista id_https://example.org/oris-es/dados/acomp-ana" points="589.983765,54.700878 592.104004,53.692337 592.062744,55.791931" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/atuacao-psicologa id_https://example.org/oris-es/dados/psicologa" points="595.232910,246.062958 597.501343,245.457413 597.078369,247.514389" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/atuacao-psicologa id_https://example.org/oris-es/dados/acomp-ana" points="576.558899,67.085617 577.479126,69.245628 575.383057,69.117805" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/bruno id_https://example.org/oris-es/dados/saida-bruno" points="-678.562500,171.418243 -677.112610,169.571518 -676.215149,171.470108" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/bruno id_https://example.org/oris-es/dados/part-bruno" points="-891.671143,-53.619701 -889.841797,-52.147911 -891.750977,-51.273186" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/bruno id_https://example.org/oris-es/dados/part-interrompida" points="-747.906006,77.682510 -745.637451,78.287422 -747.028809,79.860344" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/carla id_https://example.org/oris-es/dados/saida-carla" points="-286.240967,462.436066 -285.542267,460.194550 -284.028534,461.650116" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/carla id_https://example.org/oris-es/dados/part-carla" points="-485.998962,277.843628 -484.036560,279.132568 -485.852661,280.186951" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-ana id_https://example.org/oris-es/dados/ana" points="83.702278,-162.709793 86.048599,-162.795319 85.178482,-160.884064" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-ana id_https://example.org/oris-es/dados/servico" points="295.672943,-229.663803 293.435669,-228.951645 293.760864,-231.026321" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-ana id_https://example.org/oris-es/dados/instituicao" points="272.537415,49.143322 272.456818,46.796833 274.366241,47.670963" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-ana-2 id_https://example.org/oris-es/dados/ana" points="81.222885,-159.040039 83.467621,-158.351807 82.019150,-156.831299" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-ana-2 id_https://example.org/oris-es/dados/servico" points="299.183838,-220.113205 298.609497,-217.836655 297.018005,-219.206741" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-ana-2 id_https://example.org/oris-es/dados/instituicao" points="275.894379,51.327034 276.499054,49.058369 278.072113,50.449589" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-limite id_https://example.org/oris-es/dados/ana" points="78.447449,-156.815002 80.430099,-155.557388 78.630951,-154.474319" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-limite id_https://example.org/oris-es/dados/servico" points="296.159485,-224.515305 294.536469,-222.818741 293.828400,-224.795761" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/disp-limite id_https://example.org/oris-es/dados/instituicao" points="270.475403,48.393513 270.019440,46.090336 272.044342,46.646847" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/curso" points="-571.582947,-68.778030 -569.933777,-70.449188 -569.256531,-68.461395" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-fim" points="-367.913330,-462.704956 -368.163940,-460.370483 -369.931274,-461.504761" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-fim" points="-367.913330,-462.704956 -368.163940,-460.370483 -369.931274,-461.504761" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-inicio" points="-443.629456,-427.678192 -441.932526,-426.055573 -443.909393,-425.347076" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-inicio" points="-443.629456,-427.678192 -441.932526,-426.055573 -443.909393,-425.347076" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana id_https://example.org/oris-es/dados/part-ana-fim" points="-367.913330,-462.704956 -368.163940,-460.370483 -369.931274,-461.504761" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana-2 id_https://example.org/oris-es/dados/curso" points="-571.629883,-61.243305 -569.299683,-61.530918 -570.001709,-59.551723" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana-2 id_https://example.org/oris-es/dados/part-ana-2-inicio" points="-369.728394,-167.616272 -367.712372,-166.412857 -369.481537,-165.281418" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-ana-2 id_https://example.org/oris-es/dados/part-ana-2-inicio" points="-369.728394,-167.616272 -367.712372,-166.412857 -369.481537,-165.281418" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/curso" points="-591.801025,-71.712959 -594.121460,-72.070877 -592.906982,-73.784058" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-fim" points="-973.131226,-113.353043 -971.385498,-111.783020 -973.339844,-111.014450" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-fim" points="-973.131226,-113.353043 -971.385498,-111.783020 -973.339844,-111.014450" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-inicio" points="-991.121521,-30.742020 -988.811218,-31.160370 -989.400696,-29.144791" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-inicio" points="-991.121521,-30.742020 -988.811218,-31.160370 -989.400696,-29.144791" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-bruno id_https://example.org/oris-es/dados/part-bruno-fim" points="-973.131226,-113.353043 -971.385498,-111.783020 -973.339844,-111.014450" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-carla id_https://example.org/oris-es/dados/curso" points="-586.415771,-54.316246 -586.158203,-51.982552 -588.128174,-52.709946" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-carla id_https://example.org/oris-es/dados/part-carla-inicio" points="-527.215393,341.813232 -525.857727,339.897736 -524.868347,341.750092" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-carla id_https://example.org/oris-es/dados/part-carla-inicio" points="-527.215393,341.813232 -525.857727,339.897736 -524.868347,341.750092" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-interrompida id_https://example.org/oris-es/dados/curso" points="-593.896301,-64.437874 -595.934448,-63.272301 -596.051636,-65.369026" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-interrompida id_https://example.org/oris-es/dados/part-interrompida-inicio" points="-825.265625,120.534821 -823.164429,119.487274 -823.166870,121.587280" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/part-interrompida id_https://example.org/oris-es/dados/part-interrompida-inicio" points="-825.265625,120.534821 -823.164429,119.487274 -823.166870,121.587280" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-ana id_https://example.org/oris-es/dados/empresa" points="-4.569494,134.122986 -3.095779,132.295242 -2.223066,134.205307" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-ana id_https://example.org/oris-es/dados/ana" points="64.114449,-157.190765 63.808559,-154.862915 62.068630,-156.038757" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-ana id_https://example.org/oris-es/dados/instituicao" points="258.459991,50.803280 256.338837,49.796692 257.992584,48.502403" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-bruno id_https://example.org/oris-es/dados/empresa" points="-22.587105,131.157745 -24.836163,130.483780 -23.397358,128.954117" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-bruno id_https://example.org/oris-es/dados/bruno" points="-624.682434,95.164177 -622.390625,95.674103 -623.715332,97.303589" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-bruno id_https://example.org/oris-es/dados/instituicao" points="254.882202,55.032608 252.535675,54.953037 253.537933,53.107647" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-carla id_https://example.org/oris-es/dados/empresa" points="-20.331982,148.067322 -20.536419,150.406281 -22.325806,149.307159" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-carla id_https://example.org/oris-es/dados/carla" points="-263.307648,371.601257 -261.031952,371.023621 -261.480133,373.075256" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-carla id_https://example.org/oris-es/dados/instituicao" points="253.229279,61.523487 251.128052,62.571045 251.130493,60.471046" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-limite id_https://example.org/oris-es/dados/empresa" points="-3.597506,139.403412 -1.434188,138.490967 -1.569558,140.586609" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-limite id_https://example.org/oris-es/dados/ana" points="65.810341,-156.217804 65.848396,-153.870239 63.955120,-154.778809" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/trab-limite id_https://example.org/oris-es/dados/instituicao" points="255.218384,54.448528 252.878662,54.253098 253.970886,52.459488" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/vinc-advogado id_https://example.org/oris-es/dados/instituicao" points="275.139343,72.372597 277.248627,73.403847 275.579926,74.678764" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/vinc-advogado id_https://example.org/oris-es/dados/advogado" points="662.514709,118.316933 660.178772,118.080353 661.302429,116.306244" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/vinc-dentista id_https://example.org/oris-es/dados/instituicao" points="280.359436,63.462589 282.586548,62.719337 282.290283,64.798340" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/vinc-dentista id_https://example.org/oris-es/dados/dentista" points="631.692322,-73.502907 629.344482,-73.484566 630.268921,-75.370140" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/vinc-psicologa id_https://example.org/oris-es/dados/instituicao" points="269.588562,74.897255 271.037292,76.744896 268.979675,77.164803" stroke="none" />
+        <polyline fill="#788899" fill-opacity="0.54901963" class="id_https://example.org/oris-es/dados/vinc-psicologa id_https://example.org/oris-es/dados/psicologa" points="577.137268,237.031647 574.867981,236.429413 576.257507,234.854858" stroke="none" />
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#b83f56" r="11.644306" cx="577.32935" class="id_https://example.org/oris-es/dados/acomp-ana" cy="54.45223" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="2.0250967" />
+        <circle fill-opacity="1.0" fill="#196aad" r="9.626974" cx="671.3549" class="id_https://example.org/oris-es/dados/advogado" cy="123.91589" stroke="#0c3556" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#196aad" r="12.258591" cx="71.575294" class="id_https://example.org/oris-es/dados/ana" cy="-168.23067" stroke="#0c3556" stroke-opacity="1.0" stroke-width="2.131929" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.042153" cx="747.8888" class="id_https://example.org/oris-es/dados/atuacao-advogado" cy="93.729126" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.042153" cx="719.3197" class="id_https://example.org/oris-es/dados/atuacao-dentista" cy="-36.835445" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.042153" cx="670.50214" class="id_https://example.org/oris-es/dados/atuacao-psicologa" cy="211.95544" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#196aad" r="10.12" cx="-633.2179" class="id_https://example.org/oris-es/dados/bruno" cy="88.225426" stroke="#0c3556" stroke-opacity="1.0" stroke-width="1.76" />
+        <circle fill-opacity="1.0" fill="#196aad" r="9.626974" cx="-273.53064" class="id_https://example.org/oris-es/dados/carla" cy="369.36792" stroke="#0c3556" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#248973" r="10.554365" cx="-582.4421" class="id_https://example.org/oris-es/dados/curso" cy="-65.07819" stroke="#124439" stroke-opacity="1.0" stroke-width="1.8355416" />
+        <circle fill-opacity="1.0" fill="#196aad" r="9.626974" cx="641.08795" class="id_https://example.org/oris-es/dados/dentista" cy="-68.89649" stroke="#0c3556" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.626974" cx="221.44286" class="id_https://example.org/oris-es/dados/disp-ana" cy="-191.6845" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.626974" cx="292.0419" class="id_https://example.org/oris-es/dados/disp-ana-2" cy="-132.85448" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.626974" cx="213.0313" class="id_https://example.org/oris-es/dados/disp-limite" cy="-100.85448" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#75489e" r="10.12" cx="-14.574628" class="id_https://example.org/oris-es/dados/empresa" cy="138.69434" stroke="#3a244f" stroke-opacity="1.0" stroke-width="1.76" />
+        <circle fill-opacity="1.0" fill="#75489e" r="12.542589" cx="266.86252" class="id_https://example.org/oris-es/dados/instituicao" cy="61.539333" stroke="#3a244f" stroke-opacity="1.0" stroke-width="2.18132" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="11.308182" cx="-362.6035" class="id_https://example.org/oris-es/dados/part-ana" cy="-372.71704" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.9666402" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="10.12" cx="-306.672" class="id_https://example.org/oris-es/dados/part-ana-2" cy="-142.65773" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.76" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="9.042153" cx="-375.0237" class="id_https://example.org/oris-es/dados/part-ana-2-inicio" cy="-175.89622" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="9.626974" cx="-362.2614" class="id_https://example.org/oris-es/dados/part-ana-fim" cy="-471.51138" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="9.042153" cx="-446.94547" class="id_https://example.org/oris-es/dados/part-ana-inicio" cy="-436.93033" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="11.308182" cx="-896.79095" class="id_https://example.org/oris-es/dados/part-bruno" cy="-64.79415" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.9666402" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="9.626974" cx="-976.96094" class="id_https://example.org/oris-es/dados/part-bruno-fim" cy="-123.09115" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="9.042153" cx="-1000.5549" class="id_https://example.org/oris-es/dados/part-bruno-inicio" cy="-33.500713" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="10.12" cx="-491.5218" class="id_https://example.org/oris-es/dados/part-carla" cy="268.33057" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.76" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="9.042153" cx="-535.8848" class="id_https://example.org/oris-es/dados/part-carla-inicio" cy="346.44345" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="10.12" cx="-756.14514" class="id_https://example.org/oris-es/dados/part-interrompida" cy="70.39436" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.76" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="9.042153" cx="-835.09406" class="id_https://example.org/oris-es/dados/part-interrompida-inicio" cy="120.523315" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#196aad" r="9.626974" cx="584.9832" class="id_https://example.org/oris-es/dados/psicologa" cy="243.95544" stroke="#0c3556" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="8.28" cx="89.332466" class="id_https://example.org/oris-es/dados/saida-ana" cy="-308.20215" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.4399999" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="8.28" cx="14.56372" class="id_https://example.org/oris-es/dados/saida-ana-2" cy="-276.20215" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.4399999" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="8.28" cx="-686.6993" class="id_https://example.org/oris-es/dados/saida-bruno" cy="175.26436" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.4399999" />
+        <circle fill-opacity="1.0" fill="#c8771a" r="8.28" cx="-292.4791" class="id_https://example.org/oris-es/dados/saida-carla" cy="468.9234" stroke="#643b0d" stroke-opacity="1.0" stroke-width="1.4399999" />
+        <circle fill-opacity="1.0" fill="#248973" r="9.626974" cx="306.01083" class="id_https://example.org/oris-es/dados/servico" cy="-228.04349" stroke="#124439" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.626974" cx="70.53628" class="id_https://example.org/oris-es/dados/trab-ana" cy="-1.1430193" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.626974" cx="-159.16747" class="id_https://example.org/oris-es/dados/trab-bruno" cy="114.62528" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.626974" cx="-11.387024" class="id_https://example.org/oris-es/dados/trab-carla" cy="257.93195" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.626974" cx="108.92901" class="id_https://example.org/oris-es/dados/trab-limite" cy="67.34649" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.6742562" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.042153" cx="480.08276" class="id_https://example.org/oris-es/dados/vinc-advogado" cy="131.48013" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.042153" cx="483.6395" class="id_https://example.org/oris-es/dados/vinc-dentista" cy="-46.669903" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.5725484" />
+        <circle fill-opacity="1.0" fill="#b83f56" r="9.042153" cx="436.2606" class="id_https://example.org/oris-es/dados/vinc-psicologa" cy="224.538" stroke="#5c1f2b" stroke-opacity="1.0" stroke-width="1.5725484" />
+    </g>
+    <g id="node-labels">
+        <rect x="540.0172" y="44.411995" fill="none" width="74.624275" opacity="0.84705883" height="20.080465" stroke="#ffffff" stroke-width="1.0125483" stroke-opacity="0.84705883" />
+        <text font-size="14" x="577.32935" y="59.884205" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/acomp-ana">
+            acomp-ana
+        </text>
+        <rect x="638.1415" y="113.96337" fill="none" width="66.426895" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="671.3549" y="129.34787" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/advogado">
+            advogado
+        </text>
+        <rect x="58.86236" y="-178.2976" fill="none" width="25.425873" opacity="0.84705883" height="20.13388" stroke="#ffffff" stroke-width="1.0659645" stroke-opacity="0.84705883" />
+        <text font-size="14" x="71.575294" y="-162.79869" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/ana">
+            ana
+        </text>
+        <rect x="686.2179" y="83.80203" fill="none" width="123.341835" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="747.8888" y="99.1611" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/atuacao-advogado">
+            atuacao-advogado
+        </text>
+        <rect x="663.7248" y="-46.762543" fill="none" width="111.18987" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="719.3197" y="-31.40347" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/atuacao-dentista">
+            atuacao-dentista
+        </text>
+        <rect x="610.29425" y="202.02834" fill="none" width="120.41584" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="670.50214" y="217.38742" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/atuacao-psicologa">
+            atuacao-psicologa
+        </text>
+        <rect x="-653.74084" y="78.251465" fill="none" width="41.04585" opacity="0.84705883" height="19.947916" stroke="#ffffff" stroke-width="0.88" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-633.2179" y="93.6574" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/bruno">
+            bruno
+        </text>
+        <rect x="-289.86017" y="359.41537" fill="none" width="32.65901" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-273.53064" y="374.7999" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/carla">
+            carla
+        </text>
+        <rect x="-601.06586" y="-75.07104" fill="none" width="37.247635" opacity="0.84705883" height="19.985687" stroke="#ffffff" stroke-width="0.9177708" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-582.4421" y="-59.646217" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/curso">
+            curso
+        </text>
+        <rect x="613.95044" y="-78.849014" fill="none" width="54.274933" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="641.08795" y="-63.464516" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/dentista">
+            dentista
+        </text>
+        <rect x="192.8214" y="-201.63701" fill="none" width="57.24292" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="221.44286" y="-186.25252" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/disp-ana">
+            disp-ana
+        </text>
+        <rect x="257.16245" y="-142.80699" fill="none" width="69.758865" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="292.0419" y="-127.4225" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/disp-ana-2">
+            disp-ana-2
+        </text>
+        <rect x="178.15187" y="-110.807" fill="none" width="69.758865" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="213.0313" y="-95.4225" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/disp-limite">
+            disp-limite
+        </text>
+        <rect x="-43.93152" y="128.72037" fill="none" width="58.713787" opacity="0.84705883" height="19.947916" stroke="#ffffff" stroke-width="0.88" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-14.574628" y="144.12631" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/empresa">
+            empresa
+        </text>
+        <rect x="232.31831" y="51.460045" fill="none" width="69.0884" opacity="0.84705883" height="20.158577" stroke="#ffffff" stroke-width="1.09066" stroke-opacity="0.84705883" />
+        <text font-size="14" x="266.86252" y="66.97131" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/instituicao">
+            instituicao
+        </text>
+        <rect x="-391.17905" y="-382.74268" fill="none" width="57.15112" opacity="0.84705883" height="20.051237" stroke="#ffffff" stroke-width="0.9833201" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-362.6035" y="-367.28506" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-ana">
+            part-ana
+        </text>
+        <rect x="-341.45386" y="-152.63168" fill="none" width="69.56374" opacity="0.84705883" height="19.947916" stroke="#ffffff" stroke-width="0.88" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-306.672" y="-137.22575" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-ana-2">
+            part-ana-2
+        </text>
+        <rect x="-429.35162" y="-185.82332" fill="none" width="108.65586" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-375.0237" y="-170.46425" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-ana-2-inicio">
+            part-ana-2-inicio
+        </text>
+        <rect x="-403.77686" y="-481.46393" fill="none" width="83.03082" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-362.2614" y="-466.0794" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-ana-fim">
+            part-ana-fim
+        </text>
+        <rect x="-495.0154" y="-446.85742" fill="none" width="96.139915" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-446.94547" y="-431.49835" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-ana-inicio">
+            part-ana-inicio
+        </text>
+        <rect x="-933.2695" y="-74.81977" fill="none" width="72.95706" opacity="0.84705883" height="20.051237" stroke="#ffffff" stroke-width="0.9833201" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-896.79095" y="-59.362175" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-bruno">
+            part-bruno
+        </text>
+        <rect x="-1026.3793" y="-133.04367" fill="none" width="98.83676" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-976.96094" y="-117.65917" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-bruno-fim">
+            part-bruno-fim
+        </text>
+        <rect x="-1056.5278" y="-43.42781" fill="none" width="111.945854" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-1000.5549" y="-28.068737" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-bruno-inicio">
+            part-bruno-inicio
+        </text>
+        <rect x="-523.7767" y="258.3566" fill="none" width="64.50977" opacity="0.84705883" height="19.947916" stroke="#ffffff" stroke-width="0.88" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-491.5218" y="273.76254" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-carla">
+            part-carla
+        </text>
+        <rect x="-587.6857" y="336.51636" fill="none" width="103.60189" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-535.8848" y="351.87543" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-carla-inicio">
+            part-carla-inicio
+        </text>
+        <rect x="-816.0009" y="60.420406" fill="none" width="119.71157" opacity="0.84705883" height="19.947916" stroke="#ffffff" stroke-width="0.88" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-756.14514" y="75.82634" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-interrompida">
+            part-interrompida
+        </text>
+        <rect x="-914.4959" y="110.59622" fill="none" width="158.80368" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-835.09406" y="125.95529" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/part-interrompida-inicio">
+            part-interrompida-inicio
+        </text>
+        <rect x="553.2327" y="234.00291" fill="none" width="63.5009" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="584.9832" y="249.38742" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/psicologa">
+            psicologa
+        </text>
+        <rect x="57.22058" y="-318.0961" fill="none" width="64.22377" opacity="0.84705883" height="19.787916" stroke="#ffffff" stroke-width="0.71999997" stroke-opacity="0.84705883" />
+        <text font-size="14" x="89.332466" y="-302.77017" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/saida-ana">
+            saida-ana
+        </text>
+        <rect x="-23.806137" y="-286.0961" fill="none" width="76.739716" opacity="0.84705883" height="19.787916" stroke="#ffffff" stroke-width="0.71999997" stroke-opacity="0.84705883" />
+        <text font-size="14" x="14.56372" y="-270.77017" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/saida-ana-2">
+            saida-ana-2
+        </text>
+        <rect x="-726.7141" y="165.3704" fill="none" width="80.02971" opacity="0.84705883" height="19.787916" stroke="#ffffff" stroke-width="0.71999997" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-686.6993" y="180.69633" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/saida-bruno">
+            saida-bruno
+        </text>
+        <rect x="-328.32196" y="459.02945" fill="none" width="71.685745" opacity="0.84705883" height="19.787916" stroke="#ffffff" stroke-width="0.71999997" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-292.4791" y="474.35538" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/saida-carla">
+            saida-carla
+        </text>
+        <rect x="282.44336" y="-237.99602" fill="none" width="47.13495" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="306.01083" y="-222.61151" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/servico">
+            servico
+        </text>
+        <rect x="42.033813" y="-11.095542" fill="none" width="57.00493" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="70.53628" y="4.288957" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/trab-ana">
+            trab-ana
+        </text>
+        <rect x="-195.57289" y="104.67276" fill="none" width="72.81087" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-159.16747" y="120.05726" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/trab-bruno">
+            trab-bruno
+        </text>
+        <rect x="-43.620476" y="247.97942" fill="none" width="64.4669" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="-11.387024" y="263.36392" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/trab-carla">
+            trab-carla
+        </text>
+        <rect x="74.16857" y="57.393967" fill="none" width="69.520874" opacity="0.84705883" height="19.905045" stroke="#ffffff" stroke-width="0.8371281" stroke-opacity="0.84705883" />
+        <text font-size="14" x="108.92901" y="72.778465" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/trab-limite">
+            trab-limite
+        </text>
+        <rect x="431.59283" y="121.55304" fill="none" width="96.97991" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="480.08276" y="136.91211" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/vinc-advogado">
+            vinc-advogado
+        </text>
+        <rect x="441.22552" y="-56.597" fill="none" width="84.82795" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="483.6395" y="-41.237926" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/vinc-dentista">
+            vinc-dentista
+        </text>
+        <rect x="389.23364" y="214.61089" fill="none" width="94.05392" opacity="0.84705883" height="19.85419" stroke="#ffffff" stroke-width="0.7862742" stroke-opacity="0.84705883" />
+        <text font-size="14" x="436.2606" y="229.96997" fill-opacity="1.0" fill="#000000" font-family="SansSerif" style="text-anchor: middle;" class="id_https://example.org/oris-es/dados/vinc-psicologa">
+            vinc-psicologa
+        </text>
+    </g>
+<g id="legenda"><circle cx="-1121.134644" cy="624.4573359999999" r="9" fill="rgb(25, 106, 173)" /><text x="-1101.134644" y="630.4573359999999" fill="#384563" font-family="sans-serif" font-size="24">Pessoas</text><circle cx="-456.03422066666667" cy="624.4573359999999" r="9" fill="rgb(117, 72, 158)" /><text x="-436.03422066666667" y="630.4573359999999" fill="#384563" font-family="sans-serif" font-size="24">Organizações</text><circle cx="209.06620266666664" cy="624.4573359999999" r="9" fill="rgb(36, 137, 115)" /><text x="229.06620266666664" y="630.4573359999999" fill="#384563" font-family="sans-serif" font-size="24">Ofertas</text><circle cx="-1121.134644" cy="668.4573359999999" r="9" fill="rgb(200, 119, 26)" /><text x="-1101.134644" y="674.4573359999999" fill="#384563" font-family="sans-serif" font-size="24">Eventos</text><circle cx="-456.03422066666667" cy="668.4573359999999" r="9" fill="rgb(184, 63, 86)" /><text x="-436.03422066666667" y="674.4573359999999" fill="#384563" font-family="sans-serif" font-size="24">Vínculos e participações</text><text x="-1121.134644" y="728.4573359999999" fill="#384563" font-family="sans-serif" font-size="22">40 indivíduos · 68 relações dirigidas · nomes das relações no projeto Gephi e no GEXF</text></g></svg>

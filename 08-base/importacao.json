@@ -1,0 +1,30 @@
+{
+  "executado_em": "2026-12-10T22:50:21.448289-03:00",
+  "fonte": "08-base/oris-es.sqlite",
+  "sha256_sqlite": "672eb381de014e444168ee1baf6badf63a2d1dbe5acad118e6479f03ccba818c",
+  "sha256_turtle": "abfb24bb26441eed440ccfa7c0bf3902744ba803ce705b1e7c54ad9ffd7a4026",
+  "sha256_ontologia": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+  "sha256_vocabulario": "1feb9f02de0a501dcc551ef9ac71571e3dbc11d8b2acd755f148c767de9ac527",
+  "dados_reais": false,
+  "natureza": "Trajetórias fictícias; apenas o vocabulário de primeiros nomes tem fonte pública, documentada em primeiros-nomes.json.",
+  "shacl": true,
+  "triplas_instancias": 1029,
+  "triplas_total": 1837,
+  "status_http_cargas": [
+    200,
+    200
+  ],
+  "comparacao_rdf": "Isomorfismo com normalização de literais simples para xsd:string conforme RDF 1.1",
+  "duas_cargas_isomorfas": true,
+  "reinicio_real": true,
+  "consultas_iguais_antes_depois_reinicio": true,
+  "quantidades_cq": {
+    "CQ01": 14,
+    "CQ02": 49,
+    "CQ03": 7,
+    "CQ04": 7,
+    "CQ05": 21
+  },
+  "persistencia": "TDB2 na área de dados do usuário: mestrado/base-ficticia-oris-es/c70213027b22afef",
+  "servidor": "Local, em porta livre, encerrado após a verificação; arquivos TDB2 preservados fora da entrega."
+}

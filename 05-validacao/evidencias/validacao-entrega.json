@@ -1,0 +1,1025 @@
+{
+  "rdf": {
+    "direto": 28,
+    "gufo": 28,
+    "quantidades_cq": [
+      2,
+      7,
+      1,
+      1,
+      3
+    ],
+    "hermit": "Consistência estrutural; datatypes sem suporte abstraídos, datas avaliadas por SHACL e consultas."
+  },
+  "fuseki": {
+    "triplas": 949,
+    "duas_cargas": true,
+    "reinicio": true,
+    "cinco_consultas_iguais": true
+  },
+  "neo4j": {
+    "testes": 30,
+    "nos": 40,
+    "relacoes": 68,
+    "ambiente": "Docker Community 5.26.34, oficial da demonstração"
+  },
+  "gephi": {
+    "testes": 9,
+    "nos": 40,
+    "arestas": 68,
+    "api": "Toolkit oficial 0.11.4, importação e reabertura em processos separados",
+    "svg": "40 rótulos, 68 setas e legenda de cores"
+  },
+  "protege": {
+    "consultas": 10,
+    "sessoes": 2,
+    "versao": "5.6.9",
+    "execucao": "BasicSparqlReasoner via OSGi dentro do aplicativo; todas as colunas e valores coincidem com CSVs"
+  },
+  "consolidado_em": "2026-12-06T11:18:01.902292-03:00",
+  "execucoes": "06/12/2026; testes técnicos reexecutados nesta revisão geral",
+  "tonto": {
+    "validacao": "MCP conectado; oris_es.tonto no workspace 01-ontologia",
+    "diagnosticos": 0,
+    "fonte_sha256": "a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef",
+    "fonte_homologada_preservada": true
+  },
+  "base_ficticia": {
+    "executado_em": "2026-12-10T22:50:21.448289-03:00",
+    "fonte": "08-base/oris-es.sqlite",
+    "sha256_sqlite": "672eb381de014e444168ee1baf6badf63a2d1dbe5acad118e6479f03ccba818c",
+    "sha256_turtle": "abfb24bb26441eed440ccfa7c0bf3902744ba803ce705b1e7c54ad9ffd7a4026",
+    "sha256_ontologia": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+    "sha256_vocabulario": "1feb9f02de0a501dcc551ef9ac71571e3dbc11d8b2acd755f148c767de9ac527",
+    "dados_reais": false,
+    "natureza": "Trajetórias fictícias; apenas o vocabulário de primeiros nomes tem fonte pública, documentada em primeiros-nomes.json.",
+    "shacl": true,
+    "triplas_instancias": 1029,
+    "triplas_total": 1837,
+    "status_http_cargas": [
+      200,
+      200
+    ],
+    "comparacao_rdf": "Isomorfismo com normalização de literais simples para xsd:string conforme RDF 1.1",
+    "duas_cargas_isomorfas": true,
+    "reinicio_real": true,
+    "consultas_iguais_antes_depois_reinicio": true,
+    "quantidades_cq": {
+      "CQ01": 14,
+      "CQ02": 49,
+      "CQ03": 7,
+      "CQ04": 7,
+      "CQ05": 21
+    },
+    "persistencia": "TDB2 na área de dados do usuário: mestrado/base-ficticia-oris-es/c70213027b22afef",
+    "servidor": "Local, em porta livre, encerrado após a verificação; arquivos TDB2 preservados fora da entrega."
+  },
+  "publicacao": {
+    "regressoes_fluxo": 5,
+    "regressoes_copia": {
+      "data": "2026-12-07T06:14:20.112596-03:00",
+      "testes_aprovados": [
+        "ZIP extraído reproduz o site, o pacote e as oito pastas em outro destino",
+        "Três Markdown de apoio permanecem na origem e ficam fora do ZIP e do destino; demais README são preservados",
+        "Reinclusão acidental de apoio local na lista é recusada antes de alterar o destino",
+        "Nova cópia remove os três Markdown anteriormente gerenciados sem apagar os originais",
+        "Alteração no Turtle propaga para pyLODE das duas distribuições e RDF/XML",
+        "Edição externa no destino é recusada e permanece intacta",
+        "Destino não vazio sem controle de entrega é recusado sem perda de dados"
+      ],
+      "quantidade_testes": 7,
+      "isolamento": "Somente cópias temporárias; não altera o Turtle canônico nem faz push.",
+      "sha256_script": "9c6083ce8739cb57292bdd6b734a51062fea836532a9fa963423ffd9af495553"
+    },
+    "apache_local": {
+      "apache": "httpd:2.4",
+      "sha256_htaccess": "deb616c716a04f1899770b68c30a74999270161abc4ebd748f9804b7c9e027c6",
+      "testes": [
+        {
+          "caminho": "/oris-es/",
+          "accept": "text/html",
+          "http": 303,
+          "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/02-documentacao/documentacao.html"
+        },
+        {
+          "caminho": "/oris-es/",
+          "accept": "text/turtle",
+          "http": 303,
+          "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/01-ontologia/oris_es.ttl"
+        },
+        {
+          "caminho": "/oris-es/",
+          "accept": "application/rdf+xml",
+          "http": 303,
+          "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/01-ontologia/oris_es.owl"
+        },
+        {
+          "caminho": "/oris-es/",
+          "accept": "*/*",
+          "http": 303,
+          "destino": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/02-documentacao/documentacao.html"
+        },
+        {
+          "caminho": "/oris-es/1.1.0-direta",
+          "accept": "text/turtle",
+          "http": 302,
+          "destino": "https://raw.githubusercontent.com/p19091985/oris-es-ontologia-grafos-conhecimento/d0fd4f67443f22a31ef9fb4177a7d6f69dbbc856/01-ontologia/oris_es.ttl"
+        }
+      ],
+      "limite": "Regras testadas em Apache local; não ativa o registro w3id."
+    },
+    "deploy": "Executar pelo copiar-entrega.sh --publicar; revisão e conclusão pública são conferidas separadamente após o deploy.",
+    "acoes_pages": {
+      "configure-pages": "v6",
+      "upload-pages-artifact": "v5",
+      "deploy-pages": "v5",
+      "verificadas_em": "2026-12-06",
+      "releases": [
+        "https://github.com/actions/configure-pages/releases/tag/v6.0.0",
+        "https://github.com/actions/upload-pages-artifact/releases/tag/v5.0.0",
+        "https://github.com/actions/deploy-pages/releases/tag/v5.0.1"
+      ]
+    }
+  },
+  "documentos": {
+    "data": "2026-12-10T16:51:31.385770-03:00",
+    "word": {
+      "paginas": 20,
+      "render_comparado_pixel_a_pixel": 20,
+      "resultado": "As 20 páginas renderizadas permanecem pixel a pixel idênticas após a limpeza dos metadados internos.",
+      "tabelas_comparadas": 5,
+      "figuras": 6,
+      "consultas_identicas": 5,
+      "referencias": 11
+    },
+    "pdf_relatorio_paginas": 17,
+    "pdf_slides_paginas": 22,
+    "pdfs_renderizados_e_inspecionados": true,
+    "docx_pptx_integridade_zip": true
+  },
+  "interfaces": {
+    "checklists": "Quatro HTMLs testados em Chromium headless com Playwright: opções por situação, grupo, busca/limpeza disponíveis e geração de PDF de impressão; sem erros JavaScript. Evidência interna no projeto de trabalho.",
+    "gephi": "Testes anteriores pelo Toolkit; nesta revisão, projeto aberto na GUI com Preview atualizado e Data Laboratory inspecionado.",
+    "protege": "Dez SELECTs anteriores via OSGi preservados; nesta revisão a CQ04 de Ana foi executada e capturada na aba SPARQL da interface.",
+    "pages": {
+      "motor": "Chromium headless via Playwright",
+      "url": "https://p19091985.github.io/oris-es-ontologia-grafos-conhecimento/",
+      "http": 200,
+      "pyLODE": true,
+      "termo_navegavel": "PessoaEgressa",
+      "checklist_revisao_geral": true,
+      "erros_js": []
+    }
+  },
+  "historico_anterior": "05-validacao/evidencias/historico/validacao-entrega-pre-links-qr-2026-12-06.json",
+  "limites": [
+    "HermiT abstrai datatypes sem suporte; datas verificadas por SHACL e consultas.",
+    "Ativação w3id e registro de prefixo continuam pendentes.",
+    "Vocabulário de nomes tem cobertura parcial; personagens e trajetórias fictícios.",
+    "Validação por especialistas, realização do seminário e submissão não comprovadas.",
+    "PPTX renderizado e inspecionado no LibreOffice; não inspecionado no Microsoft PowerPoint."
+  ],
+  "html": {
+    "gerador": "pyLODE 3.6.1",
+    "titulo_unico": true,
+    "turtle_sha256": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+    "ajuste_editorial": "Tooltips de VANN e de idioma, modificação e citação em DCTERMS substituídos por descrições explícitas; nenhuma alteração de axiomas.",
+    "tooltips_indefinidos": 0,
+    "diagramas_conceituais": 4,
+    "grafos_instancias": 3,
+    "grafo_complementar_gephi": 1,
+    "implementacoes_complementares": [
+      "Fuseki/TDB2",
+      "Neo4j",
+      "Gephi"
+    ],
+    "consultas_sparql": 5,
+    "consultas_cypher": 5,
+    "tabelas_resultados": 5,
+    "origem_resultados": "CSVs das execuções SPARQL e Neo4j; não são resultados calculados pelo navegador."
+  },
+  "arquivos_sha256": {
+    "01-ontologia/oris_es.owl": "8c329b0148aa8771d0bd4c17dffd85da9ce432de3c3116aefd9a9c99ef181565",
+    "01-ontologia/oris_es.tonto": "a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef",
+    "01-ontologia/oris_es.ttl": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+    "04-implementacoes/publicacao/copiar-entrega.sh": "c69197aeecd85ae26fa08bc734fa237532e4f820589f5b3392e72e93245433f7",
+    "04-implementacoes/publicacao/publicar.py": "b003eef1f4523764e547d4b14268fe9c7f564fc57ecf1c10c446d052f63a69e6",
+    "05-validacao/evidencias/protege-consultas.json": "075303742ead8dbd04159a781ad5c131cdac7b608ca2c41fdffc71ea243c761f",
+    "05-validacao/evidencias/verificacao-word.json": "e1940dee05a88e14c6e35309cfee028069311792dfb0c60b3410baeecd769052",
+    "05-validacao/resultados/direto/consultas.json": "f2baf71a7845dd72904541120ac58e6e68821eb1e4f1b9a0a4224f34c6a02208",
+    "05-validacao/resultados/direto/importacoes.json": "ad22983ed0f083cc88e5969284c3bd4e31e0fb6c388a955c17800461334d7b43",
+    "05-validacao/resultados/direto/raciocinio-owl.json": "8aaf1c53439d5ecba6b5bad22698e151e86d74af7ec428639d52e7119cb714ff",
+    "05-validacao/resultados/direto/verificacoes.json": "580aa925057e27480b1d21105ddc35a3b65db1f07a5d60cc98a4374b8de7902f",
+    "05-validacao/resultados/fuseki/fuseki-consultas.json": "f2baf71a7845dd72904541120ac58e6e68821eb1e4f1b9a0a4224f34c6a02208",
+    "05-validacao/resultados/fuseki/fuseki-subpropriedade.json": "e3b8da68fb9b8e37b0e399dc00cacd98c5e68ec5f94e0e451fe1f377563ab964",
+    "05-validacao/resultados/fuseki/importacao.json": "d2a881d326b92b2954085bc0b71f4a866b314c43d4e97cf348a58ff27be9a54e",
+    "05-validacao/resultados/fuseki/persistencia.json": "8fb0110dc3c2a8b8030b82e2c68333f9e9ffb780cf7673853fdf9c97ed92edbe",
+    "05-validacao/resultados/fuseki/repeticao-carga.json": "16860e7f77632b1485995884d1803f03914fea6a0e7047f3c82c0c09e19db243",
+    "05-validacao/resultados/gephi/estatisticas.json": "ddf15f87407b1e7a8a59ea4209bc45c00263c5155ec87fc20b5fb71ec6997f04",
+    "05-validacao/resultados/gephi/importacao.json": "2c6c7f34e4b63efd01922755512dd54832fb5574b96797876a25534b5aff40d0",
+    "05-validacao/resultados/gephi/reabertura-projeto.json": "634415a2590a2e68114b6111ff8fa60b3028a23ebf021b32258937ec1e198491",
+    "05-validacao/resultados/gephi/reimportacao-gexf.json": "ea174672cf66c525719e511a2551d4eb6cc783abfaee44f5bf77e24ed863fca9",
+    "05-validacao/resultados/gephi/verificacoes.json": "2d662f27f99cc5be68e958fa45bee7dcfa7c00ef781869c8c914d17eb3f0f309",
+    "05-validacao/resultados/gufo/consultas.json": "f2baf71a7845dd72904541120ac58e6e68821eb1e4f1b9a0a4224f34c6a02208",
+    "05-validacao/resultados/gufo/importacoes.json": "34348f17f98b56373214df599b1694a5832cf7dd256efa64b68a982811e58c18",
+    "05-validacao/resultados/gufo/raciocinio-owl.json": "8aaf1c53439d5ecba6b5bad22698e151e86d74af7ec428639d52e7119cb714ff",
+    "05-validacao/resultados/gufo/verificacoes.json": "580aa925057e27480b1d21105ddc35a3b65db1f07a5d60cc98a4374b8de7902f",
+    "05-validacao/resultados/neo4j/consultas.json": "dca82ed7c814076115221d6deb46282c2f5649f38fba6d2608536a477d70569f",
+    "05-validacao/resultados/neo4j/verificacoes.json": "64ff3ce268ccfa94060e2d3ad0d99f021f84a21f98c9bc1af4efe84f48f2e949",
+    "05-validacao/resultados/protege/direto.json": "4081b04e585797a749abbe65da6e21ac2c32a60f26814c00fa229b9e26f64bae",
+    "05-validacao/resultados/protege/gufo.json": "ea45078ec1b28696685a6c297c56a286d3346feb54a1ba71e04c4ceda1268582",
+    "05-validacao/resultados/publicacao/copia-entrega.json": "4f04883512d731a3b460df93855adbd9cc5c5d0d931e93b8a47913290b657301",
+    "05-validacao/resultados/publicacao/redirecionamentos.json": "76633db1a566dc446a03b35b76331bf00173110bd7244893999620c049f180f6",
+    "05-validacao/testes/testar_copia_entrega.py": "579ed6ce19f15327dafdddb10017fa59af4d11cd2906cff5510005cbd227063d",
+    "05-validacao/testes/testar_fluxo_publicacao.py": "a6bb87148a5cc52628fdcc5c2549de9cf26f58ad52baed953a1d4304cb40048b",
+    "05-validacao/testes/verificar_base.py": "9f1cceb164770da4cbb501c0af2acef15580cc4b48b09a1700583a9177db40cb",
+    "06-apresentacao/Apresentacao-ORIS-ES.pdf": "04e2b4112fe6b2ba5b47346b0c59adea9b5c609e8d7fe5b9e35f37f1f4d507c9",
+    "06-apresentacao/Apresentacao-ORIS-ES.pptx": "48e0845226a3bb2bd90092c9e46bf205f874e27da5c395d6ac2de179bc0f98b8",
+    "07-relatorio/relatorio.docx": "840169671b64f8093684f54c434fac0b8afb923bb5f4f43e8f84dc7bcd8839c2",
+    "07-relatorio/relatorio.pdf": "5951858f345b65d72e780169b2f133e695fdcff2665238966e4aad534d8ca274",
+    "08-base/dados.ttl": "abfb24bb26441eed440ccfa7c0bf3902744ba803ce705b1e7c54ad9ffd7a4026",
+    "08-base/importacao.json": "525a73c37ea2edb2a3b605c9162c82700848d64810b0be9d53a9fbd97ce495f7",
+    "08-base/oris-es.sqlite": "672eb381de014e444168ee1baf6badf63a2d1dbe5acad118e6479f03ccba818c",
+    "08-base/primeiros-nomes.json": "1feb9f02de0a501dcc551ef9ac71571e3dbc11d8b2acd755f148c767de9ac527",
+    "04-implementacoes/publicacao/github-pages.yml": "42d11c2182750185d68e3233a39da5ca562d9d391ab505761f92c609c76bd3df",
+    "04-implementacoes/publicacao/normalizar_metadados.py": "a33a1bcccab05f61e09964b446e84b8c1d9d1014a92f3de3a8fea5d979286b04",
+    "04-implementacoes/publicacao/requirements.txt": "c179759db6321355caa7bb117ff071dfecf28ba918b4fc71dceec7599b8890c7",
+    "05-validacao/testes/empacotar.py": "0eb0e222ff3fb19383f26ee7cdcebdbeaee1d9a43c64ad5d63df0f4caf5888ee",
+    "05-validacao/testes/testar_metadados.py": "93090cdd55c263fe749bd53505adf1ef5f1157cd15a8f5514f46c4d13a4888c5",
+    "02-documentacao/relatorio/relatorio.tex": "202ee8c133a2c550a43cab5d03ca10d8454c304164ac98bcc58ca54887e25440",
+    "02-documentacao/proposta-06-11.pdf": "22d5aaf418f6808a94c23ff1061ea54f318b0a13387d3d8b7dd89ec6575ca915",
+    "02-documentacao/relatorio/cc-by.pdf": "3dda3f4a8cdb5b1f5315ad2a76c90ac9d16854757c31b498fd4d65172a021de6",
+    "02-documentacao/relatorio/diagramas/01-trabalho-servicos.pdf": "ea0541fe1556c6f1af09fc00ee53f4f5a74f4c0761460e670b29c99e334dd24e",
+    "02-documentacao/relatorio/diagramas/01-trabalho-servicos.svg": "892b3a251a09644acf236ca6cfb2b0f3a2f27c7ec1a0ddea07036c8fa3fcedcc",
+    "02-documentacao/relatorio/diagramas/02-capacitacao.pdf": "7cbba5d9277a9b78b8af0a99429de89a87859c82f0e42511662d95284f888710",
+    "02-documentacao/relatorio/diagramas/02-capacitacao.svg": "8e9d480d1b92a5fc169e91a342fa04408da14fe3c28ece3c0813f7cb51b55b61",
+    "02-documentacao/relatorio/diagramas/03-acompanhamento.pdf": "189514815f5645297092b24ba36b156595a66af82acc89786183bdcecf888c04",
+    "02-documentacao/relatorio/diagramas/03-acompanhamento.svg": "1509b31c8a4dd3fec1a8a228223cf95e0c621ebd3db0932151575052fcf1888b",
+    "02-documentacao/relatorio/diagramas/04-instancias-servico.pdf": "76b9d88e52abb0e2f803ad9e291a955ec04d7c1a80adf49151044f9b88c29080",
+    "02-documentacao/relatorio/diagramas/04-instancias-servico.png": "a10c02b32c115d8350fede284c08f7ad4b68fa678266f1df7205da028cee54bb",
+    "02-documentacao/relatorio/diagramas/05-instancias-capacitacao.pdf": "587bc02b5046ee12302d924d11119605324aef8020816294c9e6c1406e05bd6c",
+    "02-documentacao/relatorio/diagramas/05-instancias-capacitacao.png": "d13d8624c1eede88a3fd0d9f7caaa36c267d3f03c4ff8aef3a0ba1345748ffc9",
+    "02-documentacao/relatorio/diagramas/06-instancias-acompanhamento.pdf": "a0896674198ace7e536f18e978221f58cfd3d88c2336a2a20e24048600a45662",
+    "02-documentacao/relatorio/diagramas/06-instancias-acompanhamento.png": "d35fd6f40795e055a8d192bc49c9c56492387c308408c63c4715a10d6b4024bb",
+    "02-documentacao/relatorio/diagramas/modelo-completo.pdf": "13d67d8383ff2a2812c39fed893214eac5e65f71dd96b9d725ed3a9227c48c92",
+    "02-documentacao/relatorio/diagramas/modelo-completo.svg": "f07871589935e4dfbfffaafda77daae7e4502da23e8da4cc244716964da67319",
+    "02-documentacao/relatorio/relatorio.xmpdata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "02-documentacao/relatorio/word/CEUR-Template-1col.odt": "1a5e8c6ae76beb61e21299c75c1347b7fd1d045082dc93edcb9bc7a372c42b19",
+    "04-implementacoes/gephi/oris-es-layout.gexf": "73ee424a12c1e54343e90ec1ab09986187466daa91bce3f5251e0cf6f70f980b",
+    "04-implementacoes/gephi/oris-es.gephi": "c5e86df5206e4f17164375f6e51cc5d0cdc4b59dd375692316b60cfe9b9205b1",
+    "04-implementacoes/gephi/oris-es.gexf": "199dd8c5d71d1a19f712a908fd834e9158fd94df47736bc2cc41d0579d224984",
+    "04-implementacoes/gephi/oris-es.svg": "750ae218e0e4a379ab42eb6e71aed420c52ebd6ae19c17bd0356704c8772fe6e",
+    "06-apresentacao/evidencias/introducao-reinsercao.png": "51ba291fd7d092179a527c1a106e489d31218413274be5a30e5052d5d99c037c",
+    "06-apresentacao/evidencias/indice-imagens.json": "e5a6e4a936aee5d8f797158da6d2c21414a2bdfbed69d14d17bfd73663f5525e",
+    "05-validacao/evidencias/README.md": "b3b9accefd4fa28d8d3b7aaa6f5a5c62f1f9fe739a773455746123113d55a5fe",
+    "06-apresentacao/conteudo-slides.json": "4cabe29cda7d7b6e0d42e551e6170b9fc4d3bd6d4ef5433e4e4af96f41e543e1",
+    "08-base/gerar.py": "2c5ca82116856519f3c22eb29cd828ebc44839323b58a69a269b000462f28b3a",
+    "08-base/README.md": "f26502bc7fb51dab61d935d93a0dfeff4aa8c02985b07ac218a6ab2a035c3229",
+    "08-base/consultas.rq": "d8719ab61741227b574dfac595dc2666c1273110fb66bb871ed69b31aef7b097",
+    "08-base/inventario.json": "679dcc11049770c5884b02669b5f576f52639925e788229e559b6f1918c5fec3",
+    "08-base/resultados/consultas.json": "3bf6347bb8c41d70814e989baa725df9ae64bd8d770df042f78371d246af3e97",
+    "08-base/resultados/CQ01.csv": "ef3b3cef34c19cea26c29189128e4cb788ddb0d9a68ee3baa055b10ffb10400a",
+    "08-base/resultados/CQ02.csv": "6b6d70fe51e30f12c2b76f1af30c1a6891473dec655c35456c5229c28aa8c239",
+    "08-base/resultados/CQ03.csv": "e983cb9740bf8320b42a5d76c433d5fd28404fe595b5b220162d699d93a3f32a",
+    "08-base/resultados/CQ04.csv": "fe94293fd327e07b24d41dcad7d10b185d6a530450ced3e8b5390f4b559bfbc1",
+    "08-base/resultados/CQ05.csv": "bc80b0f3b348c378f833a3ef4e085c3d7c02c00d18741d346a0c2b2ee5ac68db",
+    "05-validacao/evidencias/auditoria-geral-2026-12-10.json": "f6e5751b79fd6e65d2bb323432712582ce99df8e3c342f35de504d76560f8cd7"
+  },
+  "apresentacao": {
+    "slides": 22,
+    "tempo_planejado_segundos": 920,
+    "duracao_escolhida": "15–20 minutos",
+    "tabelas_nativas": 5,
+    "notas_por_slide": 22,
+    "svgs_incorporados": 8,
+    "conferencia": "Apresentação atual com 22 slides, cinco tabelas editáveis e três QR codes. A amostra do SQLite usa os identificadores neutros da base atual. Comparada à renderização do PPTX recebido nesta alteração, somente a página 14 mudou; as outras 21, incluindo a capa, são pixel a pixel idênticas."
+  },
+  "atualizacao_slides": {
+    "data": "2026-12-10T18:19:31.476697-03:00",
+    "escopo": "Legenda do exemplo de Ana alterada para Saída do sistema prisional. O PDF foi atualizado a partir da edição atual do PowerPoint, de 22 slides. Todas as alterações anteriores do usuário foram preservadas.",
+    "testes_anteriores": "Os registros datados das validações anteriores foram preservados."
+  },
+  "ajuste_links_qr": {
+    "data": "2026-12-06T20:15:04.631544-03:00",
+    "escopo": "Somente layout do slide 28, endereços completos sob os QR codes; demais 27 slides idênticos na comparação das renderizações.",
+    "qr_codes": 3,
+    "urls_impressos_iguais_aos_qr": true,
+    "enderecos_impressos_clicaveis": 3
+  },
+  "revisao_metadados": {
+    "data": "2026-12-07T06:14:58.109511-03:00",
+    "escopo": "Normalização de metadados de exportação, atualização do registro e verificação do fluxo de entrega. Testes de ontologia e bases não foram repetidos nesta etapa.",
+    "testes_normalizacao": 4,
+    "testes_copia": 7,
+    "partes_pptx_alteradas": [
+      "docProps/core.xml",
+      "docProps/app.xml",
+      "ppt/theme/theme1.xml",
+      "ppt/slideMasters/theme/theme2.xml",
+      "ppt/notesMasters/theme/theme3.xml"
+    ],
+    "slides_notas_links_e_imagens_pptx_preservados": true,
+    "paginas_pdf_comparadas_pixel_a_pixel": 21,
+    "paginas_renderizacao_pptx_comparadas_pixel_a_pixel": 21,
+    "resultado_visual": "Idêntico à versão anterior à normalização.",
+    "metadados_pdf_info_e_xmp_normalizados": true,
+    "idempotencia": true
+  },
+  "auditoria_2026_12_10": {
+    "data": "2026-12-10T08:58:38.702276-03:00",
+    "escopo": "Testes reexecutados em cópias separadas do projeto. Resultados anteriores preservados acima.",
+    "tonto": {
+      "diagnosticos_validacao": 0,
+      "gufo_triplas": 746,
+      "gufo_isomorfo_ao_entregue": true,
+      "informacoes_exportacao": 6,
+      "classe_associacao_generalizacao": [
+        28,
+        20,
+        4
+      ]
+    },
+    "rdf_shacl_hermit": {
+      "perfis": [
+        "direto",
+        "gufo"
+      ],
+      "verificacoes_por_perfil": 28,
+      "respostas": [
+        2,
+        7,
+        1,
+        1,
+        3
+      ],
+      "owl_direto_triplas": 808,
+      "shacl_triplas": 392,
+      "csv_gerado_triplas": 141,
+      "mapeamento_operacional_reproduzido": true
+    },
+    "integracoes": {
+      "fuseki_triplas_exemplo": 949,
+      "fuseki_recarga_e_reinicio": true,
+      "neo4j_verificacoes": 30,
+      "gephi_verificacoes": 9,
+      "protege_consultas": 10
+    },
+    "base_ficticia": {
+      "pessoas": 21,
+      "registros": 231,
+      "triplas_instancias": 1029,
+      "triplas_com_ontologia": 1837,
+      "consultas": [
+        14,
+        49,
+        7,
+        7,
+        21
+      ],
+      "sqlite_recriado_schema_dados_iguais": true
+    },
+    "documentos": {
+      "relatorio_ceur_paginas": 17,
+      "ceur_recompilado_texto_igual": true,
+      "word_paginas_libreoffice_windows": 20,
+      "word_tabelas": 5,
+      "slides": 23,
+      "notas_pptx": 23,
+      "tempo_planejado_segundos": 920,
+      "qrs_decodificados": 3,
+      "pagina_bibliografia_no_pdf": 14,
+      "slide_com_qrs": 18,
+      "fonte_editavel": "PowerPoint de 23 slides; o gerador corresponde a uma variante de 26.",
+      "referencias": 11,
+      "documentos_atualizados_em": "2026-12-10T16:51:31.385770-03:00"
+    },
+    "publicacao": {
+      "testes_metadados": 4,
+      "regressoes_fluxo": 5,
+      "regressoes_copia": 7,
+      "apache_redirecionamentos": 5,
+      "pages_http_200": 20,
+      "zip_publicado_entradas_identicas_ao_git": 210,
+      "arquivos_git_conferidos": 222,
+      "commit_publicado": "4887c72ff2d63eb016a0cac88195246064c65abb",
+      "execucao_pages_conferida": "https://github.com/p19091985/oris-es-ontologia-grafos-conhecimento/actions/runs/48425681912",
+      "zip_local_arquivos": 214,
+      "w3id_http": [
+        404,
+        404
+      ],
+      "limite": "A versão publicada antecede os ajustes do ZIP de trabalho. A auditoria conferiu a publicação existente."
+    },
+    "checklists": {
+      "interfaces_testadas": 4,
+      "modo": "Chromium headless; situação, grupo, busca, limpeza, navegação e impressão conforme os controles de cada versão."
+    },
+    "pendencias_externas": [
+      "Comprovação da realização do seminário",
+      "Comprovante de submissão ao Classroom",
+      "Ativação w3id e registro do prefixo",
+      "Cobertura da coleta do vocabulário público de nomes permanece parcial"
+    ],
+    "sha256_arquivos_auditados": {
+      "01-ontologia/oris_es.tonto": "a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef",
+      "01-ontologia/oris_es.ttl": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+      "01-ontologia/oris_es.owl": "8c329b0148aa8771d0bd4c17dffd85da9ce432de3c3116aefd9a9c99ef181565",
+      "01-ontologia/gufo/oris_es.ttl": "dac7659c57f6d58f5526b646545e8610fa33453932468b725aad362274ab8439",
+      "01-ontologia/restricoes.ttl": "a3fbb2fd6fe1526c7a1c7b3e806022690e300ea572a67fa6b8c0d12ddf21f78c",
+      "03-consultas/consultas_sparql.rq": "c3294c7cd5b44655664133b902db4b7331133ce1b28862e98037bfca66985c98",
+      "04-implementacoes/publicacao/copiar-entrega.sh": "c69197aeecd85ae26fa08bc734fa237532e4f820589f5b3392e72e93245433f7",
+      "04-implementacoes/publicacao/copiar-entrega.ps1": "6fb0247fc41a261910348b31598a8b65bcf66341a0296481ca5f57b35d7c1ce5",
+      "04-implementacoes/publicacao/copiar_entrega.py": "7a6daff3280b7bf607c05258065ffe94a96bd44871abd507004424ce0b312e4b",
+      "04-implementacoes/publicacao/normalizar_metadados.py": "b140237a6552568ef6cb0cea0677fcb02f526548d826af15c07881ac53180fdf",
+      "04-implementacoes/publicacao/requirements.txt": "c179759db6321355caa7bb117ff071dfecf28ba918b4fc71dceec7599b8890c7",
+      "05-validacao/testes/testar_copia_entrega.py": "c391d577fe621426e7358deeadb33d1a163e697aacdf93df79bec4545bacd3a1",
+      "05-validacao/testes/empacotar.py": "0ce019cf126ef8b24b8041f8a7da8a364610587b796cba7538fdc1e5ab0eff8f",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "c7f99e9b66b62ad6102a956f2d524ef1d1b3774a77e15fb89ba99105a1d16f1e",
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "32d3efb29fb1b29e0faf0156c1f8fa3e88fb18d691e6961636191ab9281685d6",
+      "07-relatorio/relatorio.pdf": "5951858f345b65d72e780169b2f133e695fdcff2665238966e4aad534d8ca274",
+      "07-relatorio/relatorio.docx": "840169671b64f8093684f54c434fac0b8afb923bb5f4f43e8f84dc7bcd8839c2",
+      "08-base/oris-es.sqlite": "c0ffedbac6f20cf22ee9ddf8608f4b8a805f08cbd68bf41125b7069ad35072cf",
+      "02-documentacao/relatorio/relatorio.tex": "202ee8c133a2c550a43cab5d03ca10d8454c304164ac98bcc58ca54887e25440"
+    }
+  },
+  "atualizacao_documentos": {
+    "data": "2026-12-10T16:51:31.385770-03:00",
+    "escopo": "Limpeza dos metadados internos de documentos e componentes incorporados; conteúdo e apresentação visual preservados. Os testes técnicos da ontologia mantêm suas datas anteriores.",
+    "relatorio_pdf_paginas": 17,
+    "word_paginas": 20,
+    "capa_pptx_identica": true,
+    "capa_pdf_identica": true,
+    "slides": 22,
+    "sha256": {
+      "07-relatorio/relatorio.pdf": "5951858f345b65d72e780169b2f133e695fdcff2665238966e4aad534d8ca274",
+      "07-relatorio/relatorio.docx": "840169671b64f8093684f54c434fac0b8afb923bb5f4f43e8f84dc7bcd8839c2",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "04e2b4112fe6b2ba5b47346b0c59adea9b5c609e8d7fe5b9e35f37f1f4d507c9",
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "48e0845226a3bb2bd90092c9e46bf205f874e27da5c395d6ac2de179bc0f98b8",
+      "02-documentacao/relatorio/relatorio.tex": "202ee8c133a2c550a43cab5d03ca10d8454c304164ac98bcc58ca54887e25440"
+    }
+  },
+  "limpeza_metadados": {
+    "data": "2026-12-10T11:53:55.962160-03:00",
+    "testes_aprovados": 5,
+    "documentos": [
+      "07-relatorio/relatorio.pdf",
+      "07-relatorio/relatorio.docx",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf",
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx"
+    ],
+    "propriedades_office_vazias": true,
+    "pdf_info_e_xmp_ausentes": true,
+    "slides_pdf_comparados_pixel_a_pixel": 23,
+    "conteudo_pptx_identico": true,
+    "paragrafos_word_alterados": 3,
+    "tabelas_word_identicas": 5,
+    "sha256": {
+      "07-relatorio/relatorio.pdf": "271549ae46a03a31ce71a509e0ece74df9c4afeb14e4b2bfb65bd265f7fbe274",
+      "07-relatorio/relatorio.docx": "11034051ab5a4dd919036053e866d8455bd981e6b128032816960868f719ce7e",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "c2ad2ccb0f8461159234334ea84fd0814a23c4242e9962e5edf415cd1c5964ed",
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "ae90e2e1232a12c0d77b9416502e28ee16feff16ddf3f263212543f0f8625a76",
+      "02-documentacao/relatorio/relatorio.tex": "603aad568c42c98f0070e9a7bc6b54f2953e55621437695027644a4a8bdbf35c"
+    }
+  },
+  "revisao_marcacoes": {
+    "data": "2026-12-10T15:48:19.653749-03:00",
+    "trechos_excluidos": 5,
+    "softwares_sem_versao_no_artigo": [
+      "Protégé",
+      "Neo4j Community",
+      "Gephi Toolkit"
+    ],
+    "referencias": 11,
+    "pagina_referencias": 14,
+    "slide_com_qrs": 18,
+    "qr_pptx_e_pdf_decodificados": 3,
+    "demais_slides_pdf_identicos": 22,
+    "capa_preservada": true,
+    "tabelas_word_identicas": 5,
+    "figuras_word": 6,
+    "consultas_word_identicas": 5,
+    "propriedades_office_vazias": true,
+    "pdf_info_e_xmp_ausentes": true,
+    "sha256": {
+      "07-relatorio/relatorio.pdf": "20cc1bf40aba2a88a4f0e8b4b85d2261be67a2cb142965d725803f0ffdf8e375",
+      "07-relatorio/relatorio.docx": "7011f78e66d32d41f68205bc69cf5f9d7f4eddde7d8c4b435ef33ea07a9bbcb4",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "fa5b9c406c2e9edb86495a9df297999b6c9a1ac98d62b2266876fa900ebf06d0",
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "a440d1fd7dbb663820d94c5d87ff416881ff4e7e4cbf05d34f0ab2b1d96257dc",
+      "02-documentacao/relatorio/relatorio.tex": "1e3eac5fbcfb33d52d23204bb25aa870993b180acd62143f148e24c3057053a7"
+    }
+  },
+  "revisao_voz_autores": {
+    "data": "2026-12-10T16:04:48.241125-03:00",
+    "trechos_reformulados": 3,
+    "pdf_paginas": 17,
+    "word_paginas": 20,
+    "paginas_alteradas": [
+      2,
+      3
+    ],
+    "referencias_pdf_pagina": 14,
+    "tabelas_preservadas": 5,
+    "figuras_preservadas": 6,
+    "consultas_preservadas": 5,
+    "pptx_pdf_notas_e_guia_sem_mencao_ao_construtor_ou_python": true,
+    "apresentacao_preservada": true,
+    "metadados_documentais_ausentes": true,
+    "sha256": {
+      "07-relatorio/relatorio.pdf": "81e0c142420880cfc7382665d84865cc7c443232da03491eb07d14bf05c27fb8",
+      "07-relatorio/relatorio.docx": "9c9f1f98fb5a7926af45b9b443e687360cc034f3e0c9e844481c5e56fb0a3c5e",
+      "02-documentacao/relatorio/relatorio.tex": "8175e80919b182e44b7f8732c55823905ac7674159af37ec6412345a04c8a8ca"
+    }
+  },
+  "revisao_linguagem_autoral": {
+    "data": "2026-12-10T16:18:18.371603-03:00",
+    "relatorio_paginas_inspecionadas": [
+      3,
+      13,
+      14
+    ],
+    "word_paginas_inspecionadas": [
+      3,
+      13,
+      14
+    ],
+    "slides_visuais_alterados": [
+      13,
+      16
+    ],
+    "demais_slides_identicos": 21,
+    "capa_preservada": true,
+    "notas_de_fala_revisadas": true,
+    "guia_local_atualizado": true,
+    "qr_pptx_e_pdf_decodificados": 3,
+    "pagina_referencias": 14,
+    "propriedades_office_vazias": true,
+    "pdf_info_e_xmp_ausentes": true,
+    "tabelas_word_identicas": 5,
+    "figuras_word": 6,
+    "consultas_word_identicas": 5,
+    "escopo_tecnico": "Alterações editoriais; métodos, resultados, fontes e instruções de reprodução preservados.",
+    "sha256": {
+      "07-relatorio/relatorio.pdf": "5f2530729d7cc2a970c2680a926a157b3ee76569701a87875b035665d11662e1",
+      "07-relatorio/relatorio.docx": "7cd68cf1906184b299bd2b034d8b79ebe49a0344f757674e6b66bf745180a505",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "6f3d925f4f1ed591fab82c53eba60f4fca55c3af7d1fcd2b8869b6e00e3a812e",
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "5b467cfc52768481a7f366c53e2054b9bdc8bd909135ccb1843787e461547508",
+      "02-documentacao/relatorio/relatorio.tex": "202ee8c133a2c550a43cab5d03ca10d8454c304164ac98bcc58ca54887e25440"
+    }
+  },
+  "conferencia_metadados_documentais": {
+    "data": "2026-12-10T16:25:39.158343-03:00",
+    "documentos": [
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf",
+      "07-relatorio/relatorio.pdf",
+      "07-relatorio/relatorio.docx"
+    ],
+    "propriedades_office_vazias": true,
+    "pdf_info_e_xmp_ausentes": true,
+    "documentos_da_entrega_ja_estavam_limpos": true,
+    "sha256": {
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "5b467cfc52768481a7f366c53e2054b9bdc8bd909135ccb1843787e461547508",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "6f3d925f4f1ed591fab82c53eba60f4fca55c3af7d1fcd2b8869b6e00e3a812e",
+      "07-relatorio/relatorio.pdf": "5f2530729d7cc2a970c2680a926a157b3ee76569701a87875b035665d11662e1",
+      "07-relatorio/relatorio.docx": "7cd68cf1906184b299bd2b034d8b79ebe49a0344f757674e6b66bf745180a505"
+    }
+  },
+  "limpeza_metadados_ampla": {
+    "data": "2026-12-10T16:51:31.385770-03:00",
+    "escopo": "Metadados internos dos arquivos do projeto, incluindo anexos locais; a tabela de hashes abaixo contém somente arquivos selecionados para a entrega.",
+    "arquivos_conferidos": 90,
+    "arquivos_alterados": 47,
+    "jpegs_incorporados_pdf_sem_exif_xmp_ou_comentarios": 141,
+    "anotacoes_ontologia_preservadas": true,
+    "formatos_conferidos": {
+      "pdf": 22,
+      "png": 45,
+      "svg": 15,
+      "pptx": 2,
+      "docx": 1,
+      "odt": 1,
+      "gephi": 1,
+      "gexf": 2,
+      "xmpdata": 1
+    },
+    "pdfs_paginas_com_pixels_textos_e_links_identicos": 292,
+    "pngs_com_pixels_identicos": 45,
+    "pacotes_documentais_conferidos": 5,
+    "pdf_incorporado_odt_sem_metadados_e_com_pixels_identicos": true,
+    "word_paginas_renderizadas_identicas": 20,
+    "pptx_slides_renderizados_identicos": 23,
+    "ceur_recompilado_paginas": 17,
+    "ceur_recompilado_texto_igual": true,
+    "gephi_reaberto_toolkit": {
+      "nos": 40,
+      "arestas": 68,
+      "atributos_e_posicoes_identicos": true
+    },
+    "gexf_grafos_preservados": 2,
+    "qr_pptx_e_pdf_decodificados": true,
+    "testes_metadados_aprovados": 11,
+    "testes_fluxo_publicacao_aprovados": 5,
+    "testes_copia_entrega_aprovados": 7,
+    "anotacoes_ontologia": "Rótulos, definições, autoria, licença e demais anotações semânticas preservados por solicitação expressa. Nenhum arquivo de 01-ontologia foi alterado.",
+    "campos_estruturais": "Cabeçalhos necessários para abrir os arquivos e interpretar cores, dimensões, transparência e grafos foram preservados. As entradas ZIP usam a data fixa 1980-01-01, sem comentários ou campos extras.",
+    "hashes_apos_limpeza": {
+      "02-documentacao/proposta-06-11.pdf": {
+        "antes": "7ac3d9bce09065d5a06b3485ed7114005a2e1d14251974a1845985c41aa73b92",
+        "depois": "22d5aaf418f6808a94c23ff1061ea54f318b0a13387d3d8b7dd89ec6575ca915"
+      },
+      "02-documentacao/relatorio/cc-by.pdf": {
+        "antes": "a2eea10321efc44ad974effc8159f69b4467397ca5df4991a7e879dd82dc62a1",
+        "depois": "3dda3f4a8cdb5b1f5315ad2a76c90ac9d16854757c31b498fd4d65172a021de6"
+      },
+      "02-documentacao/relatorio/diagramas/01-trabalho-servicos.pdf": {
+        "antes": "f06a3a0fab14fc6775ad20adebb60cbd9f819448ff38bec373f5cbe52ba0c088",
+        "depois": "ea0541fe1556c6f1af09fc00ee53f4f5a74f4c0761460e670b29c99e334dd24e"
+      },
+      "02-documentacao/relatorio/diagramas/02-capacitacao.pdf": {
+        "antes": "151c1f29b5920136d5568ee5577698d4686816d50eeafe57b747f7c2d39f2eb2",
+        "depois": "7cbba5d9277a9b78b8af0a99429de89a87859c82f0e42511662d95284f888710"
+      },
+      "02-documentacao/relatorio/diagramas/03-acompanhamento.pdf": {
+        "antes": "d054117b719f0cc07ecbb3f18f6038375b31609bcfca7547f1c14fc9e0372a70",
+        "depois": "189514815f5645297092b24ba36b156595a66af82acc89786183bdcecf888c04"
+      },
+      "02-documentacao/relatorio/diagramas/04-instancias-servico.pdf": {
+        "antes": "39ced31ed07772d2542829179a19b6735f686d999c7cabd1db39cf847082f226",
+        "depois": "76b9d88e52abb0e2f803ad9e291a955ec04d7c1a80adf49151044f9b88c29080"
+      },
+      "02-documentacao/relatorio/diagramas/04-instancias-servico.png": {
+        "antes": "df4e398b708d14915e5afcb862eee41fdd9394f0d7d57c78669bf5be345fc3c1",
+        "depois": "a10c02b32c115d8350fede284c08f7ad4b68fa678266f1df7205da028cee54bb"
+      },
+      "02-documentacao/relatorio/diagramas/05-instancias-capacitacao.pdf": {
+        "antes": "a80436d84d8f8e41610e237e6cf8622a75b1234813a3edc0c5f7ece3cd8b7c2c",
+        "depois": "587bc02b5046ee12302d924d11119605324aef8020816294c9e6c1406e05bd6c"
+      },
+      "02-documentacao/relatorio/diagramas/05-instancias-capacitacao.png": {
+        "antes": "c8167efd37280658a7cb92c8efd7b470984effd6c5e4e98710f8087d717a5239",
+        "depois": "d13d8624c1eede88a3fd0d9f7caaa36c267d3f03c4ff8aef3a0ba1345748ffc9"
+      },
+      "02-documentacao/relatorio/diagramas/06-instancias-acompanhamento.pdf": {
+        "antes": "8437a0b1a2c312ec2d6e569919f7471231d153b071c217b99ded218a664dfcfd",
+        "depois": "a0896674198ace7e536f18e978221f58cfd3d88c2336a2a20e24048600a45662"
+      },
+      "02-documentacao/relatorio/diagramas/06-instancias-acompanhamento.png": {
+        "antes": "759d5985ae3af0f9bc978bf6b0b1c83b21de1d19600a2d5b11f6010860e2237e",
+        "depois": "d35fd6f40795e055a8d192bc49c9c56492387c308408c63c4715a10d6b4024bb"
+      },
+      "02-documentacao/relatorio/diagramas/modelo-completo.pdf": {
+        "antes": "ebc6012aae4ddcbe469ec25c17b2af89f04c6f2577c746a5544bc1eb2e102ae0",
+        "depois": "13d67d8383ff2a2812c39fed893214eac5e65f71dd96b9d725ed3a9227c48c92"
+      },
+      "02-documentacao/relatorio/relatorio.xmpdata": {
+        "antes": "a17ec02e2c5bf1a9cabd551bd3678c877f808af1d94572d1bd135c14dbd45f10",
+        "depois": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "02-documentacao/relatorio/word/CEUR-Template-1col.odt": {
+        "antes": "a2d772608909051b66197e0a3684dd4267e7c0db631b54a8d0e7ed1def76b1b0",
+        "depois": "1a5e8c6ae76beb61e21299c75c1347b7fd1d045082dc93edcb9bc7a372c42b19"
+      },
+      "04-implementacoes/gephi/oris-es-layout.gexf": {
+        "antes": "c597aa4a6a87d017f8952844d3036cb5ca194dc08d2957f01280ae1ede146c63",
+        "depois": "73ee424a12c1e54343e90ec1ab09986187466daa91bce3f5251e0cf6f70f980b"
+      },
+      "04-implementacoes/gephi/oris-es.gephi": {
+        "antes": "87315ea8f2627a9b98fd12b11912571f41588a6fe8146b44f4f1948609879455",
+        "depois": "c5e86df5206e4f17164375f6e51cc5d0cdc4b59dd375692316b60cfe9b9205b1"
+      },
+      "04-implementacoes/gephi/oris-es.gexf": {
+        "antes": "502c8b50dc1f45107676bef605c1064426a796b9d61fbbfaae0790290f34bdb3",
+        "depois": "199dd8c5d71d1a19f712a908fd834e9158fd94df47736bc2cc41d0579d224984"
+      },
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": {
+        "antes": "6f3d925f4f1ed591fab82c53eba60f4fca55c3af7d1fcd2b8869b6e00e3a812e",
+        "depois": "c7f99e9b66b62ad6102a956f2d524ef1d1b3774a77e15fb89ba99105a1d16f1e"
+      },
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": {
+        "antes": "5b467cfc52768481a7f366c53e2054b9bdc8bd909135ccb1843787e461547508",
+        "depois": "32d3efb29fb1b29e0faf0156c1f8fa3e88fb18d691e6961636191ab9281685d6"
+      },
+      "06-apresentacao/evidencias/introducao-reinsercao.png": {
+        "antes": "d55afd9aedb625094e498faf34b0075ef6bcbb356dfccda132e4af9e18dcbf8e",
+        "depois": "51ba291fd7d092179a527c1a106e489d31218413274be5a30e5052d5d99c037c"
+      },
+      "07-relatorio/relatorio.docx": {
+        "antes": "7cd68cf1906184b299bd2b034d8b79ebe49a0344f757674e6b66bf745180a505",
+        "depois": "840169671b64f8093684f54c434fac0b8afb923bb5f4f43e8f84dc7bcd8839c2"
+      },
+      "07-relatorio/relatorio.pdf": {
+        "antes": "5f2530729d7cc2a970c2680a926a157b3ee76569701a87875b035665d11662e1",
+        "depois": "5951858f345b65d72e780169b2f133e695fdcff2665238966e4aad534d8ca274"
+      }
+    }
+  },
+  "ajuste_legenda_ana": {
+    "data": "2026-12-10T18:19:31.476697-03:00",
+    "legenda_anterior": "Saída de referência",
+    "legenda_atual": "Saída do sistema prisional",
+    "data_do_evento": "29/02/2024",
+    "slide_identificado_pelo_titulo": "Exemplo de instanciação: Ana",
+    "pagina_no_pdf": 8,
+    "rodape_existente_preservado": "09",
+    "slides_atuais": 22,
+    "demais_paginas_pixel_a_pixel_identicas": 21,
+    "capa_preservada": true,
+    "metadados_internos_limpos": true,
+    "sha256": {
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "93bcd15e1ad81e3e7c8df2f650949e9ca7a04b2ffc59497bca6e37a7eaefe4fc",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "dbaef7fa0bf69e7bba094ef6129e7e088200c583fc44c65360a451e358b1d94a",
+      "06-apresentacao/conteudo-slides.json": "4cabe29cda7d7b6e0d42e551e6170b9fc4d3bd6d4ef5433e4e4af96f41e543e1"
+    }
+  },
+  "datas_brasileiras_slide_ana": {
+    "data": "2026-12-10T18:36:14.535660-03:00",
+    "slide": "Exemplo de instanciação: Ana",
+    "pagina_pdf": 8,
+    "formato_visual": "DD/MM/AAAA",
+    "datas": {
+      "inicio_capacitacao": "10/03/2024",
+      "conclusao_capacitacao": "10/06/2024",
+      "inicio_emprego": "01/07/2024"
+    },
+    "demais_paginas_pixel_a_pixel_identicas": 21,
+    "capa_preservada": true,
+    "metadados_internos_limpos": true,
+    "formatos_das_datas_nos_dados_rdf_inalterados": true,
+    "sha256": {
+      "06-apresentacao/Apresentacao-ORIS-ES.pptx": "481d5cd64c4fa5b22e6a0a8fad0e041ba4f4cb51167d14a66c4176ef4f019518",
+      "06-apresentacao/Apresentacao-ORIS-ES.pdf": "acfa6e2589d85ca8ea8122e027571f401f297e903f47f0d6932eedf7ed857c74"
+    }
+  },
+  "saidas_identificadores_neutros": {
+    "conferido_em": "2026-12-10T20:13:36.043216-03:00",
+    "escopo": "Renomeação das 28 saídas da base ampliada para saida-0001 a saida-0028; os vínculos com pessoas e as datas foram preservados. O exemplo pequeno de Ana, Bruno e Carla permanece independente.",
+    "base_ficticia_anterior": {
+      "executado_em": "2026-12-06T10:19:17.030022-03:00",
+      "fonte": "08-base/oris-es.sqlite",
+      "sha256_sqlite": "c0ffedbac6f20cf22ee9ddf8608f4b8a805f08cbd68bf41125b7069ad35072cf",
+      "sha256_turtle": "51120f17624d3b1346d1a8391c1e7f32c84dec121a5f4fb431f885d4a23913fa",
+      "sha256_ontologia": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+      "sha256_vocabulario": "1feb9f02de0a501dcc551ef9ac71571e3dbc11d8b2acd755f148c767de9ac527",
+      "dados_reais": false,
+      "natureza": "Trajetórias fictícias; apenas o vocabulário de primeiros nomes tem fonte pública, documentada em primeiros-nomes.json.",
+      "shacl": true,
+      "triplas_instancias": 1029,
+      "triplas_total": 1837,
+      "status_http_cargas": [
+        200,
+        200
+      ],
+      "comparacao_rdf": "Isomorfismo com normalização de literais simples para xsd:string conforme RDF 1.1",
+      "duas_cargas_isomorfas": true,
+      "reinicio_real": true,
+      "consultas_iguais_antes_depois_reinicio": true,
+      "quantidades_cq": {
+        "CQ01": 14,
+        "CQ02": 49,
+        "CQ03": 7,
+        "CQ04": 7,
+        "CQ05": 21
+      },
+      "persistencia": "TDB2 em ${XDG_DATA_HOME:-$HOME/.local/share}/mestrado/base-ficticia-oris-es/422e0807649d84eb",
+      "servidor": "Local, em porta livre, encerrado após a verificação; arquivos TDB2 preservados fora da entrega."
+    },
+    "mapeamento": {
+      "g01-saida-ana": "saida-0001",
+      "g01-saida-ana-2": "saida-0002",
+      "g01-saida-bruno": "saida-0003",
+      "g01-saida-carla": "saida-0004",
+      "g02-saida-ana": "saida-0005",
+      "g02-saida-ana-2": "saida-0006",
+      "g02-saida-bruno": "saida-0007",
+      "g02-saida-carla": "saida-0008",
+      "g03-saida-ana": "saida-0009",
+      "g03-saida-ana-2": "saida-0010",
+      "g03-saida-bruno": "saida-0011",
+      "g03-saida-carla": "saida-0012",
+      "g04-saida-ana": "saida-0013",
+      "g04-saida-ana-2": "saida-0014",
+      "g04-saida-bruno": "saida-0015",
+      "g04-saida-carla": "saida-0016",
+      "g05-saida-ana": "saida-0017",
+      "g05-saida-ana-2": "saida-0018",
+      "g05-saida-bruno": "saida-0019",
+      "g05-saida-carla": "saida-0020",
+      "g06-saida-ana": "saida-0021",
+      "g06-saida-ana-2": "saida-0022",
+      "g06-saida-bruno": "saida-0023",
+      "g06-saida-carla": "saida-0024",
+      "g07-saida-ana": "saida-0025",
+      "g07-saida-ana-2": "saida-0026",
+      "g07-saida-bruno": "saida-0027",
+      "g07-saida-carla": "saida-0028"
+    },
+    "registros": 231,
+    "pessoas": 21,
+    "saidas": 28,
+    "demais_tabelas_sqlite_identicas": true,
+    "vinculos_e_datas_das_saidas_preservados": true,
+    "rdf_equivalente_sob_renomeacao": true,
+    "cinco_respostas_equivalentes_sob_renomeacao": true,
+    "geracao_repetida_windows_byte_a_byte_identica": true,
+    "verificar_base_com_ontologia_atual": true,
+    "regressoes_fluxo_publicacao": {
+      "testes": 5,
+      "resultado": "OK"
+    },
+    "importacao_executada_em": "2026-12-10T22:32:17.062387-03:00",
+    "shacl": true,
+    "duas_cargas_isomorfas": true,
+    "reinicio_real": true,
+    "consultas_iguais_antes_depois_reinicio": true,
+    "quantidades_cq": {
+      "CQ01": 14,
+      "CQ02": 49,
+      "CQ03": 7,
+      "CQ04": 7,
+      "CQ05": 21
+    },
+    "apresentacao": {
+      "slides": 22,
+      "pagina_alterada": 14,
+      "numero_exibido_no_rodape": 15,
+      "origem_amostra": "Consulta executada no SQLite atualizado; pessoa-ficticia-0001, Erenilson, saida-0001 e saida-0002.",
+      "tabela_editavel": true,
+      "demais_paginas_pixel_a_pixel_identicas": 21,
+      "capa_preservada": true,
+      "guia_local_paginas": 22,
+      "metadados_internos_normalizados": true
+    }
+  },
+  "demais_identificadores_neutros": {
+    "conferido_em": "2026-12-10T20:18:33.472247-03:00",
+    "escopo": "Disponibilizações, participações, inserções e acompanhamentos da base ampliada; referências e eventos derivados atualizados. Pessoas, saídas, ofertas, organizações e profissionais mantiveram seus códigos.",
+    "base_ficticia_anterior": {
+      "executado_em": "2026-12-10T22:32:17.062387-03:00",
+      "fonte": "08-base/oris-es.sqlite",
+      "sha256_sqlite": "3902e3f3f20dadb1cee7d62e5d439b5e71f45ed9a9fbe8e1ce871395db03a5f5",
+      "sha256_turtle": "4a95df624a57158d84a6ec8e293a4fa3a238f06e9b712b986b3b8a3b04ef3f5d",
+      "sha256_ontologia": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+      "sha256_vocabulario": "1feb9f02de0a501dcc551ef9ac71571e3dbc11d8b2acd755f148c767de9ac527",
+      "dados_reais": false,
+      "natureza": "Trajetórias fictícias; apenas o vocabulário de primeiros nomes tem fonte pública, documentada em primeiros-nomes.json.",
+      "shacl": true,
+      "triplas_instancias": 1029,
+      "triplas_total": 1837,
+      "status_http_cargas": [
+        200,
+        200
+      ],
+      "comparacao_rdf": "Isomorfismo com normalização de literais simples para xsd:string conforme RDF 1.1",
+      "duas_cargas_isomorfas": true,
+      "reinicio_real": true,
+      "consultas_iguais_antes_depois_reinicio": true,
+      "quantidades_cq": {
+        "CQ01": 14,
+        "CQ02": 49,
+        "CQ03": 7,
+        "CQ04": 7,
+        "CQ05": 21
+      },
+      "persistencia": "TDB2 na área de dados do usuário: mestrado/base-ficticia-oris-es/fb8cafe8b8fe8a6d",
+      "servidor": "Local, em porta livre, encerrado após a verificação; arquivos TDB2 preservados fora da entrega."
+    },
+    "contagens_renomeadas": {
+      "pessoas": 0,
+      "ofertas_e_organizacoes": 0,
+      "profissionais": 0,
+      "saidas": 0,
+      "disponibilizacoes": 21,
+      "participacoes": 35,
+      "insercoes": 28,
+      "acompanhamentos": 7,
+      "vinculos": 0,
+      "atuacoes": 0
+    },
+    "ids_sqlite": 91,
+    "ids_rdf": 140,
+    "mapeamento": {
+      "g01-disp-ana": "disponibilizacao-0001",
+      "g01-disp-ana-2": "disponibilizacao-0002",
+      "g01-disp-limite": "disponibilizacao-0003",
+      "g02-disp-ana": "disponibilizacao-0004",
+      "g02-disp-ana-2": "disponibilizacao-0005",
+      "g02-disp-limite": "disponibilizacao-0006",
+      "g03-disp-ana": "disponibilizacao-0007",
+      "g03-disp-ana-2": "disponibilizacao-0008",
+      "g03-disp-limite": "disponibilizacao-0009",
+      "g04-disp-ana": "disponibilizacao-0010",
+      "g04-disp-ana-2": "disponibilizacao-0011",
+      "g04-disp-limite": "disponibilizacao-0012",
+      "g05-disp-ana": "disponibilizacao-0013",
+      "g05-disp-ana-2": "disponibilizacao-0014",
+      "g05-disp-limite": "disponibilizacao-0015",
+      "g06-disp-ana": "disponibilizacao-0016",
+      "g06-disp-ana-2": "disponibilizacao-0017",
+      "g06-disp-limite": "disponibilizacao-0018",
+      "g07-disp-ana": "disponibilizacao-0019",
+      "g07-disp-ana-2": "disponibilizacao-0020",
+      "g07-disp-limite": "disponibilizacao-0021",
+      "g01-part-ana-2": "participacao-0001",
+      "g01-part-ana": "participacao-0002",
+      "g01-part-bruno": "participacao-0003",
+      "g01-part-carla": "participacao-0004",
+      "g01-part-interrompida": "participacao-0005",
+      "g02-part-ana-2": "participacao-0006",
+      "g02-part-ana": "participacao-0007",
+      "g02-part-bruno": "participacao-0008",
+      "g02-part-carla": "participacao-0009",
+      "g02-part-interrompida": "participacao-0010",
+      "g03-part-ana-2": "participacao-0011",
+      "g03-part-ana": "participacao-0012",
+      "g03-part-bruno": "participacao-0013",
+      "g03-part-carla": "participacao-0014",
+      "g03-part-interrompida": "participacao-0015",
+      "g04-part-ana-2": "participacao-0016",
+      "g04-part-ana": "participacao-0017",
+      "g04-part-bruno": "participacao-0018",
+      "g04-part-carla": "participacao-0019",
+      "g04-part-interrompida": "participacao-0020",
+      "g05-part-ana-2": "participacao-0021",
+      "g05-part-ana": "participacao-0022",
+      "g05-part-bruno": "participacao-0023",
+      "g05-part-carla": "participacao-0024",
+      "g05-part-interrompida": "participacao-0025",
+      "g06-part-ana-2": "participacao-0026",
+      "g06-part-ana": "participacao-0027",
+      "g06-part-bruno": "participacao-0028",
+      "g06-part-carla": "participacao-0029",
+      "g06-part-interrompida": "participacao-0030",
+      "g07-part-ana-2": "participacao-0031",
+      "g07-part-ana": "participacao-0032",
+      "g07-part-bruno": "participacao-0033",
+      "g07-part-carla": "participacao-0034",
+      "g07-part-interrompida": "participacao-0035",
+      "g01-trab-ana": "insercao-0001",
+      "g01-trab-limite": "insercao-0002",
+      "g01-trab-bruno": "insercao-0003",
+      "g01-trab-carla": "insercao-0004",
+      "g02-trab-ana": "insercao-0005",
+      "g02-trab-limite": "insercao-0006",
+      "g02-trab-bruno": "insercao-0007",
+      "g02-trab-carla": "insercao-0008",
+      "g03-trab-ana": "insercao-0009",
+      "g03-trab-limite": "insercao-0010",
+      "g03-trab-bruno": "insercao-0011",
+      "g03-trab-carla": "insercao-0012",
+      "g04-trab-ana": "insercao-0013",
+      "g04-trab-limite": "insercao-0014",
+      "g04-trab-bruno": "insercao-0015",
+      "g04-trab-carla": "insercao-0016",
+      "g05-trab-ana": "insercao-0017",
+      "g05-trab-limite": "insercao-0018",
+      "g05-trab-bruno": "insercao-0019",
+      "g05-trab-carla": "insercao-0020",
+      "g06-trab-ana": "insercao-0021",
+      "g06-trab-limite": "insercao-0022",
+      "g06-trab-bruno": "insercao-0023",
+      "g06-trab-carla": "insercao-0024",
+      "g07-trab-ana": "insercao-0025",
+      "g07-trab-limite": "insercao-0026",
+      "g07-trab-bruno": "insercao-0027",
+      "g07-trab-carla": "insercao-0028",
+      "g01-acomp-ana": "acompanhamento-0001",
+      "g02-acomp-ana": "acompanhamento-0002",
+      "g03-acomp-ana": "acompanhamento-0003",
+      "g04-acomp-ana": "acompanhamento-0004",
+      "g05-acomp-ana": "acompanhamento-0005",
+      "g06-acomp-ana": "acompanhamento-0006",
+      "g07-acomp-ana": "acompanhamento-0007"
+    },
+    "sqlite_dados_e_vinculos_preservados": true,
+    "rdf_equivalente_sob_renomeacao": true,
+    "cinco_respostas_equivalentes_sob_renomeacao": true,
+    "regeracao_sqlite_identica": true,
+    "pptx_e_pdf_nao_alterados": true,
+    "regressoes_fluxo_publicacao": {
+      "testes": 5,
+      "resultado": "OK"
+    },
+    "verificar_base_com_ontologia_atual": true,
+    "importacao_executada_em": "2026-12-10T22:43:13.877574-03:00",
+    "shacl": true,
+    "duas_cargas_isomorfas": true,
+    "reinicio_real": true,
+    "consultas_iguais_antes_depois_reinicio": true,
+    "quantidades_cq": {
+      "CQ01": 14,
+      "CQ02": 49,
+      "CQ03": 7,
+      "CQ04": 7,
+      "CQ05": 21
+    },
+    "preservacao_apresentacao": "Nenhuma edição no PowerPoint ou no PDF nesta alteração; amostras atuais dos slides continuam compatíveis com a base."
+  },
+  "auditoria_geral_multiplataforma": {
+    "executado_em": "2026-12-10T20:35:48.067510-03:00",
+    "evidencia": "05-validacao/evidencias/auditoria-geral-2026-12-10.json",
+    "etapas_por_sistema": 17,
+    "todos_aprovados": true,
+    "zip_sem_pptx": true,
+    "pptx_local_preservado": true
+  }
+}

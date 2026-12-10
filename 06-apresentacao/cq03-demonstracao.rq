@@ -1,0 +1,18 @@
+PREFIX oris: <https://w3id.org/oris-es#>
+PREFIX ex: <https://example.org/oris-es/dados/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?empregador ?data
+WHERE {
+  VALUES (?pessoa ?saida ?inicioJanela ?fimJanela) {
+    (ex:ana ex:saida-ana "2024-02-29"^^xsd:date "2025-02-28"^^xsd:date)
+  }
+  ?pessoa oris:Pessoa.saiuEm ?saida .
+  ?saida oris:SaidaSistemaPrisional.ocorreuEm ?inicioJanela .
+  ?insercao a/rdfs:subClassOf* oris:InsercaoLaboralFormal ;
+    oris:InsercaoLaboral.envolveTrabalhador ?pessoa ;
+    oris:InsercaoLaboral.envolveEmpregador ?empregador ;
+    oris:InsercaoLaboral.dataInicio ?data .
+  FILTER(?data >= ?inicioJanela && ?data < ?fimJanela)
+}
+ORDER BY ?empregador ?data

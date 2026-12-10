@@ -1,0 +1,940 @@
+{
+  "dataset": "oris-es-exemplos",
+  "triplas_origem": 141,
+  "nos": [
+    {
+      "iri": "https://example.org/oris-es/dados/acomp-ana",
+      "rotulos": [
+        "AcompanhamentoInstitucional"
+      ],
+      "propriedades": {
+        "id": "acomp-ana",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "AcompanhamentoInstitucional.dataInicio": "2024-02-29"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/advogado",
+      "rotulos": [
+        "Advogado",
+        "Pessoa",
+        "Profissional"
+      ],
+      "propriedades": {
+        "id": "advogado",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/ana",
+      "rotulos": [
+        "Pessoa",
+        "PessoaEgressa"
+      ],
+      "propriedades": {
+        "id": "ana",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/atuacao-advogado",
+      "rotulos": [
+        "AtuacaoProfissional"
+      ],
+      "propriedades": {
+        "id": "atuacao-advogado",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "AtuacaoProfissional.dataInicio": "2025-03-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/atuacao-dentista",
+      "rotulos": [
+        "AtuacaoProfissional"
+      ],
+      "propriedades": {
+        "id": "atuacao-dentista",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "AtuacaoProfissional.dataFim": "2024-08-31",
+        "AtuacaoProfissional.dataInicio": "2024-08-02"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/atuacao-psicologa",
+      "rotulos": [
+        "AtuacaoProfissional"
+      ],
+      "propriedades": {
+        "id": "atuacao-psicologa",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "AtuacaoProfissional.dataFim": "2024-08-01",
+        "AtuacaoProfissional.dataInicio": "2024-02-29"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/bruno",
+      "rotulos": [
+        "Pessoa",
+        "PessoaEgressa"
+      ],
+      "propriedades": {
+        "id": "bruno",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/carla",
+      "rotulos": [
+        "Pessoa",
+        "PessoaEgressa"
+      ],
+      "propriedades": {
+        "id": "carla",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/curso",
+      "rotulos": [
+        "Capacitacao"
+      ],
+      "propriedades": {
+        "id": "curso",
+        "dataset": "oris-es-exemplos",
+        "Capacitacao.nome": "Curso fictício de informática"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/dentista",
+      "rotulos": [
+        "Dentista",
+        "Pessoa",
+        "Profissional"
+      ],
+      "propriedades": {
+        "id": "dentista",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/disp-ana",
+      "rotulos": [
+        "DisponibilizacaoServico"
+      ],
+      "propriedades": {
+        "id": "disp-ana",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "DisponibilizacaoServico.dataInicio": "2024-02-29"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/disp-ana-2",
+      "rotulos": [
+        "DisponibilizacaoServico"
+      ],
+      "propriedades": {
+        "id": "disp-ana-2",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "DisponibilizacaoServico.dataInicio": "2025-06-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/disp-limite",
+      "rotulos": [
+        "DisponibilizacaoServico"
+      ],
+      "propriedades": {
+        "id": "disp-limite",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "DisponibilizacaoServico.dataInicio": "2025-02-28"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/empresa",
+      "rotulos": [
+        "Empregador",
+        "Organizacao"
+      ],
+      "propriedades": {
+        "id": "empresa",
+        "dataset": "oris-es-exemplos",
+        "Organizacao.nome": "Empresa Beta fictícia"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/instituicao",
+      "rotulos": [
+        "Instituicao",
+        "Organizacao"
+      ],
+      "propriedades": {
+        "id": "instituicao",
+        "dataset": "oris-es-exemplos",
+        "Organizacao.nome": "Instituição Alfa fictícia"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-ana",
+      "rotulos": [
+        "ParticipacaoCapacitacao",
+        "ParticipacaoConcluida"
+      ],
+      "propriedades": {
+        "id": "part-ana",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-ana-2",
+      "rotulos": [
+        "ParticipacaoCapacitacao",
+        "ParticipacaoIniciada"
+      ],
+      "propriedades": {
+        "id": "part-ana-2",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-ana-2-inicio",
+      "rotulos": [
+        "EventoParticipacaoCapacitacao",
+        "InicioCapacitacao"
+      ],
+      "propriedades": {
+        "id": "part-ana-2-inicio",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "EventoParticipacaoCapacitacao.ocorreuEm": "2025-06-02"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-ana-fim",
+      "rotulos": [
+        "ConclusaoCapacitacao",
+        "EventoParticipacaoCapacitacao"
+      ],
+      "propriedades": {
+        "id": "part-ana-fim",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "EventoParticipacaoCapacitacao.ocorreuEm": "2024-06-10"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-ana-inicio",
+      "rotulos": [
+        "EventoParticipacaoCapacitacao",
+        "InicioCapacitacao"
+      ],
+      "propriedades": {
+        "id": "part-ana-inicio",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "EventoParticipacaoCapacitacao.ocorreuEm": "2024-03-10"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-bruno",
+      "rotulos": [
+        "ParticipacaoCapacitacao",
+        "ParticipacaoConcluida"
+      ],
+      "propriedades": {
+        "id": "part-bruno",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-bruno-fim",
+      "rotulos": [
+        "ConclusaoCapacitacao",
+        "EventoParticipacaoCapacitacao"
+      ],
+      "propriedades": {
+        "id": "part-bruno-fim",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "EventoParticipacaoCapacitacao.ocorreuEm": "2024-05-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-bruno-inicio",
+      "rotulos": [
+        "EventoParticipacaoCapacitacao",
+        "InicioCapacitacao"
+      ],
+      "propriedades": {
+        "id": "part-bruno-inicio",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "EventoParticipacaoCapacitacao.ocorreuEm": "2024-02-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-carla",
+      "rotulos": [
+        "ParticipacaoCapacitacao",
+        "ParticipacaoSuspensa"
+      ],
+      "propriedades": {
+        "id": "part-carla",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-carla-inicio",
+      "rotulos": [
+        "EventoParticipacaoCapacitacao",
+        "InicioCapacitacao"
+      ],
+      "propriedades": {
+        "id": "part-carla-inicio",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "EventoParticipacaoCapacitacao.ocorreuEm": "2024-03-20"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-interrompida",
+      "rotulos": [
+        "ParticipacaoCapacitacao",
+        "ParticipacaoInterrompida"
+      ],
+      "propriedades": {
+        "id": "part-interrompida",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/part-interrompida-inicio",
+      "rotulos": [
+        "EventoParticipacaoCapacitacao",
+        "InicioCapacitacao"
+      ],
+      "propriedades": {
+        "id": "part-interrompida-inicio",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "EventoParticipacaoCapacitacao.ocorreuEm": "2024-07-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/psicologa",
+      "rotulos": [
+        "Pessoa",
+        "Profissional",
+        "Psicologo"
+      ],
+      "propriedades": {
+        "id": "psicologa",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/saida-ana",
+      "rotulos": [
+        "SaidaSistemaPrisional"
+      ],
+      "propriedades": {
+        "id": "saida-ana",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "SaidaSistemaPrisional.ocorreuEm": "2024-02-29"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/saida-ana-2",
+      "rotulos": [
+        "SaidaSistemaPrisional"
+      ],
+      "propriedades": {
+        "id": "saida-ana-2",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "SaidaSistemaPrisional.ocorreuEm": "2025-06-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/saida-bruno",
+      "rotulos": [
+        "SaidaSistemaPrisional"
+      ],
+      "propriedades": {
+        "id": "saida-bruno",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "SaidaSistemaPrisional.ocorreuEm": "2024-01-10"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/saida-carla",
+      "rotulos": [
+        "SaidaSistemaPrisional"
+      ],
+      "propriedades": {
+        "id": "saida-carla",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "SaidaSistemaPrisional.ocorreuEm": "2024-03-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/servico",
+      "rotulos": [
+        "ProgramaServico"
+      ],
+      "propriedades": {
+        "id": "servico",
+        "dataset": "oris-es-exemplos",
+        "ProgramaServico.nome": "Programa fictício de apoio"
+      },
+      "datas": {}
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/trab-ana",
+      "rotulos": [
+        "InsercaoLaboral",
+        "InsercaoLaboralFormal"
+      ],
+      "propriedades": {
+        "id": "trab-ana",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "InsercaoLaboral.dataInicio": "2024-07-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/trab-bruno",
+      "rotulos": [
+        "InsercaoLaboral",
+        "InsercaoLaboralInformal"
+      ],
+      "propriedades": {
+        "id": "trab-bruno",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "InsercaoLaboral.dataInicio": "2024-05-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/trab-carla",
+      "rotulos": [
+        "InsercaoLaboral"
+      ],
+      "propriedades": {
+        "id": "trab-carla",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "InsercaoLaboral.dataInicio": "2024-04-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/trab-limite",
+      "rotulos": [
+        "InsercaoLaboral",
+        "InsercaoLaboralFormal"
+      ],
+      "propriedades": {
+        "id": "trab-limite",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "InsercaoLaboral.dataInicio": "2025-02-28"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/vinc-advogado",
+      "rotulos": [
+        "VinculoProfissional"
+      ],
+      "propriedades": {
+        "id": "vinc-advogado",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "VinculoProfissional.dataInicio": "2025-03-01"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/vinc-dentista",
+      "rotulos": [
+        "VinculoProfissional"
+      ],
+      "propriedades": {
+        "id": "vinc-dentista",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "VinculoProfissional.dataFim": "2024-08-31",
+        "VinculoProfissional.dataInicio": "2024-08-02"
+      }
+    },
+    {
+      "iri": "https://example.org/oris-es/dados/vinc-psicologa",
+      "rotulos": [
+        "VinculoProfissional"
+      ],
+      "propriedades": {
+        "id": "vinc-psicologa",
+        "dataset": "oris-es-exemplos"
+      },
+      "datas": {
+        "VinculoProfissional.dataFim": "2024-08-01",
+        "VinculoProfissional.dataInicio": "2024-02-29"
+      }
+    }
+  ],
+  "relacoes": [
+    {
+      "origem": "https://example.org/oris-es/dados/acomp-ana",
+      "tipo": "AcompanhamentoInstitucional.acompanha",
+      "destino": "https://example.org/oris-es/dados/ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/acomp-ana",
+      "tipo": "AcompanhamentoInstitucional.contaCom",
+      "destino": "https://example.org/oris-es/dados/advogado",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/acomp-ana",
+      "tipo": "AcompanhamentoInstitucional.contaCom",
+      "destino": "https://example.org/oris-es/dados/dentista",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/acomp-ana",
+      "tipo": "AcompanhamentoInstitucional.contaCom",
+      "destino": "https://example.org/oris-es/dados/psicologa",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/acomp-ana",
+      "tipo": "AcompanhamentoInstitucional.temInstituicaoResponsavel",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/ana",
+      "tipo": "Pessoa.saiuEm",
+      "destino": "https://example.org/oris-es/dados/saida-ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/ana",
+      "tipo": "Pessoa.saiuEm",
+      "destino": "https://example.org/oris-es/dados/saida-ana-2",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/ana",
+      "tipo": "PessoaEgressa.realizaCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/ana",
+      "tipo": "PessoaEgressa.realizaCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-2",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/atuacao-advogado",
+      "tipo": "AtuacaoProfissional.envolveProfissional",
+      "destino": "https://example.org/oris-es/dados/advogado",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/atuacao-advogado",
+      "tipo": "AtuacaoProfissional.integraAcompanhamento",
+      "destino": "https://example.org/oris-es/dados/acomp-ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/atuacao-dentista",
+      "tipo": "AtuacaoProfissional.envolveProfissional",
+      "destino": "https://example.org/oris-es/dados/dentista",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/atuacao-dentista",
+      "tipo": "AtuacaoProfissional.integraAcompanhamento",
+      "destino": "https://example.org/oris-es/dados/acomp-ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/atuacao-psicologa",
+      "tipo": "AtuacaoProfissional.envolveProfissional",
+      "destino": "https://example.org/oris-es/dados/psicologa",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/atuacao-psicologa",
+      "tipo": "AtuacaoProfissional.integraAcompanhamento",
+      "destino": "https://example.org/oris-es/dados/acomp-ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/bruno",
+      "tipo": "Pessoa.saiuEm",
+      "destino": "https://example.org/oris-es/dados/saida-bruno",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/bruno",
+      "tipo": "PessoaEgressa.realizaCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-bruno",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/bruno",
+      "tipo": "PessoaEgressa.realizaCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-interrompida",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/carla",
+      "tipo": "Pessoa.saiuEm",
+      "destino": "https://example.org/oris-es/dados/saida-carla",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/carla",
+      "tipo": "PessoaEgressa.realizaCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-carla",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-ana",
+      "tipo": "DisponibilizacaoServico.beneficia",
+      "destino": "https://example.org/oris-es/dados/ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-ana",
+      "tipo": "DisponibilizacaoServico.disponibiliza",
+      "destino": "https://example.org/oris-es/dados/servico",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-ana",
+      "tipo": "DisponibilizacaoServico.temInstituicaoResponsavel",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-ana-2",
+      "tipo": "DisponibilizacaoServico.beneficia",
+      "destino": "https://example.org/oris-es/dados/ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-ana-2",
+      "tipo": "DisponibilizacaoServico.disponibiliza",
+      "destino": "https://example.org/oris-es/dados/servico",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-ana-2",
+      "tipo": "DisponibilizacaoServico.temInstituicaoResponsavel",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-limite",
+      "tipo": "DisponibilizacaoServico.beneficia",
+      "destino": "https://example.org/oris-es/dados/ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-limite",
+      "tipo": "DisponibilizacaoServico.disponibiliza",
+      "destino": "https://example.org/oris-es/dados/servico",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/disp-limite",
+      "tipo": "DisponibilizacaoServico.temInstituicaoResponsavel",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana",
+      "tipo": "ParticipacaoCapacitacao.correspondeA",
+      "destino": "https://example.org/oris-es/dados/curso",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-fim",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-fim",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana",
+      "tipo": "ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-fim",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana-2",
+      "tipo": "ParticipacaoCapacitacao.correspondeA",
+      "destino": "https://example.org/oris-es/dados/curso",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana-2",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-2-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-ana-2",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-ana-2-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-bruno",
+      "tipo": "ParticipacaoCapacitacao.correspondeA",
+      "destino": "https://example.org/oris-es/dados/curso",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-bruno",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-bruno-fim",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-bruno",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-bruno-fim",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-bruno",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-bruno-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-bruno",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-bruno-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-bruno",
+      "tipo": "ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-bruno-fim",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-carla",
+      "tipo": "ParticipacaoCapacitacao.correspondeA",
+      "destino": "https://example.org/oris-es/dados/curso",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-carla",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-carla-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-carla",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-carla-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-interrompida",
+      "tipo": "ParticipacaoCapacitacao.correspondeA",
+      "destino": "https://example.org/oris-es/dados/curso",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-interrompida",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-interrompida-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/part-interrompida",
+      "tipo": "ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao",
+      "destino": "https://example.org/oris-es/dados/part-interrompida-inicio",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-ana",
+      "tipo": "InsercaoLaboral.envolveEmpregador",
+      "destino": "https://example.org/oris-es/dados/empresa",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-ana",
+      "tipo": "InsercaoLaboral.envolveTrabalhador",
+      "destino": "https://example.org/oris-es/dados/ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-ana",
+      "tipo": "InsercaoLaboral.temInstituicaoPromotora",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-bruno",
+      "tipo": "InsercaoLaboral.envolveEmpregador",
+      "destino": "https://example.org/oris-es/dados/empresa",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-bruno",
+      "tipo": "InsercaoLaboral.envolveTrabalhador",
+      "destino": "https://example.org/oris-es/dados/bruno",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-bruno",
+      "tipo": "InsercaoLaboral.temInstituicaoPromotora",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-carla",
+      "tipo": "InsercaoLaboral.envolveEmpregador",
+      "destino": "https://example.org/oris-es/dados/empresa",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-carla",
+      "tipo": "InsercaoLaboral.envolveTrabalhador",
+      "destino": "https://example.org/oris-es/dados/carla",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-carla",
+      "tipo": "InsercaoLaboral.temInstituicaoPromotora",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-limite",
+      "tipo": "InsercaoLaboral.envolveEmpregador",
+      "destino": "https://example.org/oris-es/dados/empresa",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-limite",
+      "tipo": "InsercaoLaboral.envolveTrabalhador",
+      "destino": "https://example.org/oris-es/dados/ana",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/trab-limite",
+      "tipo": "InsercaoLaboral.temInstituicaoPromotora",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/vinc-advogado",
+      "tipo": "VinculoProfissional.vinculaInstituicao",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/vinc-advogado",
+      "tipo": "VinculoProfissional.vinculaProfissional",
+      "destino": "https://example.org/oris-es/dados/advogado",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/vinc-dentista",
+      "tipo": "VinculoProfissional.vinculaInstituicao",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/vinc-dentista",
+      "tipo": "VinculoProfissional.vinculaProfissional",
+      "destino": "https://example.org/oris-es/dados/dentista",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/vinc-psicologa",
+      "tipo": "VinculoProfissional.vinculaInstituicao",
+      "destino": "https://example.org/oris-es/dados/instituicao",
+      "inferida": false
+    },
+    {
+      "origem": "https://example.org/oris-es/dados/vinc-psicologa",
+      "tipo": "VinculoProfissional.vinculaProfissional",
+      "destino": "https://example.org/oris-es/dados/psicologa",
+      "inferida": false
+    }
+  ]
+}

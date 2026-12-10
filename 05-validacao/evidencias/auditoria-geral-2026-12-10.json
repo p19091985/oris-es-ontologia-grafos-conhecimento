@@ -1,0 +1,389 @@
+{
+  "executado_em": "2026-12-10T20:35:48.067510-03:00",
+  "ambientes": {
+    "windows": {
+      "sistema": "Windows-10-10.0.19045-SP0",
+      "python": "3.12.10",
+      "inicio": "2026-12-10T20:23:47.662689-03:00",
+      "testes": [
+        {
+          "nome": "dependencias",
+          "codigo": 0,
+          "segundos": 0.62,
+          "log": "windows-dependencias.log"
+        },
+        {
+          "nome": "representacoes",
+          "codigo": 0,
+          "segundos": 1.14,
+          "log": "windows-representacoes.log"
+        },
+        {
+          "nome": "direto",
+          "codigo": 0,
+          "segundos": 5.34,
+          "log": "windows-direto.log"
+        },
+        {
+          "nome": "gufo",
+          "codigo": 0,
+          "segundos": 5.59,
+          "log": "windows-gufo.log"
+        },
+        {
+          "nome": "hermit-direto",
+          "codigo": 0,
+          "segundos": 1.31,
+          "log": "windows-hermit-direto.log"
+        },
+        {
+          "nome": "hermit-gufo",
+          "codigo": 0,
+          "segundos": 1.2,
+          "log": "windows-hermit-gufo.log"
+        },
+        {
+          "nome": "fuseki",
+          "codigo": 0,
+          "segundos": 77.36,
+          "log": "windows-fuseki.log"
+        },
+        {
+          "nome": "base",
+          "codigo": 0,
+          "segundos": 59.95,
+          "log": "windows-base.log"
+        },
+        {
+          "nome": "verificar-base",
+          "codigo": 0,
+          "segundos": 0.59,
+          "log": "windows-verificar-base.log"
+        },
+        {
+          "nome": "gephi",
+          "codigo": 0,
+          "segundos": 12.42,
+          "log": "windows-gephi.log"
+        },
+        {
+          "nome": "protege",
+          "codigo": 0,
+          "segundos": 11.38,
+          "log": "Windows com espacos/05-validacao/resultados/protege/direto.log",
+          "correcao": "Java2D sem acelera??o no Windows; nova execu??o com JRE original, dez consultas aprovadas."
+        },
+        {
+          "nome": "neo4j",
+          "codigo": 0,
+          "segundos": 63.51,
+          "log": "windows-neo4j.log"
+        },
+        {
+          "nome": "fluxo",
+          "codigo": 0,
+          "segundos": 1.06,
+          "log": "windows-fluxo.log"
+        },
+        {
+          "nome": "html",
+          "codigo": 0,
+          "segundos": 0.16,
+          "log": "windows-html.log"
+        },
+        {
+          "nome": "pacote",
+          "codigo": 0,
+          "segundos": 2.88,
+          "log": "windows-pacote.log"
+        },
+        {
+          "nome": "metadados",
+          "codigo": 0,
+          "segundos": 8.05,
+          "log": "windows-metadados.log"
+        },
+        {
+          "nome": "copia",
+          "codigo": 0,
+          "segundos": 91.83,
+          "log": "windows-copia.log"
+        }
+      ],
+      "tentativas_anteriores": [
+        {
+          "nome": "protege",
+          "codigo": 1,
+          "segundos": 11.38,
+          "log": "windows-protege.log"
+        }
+      ]
+    },
+    "linux": {
+      "sistema": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "python": "3.14.4",
+      "inicio": "2026-12-10T22:49:45.180768-03:00",
+      "testes": [
+        {
+          "nome": "dependencias",
+          "codigo": 0,
+          "segundos": 0.27,
+          "log": "linux-dependencias.log"
+        },
+        {
+          "nome": "representacoes",
+          "codigo": 0,
+          "segundos": 1.12,
+          "log": "linux-representacoes.log"
+        },
+        {
+          "nome": "direto",
+          "codigo": 0,
+          "segundos": 4.93,
+          "log": "linux-direto.log"
+        },
+        {
+          "nome": "gufo",
+          "codigo": 0,
+          "segundos": 4.93,
+          "log": "linux-gufo.log"
+        },
+        {
+          "nome": "hermit-direto",
+          "codigo": 0,
+          "segundos": 1.37,
+          "log": "linux-hermit-direto.log"
+        },
+        {
+          "nome": "hermit-gufo",
+          "codigo": 0,
+          "segundos": 1.28,
+          "log": "linux-hermit-gufo.log"
+        },
+        {
+          "nome": "fuseki",
+          "codigo": 0,
+          "segundos": 11.54,
+          "log": "linux-fuseki.log"
+        },
+        {
+          "nome": "base",
+          "codigo": 0,
+          "segundos": 11.05,
+          "log": "linux-base.log"
+        },
+        {
+          "nome": "verificar-base",
+          "codigo": 0,
+          "segundos": 0.37,
+          "log": "linux-verificar-base.log"
+        },
+        {
+          "nome": "gephi",
+          "codigo": 0,
+          "segundos": 14.65,
+          "log": "linux-gephi-repetido.log"
+        },
+        {
+          "nome": "protege",
+          "codigo": 0,
+          "segundos": 11.7,
+          "log": "linux-protege.log"
+        },
+        {
+          "nome": "neo4j",
+          "codigo": 0,
+          "segundos": 56.29,
+          "log": "linux-neo4j.log"
+        },
+        {
+          "nome": "fluxo",
+          "codigo": 0,
+          "segundos": 0.97,
+          "log": "linux-fluxo.log"
+        },
+        {
+          "nome": "html",
+          "codigo": 0,
+          "segundos": 0.52,
+          "log": "linux-html.log"
+        },
+        {
+          "nome": "pacote",
+          "codigo": 0,
+          "segundos": 5.48,
+          "log": "linux-pacote-repetido.log"
+        },
+        {
+          "nome": "metadados",
+          "codigo": 0,
+          "segundos": 7.23,
+          "log": "linux-metadados-repetido.log"
+        },
+        {
+          "nome": "copia",
+          "codigo": 0,
+          "segundos": 63.16,
+          "log": "linux-copia-repetido.log"
+        }
+      ],
+      "tentativas_anteriores": [
+        {
+          "nome": "gephi",
+          "codigo": 1,
+          "segundos": 1.42,
+          "log": "linux-gephi.log"
+        },
+        {
+          "nome": "pacote",
+          "codigo": 1,
+          "segundos": 0.37,
+          "log": "linux-pacote.log"
+        },
+        {
+          "nome": "metadados",
+          "codigo": 1,
+          "segundos": 0.22,
+          "log": "linux-metadados.log"
+        },
+        {
+          "nome": "copia",
+          "codigo": 1,
+          "segundos": 0.52,
+          "log": "linux-copia.log"
+        }
+      ]
+    }
+  },
+  "isolamento": "Cópias independentes em diretórios com espaços; bancos e contêineres de teste separados dos dados em uso.",
+  "tonto": {
+    "mcp": "0.9.3",
+    "validacao_sem_diagnosticos": true,
+    "exportacao_gufo_triplas": 746,
+    "exportacao_gufo_equivalente_ao_entregue": true,
+    "informacoes_exportador": "Seis mensagens informativas sobre limites de expressividade gUFO, já documentados; nenhum erro ou aviso de validação."
+  },
+  "verificacoes_por_ambiente": {
+    "consultas_shacl_por_perfil": 28,
+    "perfis": 2,
+    "hermit_consistente_perfis": 2,
+    "protege_consultas": 10,
+    "gephi": 9,
+    "neo4j": 30,
+    "metadados": 11,
+    "fluxo_publicacao": 5,
+    "copia_entrega": 7
+  },
+  "resultados_base_ampliada": {
+    "pessoas": 21,
+    "registros": 231,
+    "triplas_instancias": 1029,
+    "triplas_total": 1837,
+    "cq": [
+      14,
+      49,
+      7,
+      7,
+      21
+    ],
+    "shacl": true,
+    "duas_cargas_e_reinicio": true
+  },
+  "correcoes": [
+    "Comparação Gephi normaliza apenas metadados e continua conferindo integralmente nós, arestas, atributos e reabertura.",
+    "Inicializador do Protégé no Windows desativa aceleração Java2D; elimina a queda no módulo NVIDIA nvldumdx.dll observada nesta máquina.",
+    "Cliente Docker no Windows usa o Docker do Ubuntu/WSL quando não há cliente nativo no PATH.",
+    "Testes de metadados independem de nomes fixos de imagens, do PPTX autoral e da presença prévia do ZIP.",
+    "Empacotamento recusa qualquer PPTX; links da entrega apontam para o PDF dos slides.",
+    "Conferência dos QR codes reconhece também imagens SVG incorporadas."
+  ],
+  "documentos": {
+    "relatorio_latex": {
+      "paginas": 17,
+      "texto_identico": true,
+      "paginas_pixels_identicos": 17
+    },
+    "word": {
+      "paginas": 20,
+      "paginas_pixels_identicos": 20,
+      "texto_identico": true
+    },
+    "word_renderizado_e_inspecionado": true,
+    "slides": 22,
+    "qr_codes_pptx_e_pdf": 3,
+    "pagina_qr": 17,
+    "referencias_relatorio_pagina": 14,
+    "pptx_manual_preservado_sha256": "48e0845226a3bb2bd90092c9e46bf205f874e27da5c395d6ac2de179bc0f98b8"
+  },
+  "metadados": {
+    "artefatos_conferidos": 90,
+    "normalizacao_repetida_sem_alteracoes": true,
+    "anotacoes_ontologia_preservadas": true,
+    "conteudo_de_todos_os_artefatos_preservado": true
+  },
+  "limites": [
+    "Ambientes executados: Windows 11 e Ubuntu/WSL2; outros sistemas não foram executados.",
+    "Protégé testado em sessões reais pela API OSGi; Gephi pelo Toolkit oficial. Não foi feita inspeção de todos os comandos das interfaces gráficas.",
+    "A compilação LaTeX foi executada no Linux; geração e renderização Word no Windows com Pandoc, LibreOffice e Poppler.",
+    "IRI e prefixo externos continuam sem ativação; a publicação GitHub não substitui entrega no Classroom nem seminário."
+  ],
+  "arquivos_testados_sha256": {
+    "02-documentacao/proposta-06-11.pdf": "22d5aaf418f6808a94c23ff1061ea54f318b0a13387d3d8b7dd89ec6575ca915",
+    "02-documentacao/relatorio/cc-by.pdf": "3dda3f4a8cdb5b1f5315ad2a76c90ac9d16854757c31b498fd4d65172a021de6",
+    "02-documentacao/relatorio/diagramas/01-trabalho-servicos.pdf": "ea0541fe1556c6f1af09fc00ee53f4f5a74f4c0761460e670b29c99e334dd24e",
+    "02-documentacao/relatorio/diagramas/01-trabalho-servicos.svg": "892b3a251a09644acf236ca6cfb2b0f3a2f27c7ec1a0ddea07036c8fa3fcedcc",
+    "02-documentacao/relatorio/diagramas/02-capacitacao.pdf": "7cbba5d9277a9b78b8af0a99429de89a87859c82f0e42511662d95284f888710",
+    "02-documentacao/relatorio/diagramas/02-capacitacao.svg": "8e9d480d1b92a5fc169e91a342fa04408da14fe3c28ece3c0813f7cb51b55b61",
+    "02-documentacao/relatorio/diagramas/03-acompanhamento.pdf": "189514815f5645297092b24ba36b156595a66af82acc89786183bdcecf888c04",
+    "02-documentacao/relatorio/diagramas/03-acompanhamento.svg": "1509b31c8a4dd3fec1a8a228223cf95e0c621ebd3db0932151575052fcf1888b",
+    "02-documentacao/relatorio/diagramas/04-instancias-servico.pdf": "76b9d88e52abb0e2f803ad9e291a955ec04d7c1a80adf49151044f9b88c29080",
+    "02-documentacao/relatorio/diagramas/04-instancias-servico.png": "a10c02b32c115d8350fede284c08f7ad4b68fa678266f1df7205da028cee54bb",
+    "02-documentacao/relatorio/diagramas/05-instancias-capacitacao.pdf": "587bc02b5046ee12302d924d11119605324aef8020816294c9e6c1406e05bd6c",
+    "02-documentacao/relatorio/diagramas/05-instancias-capacitacao.png": "d13d8624c1eede88a3fd0d9f7caaa36c267d3f03c4ff8aef3a0ba1345748ffc9",
+    "02-documentacao/relatorio/diagramas/06-instancias-acompanhamento.pdf": "a0896674198ace7e536f18e978221f58cfd3d88c2336a2a20e24048600a45662",
+    "02-documentacao/relatorio/diagramas/06-instancias-acompanhamento.png": "d35fd6f40795e055a8d192bc49c9c56492387c308408c63c4715a10d6b4024bb",
+    "02-documentacao/relatorio/diagramas/modelo-completo.pdf": "13d67d8383ff2a2812c39fed893214eac5e65f71dd96b9d725ed3a9227c48c92",
+    "02-documentacao/relatorio/diagramas/modelo-completo.svg": "f07871589935e4dfbfffaafda77daae7e4502da23e8da4cc244716964da67319",
+    "02-documentacao/relatorio/relatorio.xmpdata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "02-documentacao/relatorio/word/CEUR-Template-1col.odt": "1a5e8c6ae76beb61e21299c75c1347b7fd1d045082dc93edcb9bc7a372c42b19",
+    "04-implementacoes/gephi/oris-es-layout.gexf": "73ee424a12c1e54343e90ec1ab09986187466daa91bce3f5251e0cf6f70f980b",
+    "04-implementacoes/gephi/oris-es.gephi": "c5e86df5206e4f17164375f6e51cc5d0cdc4b59dd375692316b60cfe9b9205b1",
+    "04-implementacoes/gephi/oris-es.gexf": "199dd8c5d71d1a19f712a908fd834e9158fd94df47736bc2cc41d0579d224984",
+    "04-implementacoes/gephi/oris-es.svg": "750ae218e0e4a379ab42eb6e71aed420c52ebd6ae19c17bd0356704c8772fe6e",
+    "06-apresentacao/Apresentacao-ORIS-ES.pdf": "04e2b4112fe6b2ba5b47346b0c59adea9b5c609e8d7fe5b9e35f37f1f4d507c9",
+    "06-apresentacao/evidencias/introducao-reinsercao.png": "51ba291fd7d092179a527c1a106e489d31218413274be5a30e5052d5d99c037c",
+    "07-relatorio/relatorio.docx": "840169671b64f8093684f54c434fac0b8afb923bb5f4f43e8f84dc7bcd8839c2",
+    "07-relatorio/relatorio.pdf": "5951858f345b65d72e780169b2f133e695fdcff2665238966e4aad534d8ca274",
+    "05-validacao/testes/empacotar.py": "0eb0e222ff3fb19383f26ee7cdcebdbeaee1d9a43c64ad5d63df0f4caf5888ee",
+    "05-validacao/testes/raciocinar.py": "6be16e4dea58a3eebf8e6dd8f41eb928f3b96cd6a9f12e4fb24d6079bd951b6b",
+    "05-validacao/testes/testar_consultas.py": "5f197e25b7f75b739eb6d9764a0d5b2c0584a836f260cbcc6809a89726fb6be4",
+    "05-validacao/testes/testar_fuseki.py": "e94d0e216aea85ed99b194ee2076c705d0ad14153c914c01c6e8192af98eb7b2",
+    "05-validacao/testes/testar_gephi.py": "359cccc3561783592a3c2aa4dcf78acf6e586df4e64d98c13a6161b84a76a36b",
+    "05-validacao/testes/testar_metadados.py": "93090cdd55c263fe749bd53505adf1ef5f1157cd15a8f5514f46c4d13a4888c5",
+    "05-validacao/testes/testar_neo4j.py": "ec721256968ddd8c8f19f896a7a0bd35de51b335fe39ebf6a3896a45f1eca8e5",
+    "05-validacao/testes/testar_protege.py": "f247560fea8e4a48127488c1c0aa5cf1aad5dfde0c827d53100b3d9d3201b686",
+    "05-validacao/testes/verificar_base.py": "9f1cceb164770da4cbb501c0af2acef15580cc4b48b09a1700583a9177db40cb",
+    "05-validacao/testes/verificar_documentacao_html.py": "a09541cb8a1c46768e229a5279204f46c6654342e6836641f713b9f33dcc6776",
+    "05-validacao/testes/verificar_publicacao.py": "1ca9d16a013941d3c588edbe73058a875a36f4cb9ebfa74baa8dcdc59c8f8f8c",
+    "05-validacao/testes/verificar_representacoes.py": "289831adac821e12c2a3c7586c1f2e8c98ba90b1fed86aa0a857ef98f95753c0",
+    "04-implementacoes/prototipo/ambiente.py": "b2a86502d49d5a263976d5b11c5d0f22fc9f7532dc2de3d75170bef78f069de1",
+    "04-implementacoes/prototipo/avaliar.py": "ba572fde22832c24157e34ace203f62fb635d285969943b91be1f5c3514c9b78",
+    "04-implementacoes/prototipo/colecao.py": "981303fee288dd8e8ac5e654b6db1116315f502545da20a14dac11e8a4672448",
+    "04-implementacoes/prototipo/consultar.py": "0124696c92137c2189906f044acfe93b7817f79f0a838e61fc1f4d40e1634783",
+    "04-implementacoes/prototipo/documentacao_complementar.py": "961d61d16715d44e1a45d71d8b79d87316ad944f7375aa32f000d5b0a5fa195b",
+    "04-implementacoes/prototipo/documentar.py": "a4384511c572416c9d23d757a24df4fe35767cb0e691a853debd2edc80426110",
+    "04-implementacoes/prototipo/fuseki.py": "10a8d494337c9b7739b5d71b02d218a4610467a14f928dbf4384eebf268b3d82",
+    "04-implementacoes/prototipo/importacoes.py": "ede0ff5e8ce4c6311561b3fcf79f9d9bc3bacb44cb3af75ac5a543a310dadf9c",
+    "04-implementacoes/prototipo/importar.py": "4ed5cf31c73d7b7fb4e96d32a24307e6e0a8a3fff71c6954bf92e0f3af110dcd",
+    "04-implementacoes/prototipo/preparar_protege.py": "b54611311662113fd804da3e6dacce44e3c874d41348fd2f70163ffb92536988",
+    "04-implementacoes/prototipo/verificar_servidor.py": "99dcdb4c58a56f951aa7c7ab8550d9b75e9e6b9fca97b62fcc062d89e37bb773",
+    "04-implementacoes/neo4j/servidor.py": "268986d267fc36c329e8c845416198eaada70aac2b24abd9c227727cc081a3da",
+    "04-implementacoes/prototipo/requirements.txt": "4cd122498f1f6165d58c068d2012b228ec7e54cdff1c835fc434c705ab296f6e",
+    "04-implementacoes/publicacao/arquivos-entrega.txt": "6e393fd2148bbaa6163557f8bca6ca4df78b0576e6cd30d007c7d24ba411622c",
+    "08-base/oris-es.sqlite": "672eb381de014e444168ee1baf6badf63a2d1dbe5acad118e6479f03ccba818c",
+    "08-base/dados.ttl": "abfb24bb26441eed440ccfa7c0bf3902744ba803ce705b1e7c54ad9ffd7a4026",
+    "01-ontologia/oris_es.tonto": "a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef",
+    "01-ontologia/oris_es.ttl": "8170ad6e96bfd87af87487737d0968198c9fd08ee47bebc3284e05d725ad1889",
+    "01-ontologia/gufo/oris_es.ttl": "dac7659c57f6d58f5526b646545e8610fa33453932468b725aad362274ab8439"
+  }
+}

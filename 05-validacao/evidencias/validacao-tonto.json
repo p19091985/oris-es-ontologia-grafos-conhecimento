@@ -1,0 +1,12 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "No diagnostics. The model is valid."
+    }
+  ],
+  "structuredContent": {
+    "diagnostics": [],
+    "heldSavedCollisions": []
+  }
+}

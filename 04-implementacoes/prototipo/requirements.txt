@@ -1,0 +1,6 @@
+rdflib==7.6.0
+pyshacl==0.40.2
+owlready2==0.51
+pylode==3.6.1
+pypdf==6.9.2
+tzdata==2026.6; sys_platform == "win32"

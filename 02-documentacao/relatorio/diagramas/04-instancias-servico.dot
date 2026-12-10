@@ -1,0 +1,14 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", nodesep=0.45, ranksep=0.65, pad=0.1];
+node [shape=plain, fontname="DejaVu Sans", fontsize=12];
+edge [fontname="DejaVu Sans", fontsize=10, arrowsize=0.7, color="#475569"];
+n0 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>ana : PessoaEgressa</B></TD></TR></TABLE>>];
+n1 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>saida-ana : SaidaSistemaPrisional</B></TD></TR><TR><TD ALIGN="LEFT">ocorreuEm = 2024-02-29</TD></TR></TABLE>>];
+n2 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>disp-ana : DisponibilizacaoServico</B></TD></TR><TR><TD ALIGN="LEFT">dataInicio = 2024-02-29</TD></TR></TABLE>>];
+n3 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>instituicao : Instituicao</B></TD></TR><TR><TD ALIGN="LEFT">nome = Instituição Alfa fictícia</TD></TR></TABLE>>];
+n4 [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#e0eef8"><B>servico : ProgramaServico</B></TD></TR><TR><TD ALIGN="LEFT">nome = Programa fictício de apoio</TD></TR></TABLE>>];
+n0 -> n1 [label="saiuEm"];
+n2 -> n0 [label="beneficia"];
+n2 -> n4 [label="disponibiliza"];
+n2 -> n3 [label="temInstituicaoResponsavel"];
+}

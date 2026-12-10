@@ -1,0 +1,28 @@
+packages: ontology oris_es
+stereotypes: kind 4, role 7, type 1, event 3, relator 5, category 1, process 1, phase 4, subkind 2
+relations: participation 2, mediation 12, constitution 4, unstereotyped 1, material 1
+kind Pessoa <- PessoaEgressa, Profissional, Advogado, Dentista, Psicologo
+type TipoProfissional (nothing under it)
+kind Organizacao <- Instituicao, Empregador
+kind ProgramaServico (nothing under it)
+kind Capacitacao (nothing under it)
+event SaidaSistemaPrisional (nothing under it)
+relator DisponibilizacaoServico (nothing under it)
+event InicioCapacitacao (nothing under it)
+event ConclusaoCapacitacao (nothing under it)
+process ParticipacaoCapacitacao <- ParticipacaoIniciada, ParticipacaoConcluida, ParticipacaoInterrompida, ParticipacaoSuspensa
+relator InsercaoLaboral <- InsercaoLaboralFormal, InsercaoLaboralInformal
+relator AcompanhamentoInstitucional (nothing under it)
+relator VinculoProfissional (nothing under it)
+relator AtuacaoProfissional (nothing under it)
+relator DisponibilizacaoServico binds PessoaEgressa, Instituicao, ProgramaServico
+relator InsercaoLaboral binds PessoaEgressa, Instituicao, Empregador
+relator InsercaoLaboralFormal binds nothing
+relator InsercaoLaboralInformal binds nothing
+relator AcompanhamentoInstitucional binds PessoaEgressa, Instituicao
+relator VinculoProfissional binds Instituicao, Profissional
+relator AtuacaoProfissional binds AcompanhamentoInstitucional, Profissional
+genset AtuacoesProfissionais: Advogado, Dentista, Psicologo under Profissional
+genset MarcosParticipacao disjoint: InicioCapacitacao, ConclusaoCapacitacao under EventoParticipacaoCapacitacao
+genset FasesParticipacaoCapacitacao disjoint complete: ParticipacaoIniciada, ParticipacaoConcluida, ParticipacaoInterrompida, ParticipacaoSuspensa under ParticipacaoCapacitacao
+genset ModalidadesInsercaoLaboral disjoint complete: InsercaoLaboralFormal, InsercaoLaboralInformal under InsercaoLaboral

@@ -1,0 +1,1203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:vann="http://purl.org/vocab/vann/"
+>
+  <rdf:Description rdf:nodeID="Nbfced998af8942d287f7d248a65f44e6">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#DisponibilizacaoServico.disponibiliza">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#ProgramaServico"/>
+    <rdfs:label xml:lang="pt-BR">disponibiliza — disponibilização de serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica o programa ou serviço disponibilizado nessa relação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#DisponibilizacaoServico">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Disponibilização de serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Disponibilização de um programa ou serviço a uma pessoa por uma instituição. Disponibilização não implica encaminhamento, participação ou atendimento.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N292f137fda454ca881aac7f0f0a0861d"/>
+    <rdfs:subClassOf rdf:nodeID="N5060052a483c46e5805f3276ba4684e5"/>
+    <rdfs:subClassOf rdf:nodeID="N7264e6f017a64fe8b819dbd71378d0b0"/>
+    <rdfs:subClassOf rdf:nodeID="Na217c7d514fe47f1b12383025b2ebbee"/>
+    <rdfs:subClassOf rdf:nodeID="N54daadc8952a487b997d5bbcefeb6425"/>
+    <rdfs:subClassOf rdf:nodeID="Naa1e90a475dc449794d94ba55dd98dc3"/>
+    <rdfs:subClassOf rdf:nodeID="Nc4e41520be16417f9ece425ce04a792d"/>
+    <rdfs:subClassOf rdf:nodeID="N59e05b6994e3460eaf239da9303b10a1"/>
+    <rdfs:subClassOf rdf:nodeID="Na9af453555d5400c8c12b5a5d2adc12f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">tem evento constitutivo — participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Relaciona a participação aos eventos já ocorridos que a constituem.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#SaidaSistemaPrisional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Saída do sistema prisional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Evento de saída de uma pessoa do sistema prisional, cuja data pode delimitar a janela de consulta.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N8d02982812454a8585625f3edcb4a5ed"/>
+    <rdfs:subClassOf rdf:nodeID="N7e41a83952c446838fff7b6309223762"/>
+    <rdfs:subClassOf rdf:nodeID="Nb698868ab2a14428b58c583e4a8b9f72"/>
+    <rdfs:subClassOf rdf:nodeID="N6a1090c24fea43eabdaed000a0f375b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf401128443a64d43a16a5758afe11ed0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AtuacaoProfissional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Atuação profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Atuação de um profissional em um acompanhamento durante determinado período. Permite distinguir quem atuou no primeiro ano de quem ingressou depois.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N0cf8c791df314afa8c5267a1e7873dd5"/>
+    <rdfs:subClassOf rdf:nodeID="N4dfda5d7d52c44e188a89a64a82fb750"/>
+    <rdfs:subClassOf rdf:nodeID="N8249cd9760b541949fb261d831e9ffde"/>
+    <rdfs:subClassOf rdf:nodeID="N836a8c00096e44d9a2bb6ef954a91622"/>
+    <rdfs:subClassOf rdf:nodeID="Nf25c1a6714c74b0288f9489b200853b5"/>
+    <rdfs:subClassOf rdf:nodeID="N9508e7ac26444d7b9f931e3efc8ff6b1"/>
+    <rdfs:subClassOf rdf:nodeID="N890959d49db245bb8d74634b6e4c0893"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Capacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Oferta formativa identificável, como um curso ou uma turma ofertada. Várias pessoas podem participar da mesma capacitação em processos distintos. Os eventos são os marcos da participação; não se confundem com a oferta.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="Ne15a5648a255497896eda3596a593d50"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboral">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Vínculo laboral de uma pessoa egressa, promovido por uma instituição. A instituição promotora também pode exercer o papel de empregador.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="Nd8ba504b13784ecc97366dbd6381755c"/>
+    <rdfs:subClassOf rdf:nodeID="Nfdd08b0d811f48059aec56af691eda12"/>
+    <rdfs:subClassOf rdf:nodeID="Nc314115e92be4f929a190bf586b7d5f7"/>
+    <rdfs:subClassOf rdf:nodeID="Nfc5ca9de203d4516a4dd8b0291f89e57"/>
+    <rdfs:subClassOf rdf:nodeID="N3e839ad1a7ca4a12a1ad0bec2aa164c8"/>
+    <rdfs:subClassOf rdf:nodeID="N32e4c949239b403e8bd95185086d199f"/>
+    <rdfs:subClassOf rdf:nodeID="N66854c7ba7994b5faf884ae6a3397c4a"/>
+    <rdfs:subClassOf rdf:nodeID="N55398364cf8b49e18688cb03114ad067"/>
+    <owl:equivalentClass rdf:nodeID="N0cfc7764fb1d46b89377b171839cb743"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <rdfs:label xml:lang="pt-BR">integra acompanhamento — atuação profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica o acompanhamento no qual a atuação profissional ocorre.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N842b475f35344feeb8b2618c8e0a29eb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#Organizacao.nome"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">tem conclusão efetiva — participação concluída</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a conclusão exigida pela fase concluída e também pertencente ao histórico do processo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Dentista">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#TipoProfissional"/>
+    <rdfs:label xml:lang="pt-BR">Dentista</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Profissional que exerce atuação odontológica no contexto do acompanhamento.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#Profissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe3898a049364e02a61ea8cac6d4b73e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Ne7db535021f448ada079c694866d1e00"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#EventoParticipacaoCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Evento de participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Marco efetivamente ocorrido na participação de uma pessoa em capacitação. Cada marco constitui um único processo individual.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N84dd719d2f1f4a5ea53b11360dff0c19"/>
+    <rdfs:subClassOf rdf:nodeID="N7d6315ab656240c58f24bc71f67f4bc0"/>
+    <rdfs:subClassOf rdf:nodeID="Na0c6b65ac92e49deabefe7f8051199ab"/>
+    <rdfs:subClassOf rdf:nodeID="Nf45ce41290f645978490c08facbf6c61"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne15a5648a255497896eda3596a593d50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#Capacitacao.nome"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N54daadc8952a487b997d5bbcefeb6425">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.beneficia"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc4e41520be16417f9ece425ce04a792d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.temInstituicaoResponsavel"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N127e8b051728407d9b39c459485aad15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AcompanhamentoInstitucional.temInstituicaoResponsavel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <rdfs:label xml:lang="pt-BR">tem instituição responsável — acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição responsável pelo acompanhamento institucional da pessoa egressa.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0f15f94b6f54fe4a40a1be6e374c5a5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N58c79c6e2f954405bdf543510277385b"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nab7aaedd7e25481d9009b7f7953bfc50">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <rdf:rest rdf:nodeID="N83c12101a67741fe93b024378534a16e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">tem início — participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica o único evento de início da participação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e839ad1a7ca4a12a1ad0bec2aa164c8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.envolveTrabalhador"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na217c7d514fe47f1b12383025b2ebbee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.beneficia"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AcompanhamentoInstitucional.contaCom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Profissional"/>
+    <rdfs:label xml:lang="pt-BR">conta com profissional — acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Relaciona acompanhamento e profissional por uma atuação profissional existente.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <owl:propertyChainAxiom rdf:nodeID="N9ca27cc09309439d80ec24fce8f2a1b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Organizacao.nome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#Organizacao"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="pt-BR">Nome — organização</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Nome que identifica organização nos registros do exemplo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb1eb1418d4a34216a82d826c92b8e095">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N6007ec1152a144fbb225344911fe82a2"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93d9b395311a4647bf27c78f3637711d">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#InsercaoLaboralInformal"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboralFormal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Inserção laboral formal</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Inserção cuja relação de emprego é formal.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfdd08b0d811f48059aec56af691eda12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0c6b65ac92e49deabefe7f8051199ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nbfced998af8942d287f7d248a65f44e6"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5d060d79ebce44febe8dd120b2334d84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1dc459f020af4c5f89f3c58e456a9b6d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nd5c1e3f67e1e40999e55441ad549c6b7"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbf0762c4e02b4feaab39e65f192add17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#VinculoProfissional.vinculaInstituicao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AcompanhamentoInstitucional.dataFim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#SaidaSistemaPrisional.ocorreuEm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de ocorrência — saída do sistema prisional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Data civil em que o evento ocorreu.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboral.envolveTrabalhador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <rdfs:label xml:lang="pt-BR">envolve trabalhador — inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a pessoa egressa que participa do vínculo laboral.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoInterrompida">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Participação interrompida</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Participação encerrada sem conclusão.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#VinculoProfissional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Vínculo profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Vínculo de um profissional com uma instituição. Não se presume que todo vínculo seja empregatício: pode haver outras formas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N647db0d71417455cabbd1f39346efed2"/>
+    <rdfs:subClassOf rdf:nodeID="Nf68dea06948848ff82dd4b3a701eb93c"/>
+    <rdfs:subClassOf rdf:nodeID="N3cd947389de04c818292c07679c86c00"/>
+    <rdfs:subClassOf rdf:nodeID="Nbf0762c4e02b4feaab39e65f192add17"/>
+    <rdfs:subClassOf rdf:nodeID="N4adce032118740e18fc2ee7aefba18b8"/>
+    <rdfs:subClassOf rdf:nodeID="Nbabf7d09178b4f8a8025cb241999b93b"/>
+    <rdfs:subClassOf rdf:nodeID="N963a661ef106497aa1fb72df7d0a09d1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc7c44bb067c74982aba0ffc0ad240523">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nb824e85f0ce94e75aa273d4f9f93576c"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">tem conclusão — participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica o evento de conclusão com êxito, quando existente.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AcompanhamentoInstitucional.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4d2b5522ff04ade9cf1054c7190c01d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/oris-es/1.1.0-direta"/>
+    <rdfs:label xml:lang="pt-BR">ORIS-ES operacional direta</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Interpretação OWL do recorte homologado. Dados fictícios avaliam cinco questões no primeiro ano após uma saída identificada.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <owl:versionInfo>1.1.0-direta</owl:versionInfo>
+    <dcterms:title xml:lang="pt-BR">ORIS-ES operacional direta</dcterms:title>
+    <dcterms:description xml:lang="pt-BR">Interpretação operacional de um estado dos dados do recorte homologado, com eventos históricos e consultas no primeiro ano após uma saída identificada. As fases descrevem o estado atual, e não o histórico cumulativo de classificações.</dcterms:description>
+    <dcterms:creator>Fabio da Silva Salvador</dcterms:creator>
+    <dcterms:creator>Patrik Lima Pereira</dcterms:creator>
+    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-30</dcterms:created>
+    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dcterms:modified>
+    <dcterms:bibliographicCitation xml:lang="pt-BR">Salvador, Fabio da Silva; Pereira, Patrik Lima. ORIS-ES operacional direta. Versão 1.1.0-direta. Universidade Federal do Espírito Santo, 2026. https://w3id.org/oris-es/1.1.0-direta.</dcterms:bibliographicCitation>
+    <dcterms:language>pt-BR</dcterms:language>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <vann:preferredNamespacePrefix>oris</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/oris-es#</vann:preferredNamespaceUri>
+    <dcterms:source rdf:resource="urn:sha256:a183b28df259b04f078bab18c2b8eb92f076a776070cf51a13dfaf275ae979ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Empregador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Empregador</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Organização que emprega uma pessoa em uma inserção laboral.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#Organizacao"/>
+    <rdfs:subClassOf rdf:nodeID="Nb0f15f94b6f54fe4a40a1be6e374c5a5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N84dd719d2f1f4a5ea53b11360dff0c19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao.ocorreuEm"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8249cd9760b541949fb261d831e9ffde">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.dataFim"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N646cbcee98d546188ecb4019debb2402">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N548df75a537b417fa6df09a3b1403188"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb698868ab2a14428b58c583e4a8b9f72">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Na996145a652543b2beaaa3102bb35ba5"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Pessoa"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd6f6f01c6edd41de8189c51610f31e14">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncc0d952b0d3b4236980ae55dc01768db">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Capacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ProgramaServico.nome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#ProgramaServico"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="pt-BR">Nome — programa ou serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Nome que identifica programa ou serviço nos registros do exemplo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc3dd997808b4d88b00ffa60f5d70592">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoIniciada"/>
+    <rdf:rest rdf:nodeID="Nd7fca2a3705f401d9b2348779e7af525"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf68dea06948848ff82dd4b3a701eb93c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#VinculoProfissional.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9af453555d5400c8c12b5a5d2adc12f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.disponibiliza"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ProgramaServico"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naa1e90a475dc449794d94ba55dd98dc3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.temInstituicaoResponsavel"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Capacitacao.nome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#Capacitacao"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="pt-BR">Nome — capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Nome que identifica capacitação nos registros do exemplo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoConcluida">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Participação concluída</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Participação concluída com êxito; requer o evento de conclusão.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <rdfs:subClassOf rdf:nodeID="N8a99c70b9463423aa30a7386794df666"/>
+    <rdfs:subClassOf rdf:nodeID="N99953185aa1642519e217d89af979873"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#DisponibilizacaoServico.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — disponibilização de serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AcompanhamentoInstitucional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Relação de acompanhamento de uma pessoa egressa por uma instituição.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="Nd4d2b5522ff04ade9cf1054c7190c01d"/>
+    <rdfs:subClassOf rdf:nodeID="Nf401128443a64d43a16a5758afe11ed0"/>
+    <rdfs:subClassOf rdf:nodeID="Nfd32c7ce3be64e6481bc01984155f6b3"/>
+    <rdfs:subClassOf rdf:nodeID="Ne6ed907b721444dcac9a8579b5354d55"/>
+    <rdfs:subClassOf rdf:nodeID="N8c68646afe834c46aabb1ed3c4083209"/>
+    <rdfs:subClassOf rdf:nodeID="Na1f110049f3d4e82aa9b0c1f63e026f9"/>
+    <rdfs:subClassOf rdf:nodeID="N4dc6944db636427f93edfdf81ffc96c6"/>
+    <rdfs:subClassOf rdf:nodeID="Nfe3898a049364e02a61ea8cac6d4b73e"/>
+    <rdfs:subClassOf rdf:nodeID="Na0a50a96fe8348799bb28a11f0d5d808"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboral.dataFim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#VinculoProfissional.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — vínculo profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoIniciada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Participação iniciada</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Participação iniciada e em andamento, inclusive após uma retomada.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na135f2a0bc4e47f4a58c8a6a1eaa3edb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N6007ec1152a144fbb225344911fe82a2"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#DisponibilizacaoServico.temInstituicaoResponsavel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <rdfs:label xml:lang="pt-BR">tem instituição responsável — disponibilização de serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição responsável por disponibilizar o programa ou serviço à pessoa egressa.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#VinculoProfissional.vinculaProfissional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Profissional"/>
+    <rdfs:label xml:lang="pt-BR">vincula profissional — vínculo profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica o profissional vinculado à instituição.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbabf7d09178b4f8a8025cb241999b93b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#VinculoProfissional.vinculaProfissional"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Profissional"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoSuspensa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Participação suspensa</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Participação temporariamente suspensa, passível de retomada.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb824e85f0ce94e75aa273d4f9f93576c">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4991bab0c08b4f74bec925597789fcb1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nb824e85f0ce94e75aa273d4f9f93576c"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Psicologo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#TipoProfissional"/>
+    <rdfs:label xml:lang="pt-BR">Psicólogo</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Profissional que exerce atuação psicológica no contexto do acompanhamento.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#Profissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#DisponibilizacaoServico.dataFim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — disponibilização de serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c347fc659d843f8835503ab06a2f539">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Ne0699163fdcf4c20b5de859491311b1a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#TipoProfissional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Tipo profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Tipos de atuação profissional; as instâncias deste tipo são os papéis abaixo. A classificação admite outras atuações e mais de uma atuação por pessoa.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4adce032118740e18fc2ee7aefba18b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#VinculoProfissional.vinculaInstituicao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N25c6a141f734406a930f12a8f03708cf">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <rdf:rest rdf:nodeID="Ndbf8012df188433ba22b4bb8ee845e10"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3cd947389de04c818292c07679c86c00">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#VinculoProfissional.dataFim"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ProgramaServico">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Programa ou serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Programa ou serviço identificável que uma instituição pode disponibilizar à pessoa egressa.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N91013ea0807848bb96f7b4d077d5ab41"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5218784844654e2aa579e954d81938d5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nde6187e24d06419a9dd6447fccad578b"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd7fca2a3705f401d9b2348779e7af525">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida"/>
+    <rdf:rest rdf:nodeID="N2e873c75081c43d3b6dcb101d8dccd32"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N843ff14e504e46889ef1cc91ff9de95a">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#InsercaoLaboralFormal"/>
+    <rdf:rest rdf:nodeID="N93d9b395311a4647bf27c78f3637711d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nece11e8b3ec74255b173387bbb8bf307">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#Pessoa"/>
+    <rdf:rest rdf:nodeID="N32d6e1701ba5458a94007acda42ba4c6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2b0a9bc4562c43c3be97658e7cf6d874">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional"/>
+    <rdf:rest rdf:nodeID="N23e64bbd99eb496eba494cb1d3a6e2ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#VinculoProfissional.vinculaInstituicao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <rdfs:label xml:lang="pt-BR">vincula instituição — vínculo profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição do vínculo profissional.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32e4c949239b403e8bd95185086d199f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.temInstituicaoPromotora"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N99953185aa1642519e217d89af979873">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#PessoaEgressa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Pessoa egressa</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Pessoa que, após a experiência prisional, necessita de políticas públicas em decorrência dessa experiência, no recorte definido pela proposta. Ter saído da prisão, isoladamente, não afirma a necessidade de apoio.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#Pessoa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ConclusaoCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Conclusão da capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Evento ocorrido que marca a conclusão com êxito de uma participação individual em capacitação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao"/>
+    <rdfs:subClassOf rdf:nodeID="N1dc459f020af4c5f89f3c58e456a9b6d"/>
+    <rdfs:subClassOf rdf:nodeID="N9a3768bda7784b899a9566ff7f65b24d"/>
+    <rdfs:subClassOf rdf:nodeID="N05e14ca0f1bd4f7b978bcb4396d970d6"/>
+    <rdfs:subClassOf rdf:nodeID="N5218784844654e2aa579e954d81938d5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Profissional"/>
+    <rdfs:label xml:lang="pt-BR">envolve profissional — atuação profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica o profissional que exerce a atuação datada.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0adb460400354f7cb6553e68cf5f3dee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc314115e92be4f929a190bf586b7d5f7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.dataFim"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Pessoa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Pessoa</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Ser humano que mantém sua identidade ao assumir ou deixar papéis sociais.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05e14ca0f1bd4f7b978bcb4396d970d6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nde6187e24d06419a9dd6447fccad578b"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66854c7ba7994b5faf884ae6a3397c4a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.temInstituicaoPromotora"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N292f137fda454ca881aac7f0f0a0861d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc797775a6dd4b49a2829d8efd20a8ac">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+    <rdf:rest rdf:nodeID="Nd6f6f01c6edd41de8189c51610f31e14"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N71c7c5d36bd1496887959ef0c2bc0791">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida"/>
+    <rdf:rest rdf:nodeID="Nce4a3af997ab4b6095e6b0cef016585b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N890959d49db245bb8d74634b6e4c0893">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Profissional"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Instituicao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Instituição</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Organização que oferece programas/serviços ou promove o acompanhamento.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#Organizacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8ba504b13784ecc97366dbd6381755c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N248ae3a336e4467daec9df8892789083">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Capacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfc5ca9de203d4516a4dd8b0291f89e57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.envolveTrabalhador"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd07976fed42241d0b3f81e165d763cc6">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#Capacitacao"/>
+    <rdf:rest rdf:nodeID="N2b0a9bc4562c43c3be97658e7cf6d874"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nde6187e24d06419a9dd6447fccad578b">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7bd5c366e11c4982b5365a0c7d2cef2e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nf29c93f76ea74d10b39f23e8b28829f1"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N647db0d71417455cabbd1f39346efed2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#VinculoProfissional.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a99c70b9463423aa30a7386794df666">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ConclusaoCapacitacao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c68646afe834c46aabb1ed3c4083209">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.acompanha"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a1090c24fea43eabdaed000a0f375b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Na996145a652543b2beaaa3102bb35ba5"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Pessoa"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#VinculoProfissional.dataFim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — vínculo profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboral.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e41a83952c446838fff7b6309223762">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional.ocorreuEm"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8e1f74731db49b2ac3e076e9ad29114">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.contaCom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#DisponibilizacaoServico.beneficia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <rdfs:label xml:lang="pt-BR">beneficia — disponibilização de serviço</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a pessoa egressa à qual o serviço foi disponibilizado.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Processo individual de participação em uma única oferta de capacitação. Acumula eventos já ocorridos, com um início e no máximo uma conclusão.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N0adb460400354f7cb6553e68cf5f3dee"/>
+    <rdfs:subClassOf rdf:nodeID="N5d060d79ebce44febe8dd120b2334d84"/>
+    <rdfs:subClassOf rdf:nodeID="N7682f1d4223e4fbd8496a61dcf25c75b"/>
+    <rdfs:subClassOf rdf:nodeID="N127e8b051728407d9b39c459485aad15"/>
+    <rdfs:subClassOf rdf:nodeID="N248ae3a336e4467daec9df8892789083"/>
+    <rdfs:subClassOf rdf:nodeID="Ncc0d952b0d3b4236980ae55dc01768db"/>
+    <rdfs:subClassOf rdf:nodeID="Nb1eb1418d4a34216a82d826c92b8e095"/>
+    <rdfs:subClassOf rdf:nodeID="Na135f2a0bc4e47f4a58c8a6a1eaa3edb"/>
+    <owl:equivalentClass rdf:nodeID="N1ac5daa177ed472796d0cfe1b2aab53b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#PessoaEgressa.realizaCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <rdfs:label xml:lang="pt-BR">realiza capacitação — pessoa egressa</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Relaciona a pessoa egressa ao processo individual de participação na capacitação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83c12101a67741fe93b024378534a16e">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#VinculoProfissional"/>
+    <rdf:rest rdf:nodeID="N0dbdd49ed2c54649938b6a289e42855a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InicioCapacitacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Início da capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Evento ocorrido que marca o início de uma participação individual em capacitação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao"/>
+    <rdfs:subClassOf rdf:nodeID="Nc7c44bb067c74982aba0ffc0ad240523"/>
+    <rdfs:subClassOf rdf:nodeID="N4991bab0c08b4f74bec925597789fcb1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Capacitacao"/>
+    <rdfs:label xml:lang="pt-BR">corresponde à capacitação — participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a oferta de capacitação à qual a participação individual corresponde.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#EventoParticipacaoCapacitacao.ocorreuEm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de ocorrência — evento de participação em capacitação</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Data civil em que o evento ocorreu.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AtuacaoProfissional.dataInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de início — atuação profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Primeiro dia do período de existência da relação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbcea7a8159ef47b8ac384c9eaa92fa39">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nbc797775a6dd4b49a2829d8efd20a8ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d6315ab656240c58f24bc71f67f4bc0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao.ocorreuEm"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55398364cf8b49e18688cb03114ad067">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.envolveEmpregador"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Empregador"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf25c1a6714c74b0288f9489b200853b5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Profissional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Pessoa no exercício de atuação profissional no acompanhamento.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#Pessoa"/>
+    <rdfs:subClassOf rdf:nodeID="N7bd5c366e11c4982b5365a0c7d2cef2e"/>
+    <rdfs:subClassOf rdf:nodeID="N646cbcee98d546188ecb4019debb2402"/>
+    <rdfs:subClassOf rdf:nodeID="N135f8797adae4a3b875effbda0ecadfd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4dc6944db636427f93edfdf81ffc96c6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.temInstituicaoResponsavel"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N836a8c00096e44d9a2bb6ef954a91622">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncdac98cf4d9e4947943893928b3c202c">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N963a661ef106497aa1fb72df7d0a09d1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#VinculoProfissional.vinculaProfissional"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Profissional"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a46b16b6f6444d98ab13ff7d8dede8c">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#InsercaoLaboralInformal"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7264e6f017a64fe8b819dbd71378d0b0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.dataFim"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboral.envolveEmpregador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Empregador"/>
+    <rdfs:label xml:lang="pt-BR">envolve empregador — inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica uma ou mais organizações empregadoras na inserção laboral.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ac5daa177ed472796d0cfe1b2aab53b">
+    <owl:unionOf rdf:nodeID="Nbc3dd997808b4d88b00ffa60f5d70592"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0699163fdcf4c20b5de859491311b1a">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#InsercaoLaboralFormal"/>
+    <rdf:rest rdf:nodeID="N1a46b16b6f6444d98ab13ff7d8dede8c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Pessoa.saiuEm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#Pessoa"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional"/>
+    <rdfs:label xml:lang="pt-BR">saiu em — pessoa</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Associa a pessoa a cada saída prisional que integra sua história.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda5a24d5db03464eac2ec41e1b4d3c5f">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoSuspensa"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N91013ea0807848bb96f7b4d077d5ab41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ProgramaServico.nome"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboralInformal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Inserção laboral informal</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Inserção cuja relação de trabalho é informal.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N23e64bbd99eb496eba494cb1d3a6e2ef">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico"/>
+    <rdf:rest rdf:nodeID="N34ffac94236d42d8983d982b605c6a58"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Organizacao">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="pt-BR">Organização</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Organização identificável que pode exercer os papéis de instituição e empregador.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:nodeID="N842b475f35344feeb8b2618c8e0a29eb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0a50a96fe8348799bb28a11f0d5d808">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.contaCom"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/oris-es#Profissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7682f1d4223e4fbd8496a61dcf25c75b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#InicioCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AcompanhamentoInstitucional.acompanha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <rdfs:label xml:lang="pt-BR">acompanha — acompanhamento institucional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a pessoa egressa acompanhada pela instituição.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#Advogado">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="https://w3id.org/oris-es#TipoProfissional"/>
+    <rdfs:label xml:lang="pt-BR">Advogado</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Profissional que exerce atuação jurídica no contexto do acompanhamento.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/oris-es#Profissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N59e05b6994e3460eaf239da9303b10a1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.disponibiliza"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ProgramaServico"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#InsercaoLaboral.temInstituicaoPromotora">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <rdfs:range rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <rdfs:label xml:lang="pt-BR">tem instituição promotora — inserção laboral</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Identifica a instituição que promoveu a inserção laboral.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86e206d69f9646cd929d83a202d73c0c">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoSuspensa"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ee412490a31474d946f2caf23c94d72">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoIniciada"/>
+    <rdf:rest rdf:nodeID="N71c7c5d36bd1496887959ef0c2bc0791"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N354bc8da89224e928f88a855e361f0bb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nece11e8b3ec74255b173387bbb8bf307"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5060052a483c46e5805f3276ba4684e5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#DisponibilizacaoServico.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a3768bda7784b899a9566ff7f65b24d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nd5c1e3f67e1e40999e55441ad549c6b7"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfd32c7ce3be64e6481bc01984155f6b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.dataFim"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/oris-es#AtuacaoProfissional.dataFim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="pt-BR">Data de fim — atuação profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt-BR">Último dia incluído no período. A ausência deixa o período aberto para as consultas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/oris-es"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne58b29545f78432882332dd81c8fbaf2">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#Organizacao"/>
+    <rdf:rest rdf:nodeID="N8f94e6e9614a40eda434d93b6fbcec02"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0dbdd49ed2c54649938b6a289e42855a">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6ed907b721444dcac9a8579b5354d55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.acompanha"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#PessoaEgressa"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf45ce41290f645978490c08facbf6c61">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nbfced998af8942d287f7d248a65f44e6"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6007ec1152a144fbb225344911fe82a2">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#PessoaEgressa.realizaCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndbf8012df188433ba22b4bb8ee845e10">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#InsercaoLaboral"/>
+    <rdf:rest rdf:nodeID="Nab7aaedd7e25481d9009b7f7953bfc50"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0cf8c791df314afa8c5267a1e7873dd5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ca27cc09309439d80ec24fce8f2a1b1">
+    <rdf:first rdf:nodeID="Ncdac98cf4d9e4947943893928b3c202c"/>
+    <rdf:rest rdf:nodeID="Ne383f8d47b2b4812b2267bbcd26f0963"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na1f110049f3d4e82aa9b0c1f63e026f9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional.temInstituicaoResponsavel"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Instituicao"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8f94e6e9614a40eda434d93b6fbcec02">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ProgramaServico"/>
+    <rdf:rest rdf:nodeID="Nd07976fed42241d0b3f81e165d763cc6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N10bdf487adec472f965fb6fdfefd703f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N2ee412490a31474d946f2caf23c94d72"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5c1e3f67e1e40999e55441ad549c6b7">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/created">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0cfc7764fb1d46b89377b171839cb743">
+    <owl:unionOf rdf:nodeID="N843ff14e504e46889ef1cc91ff9de95a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N135f8797adae4a3b875effbda0ecadfd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nd8e1f74731db49b2ac3e076e9ad29114"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/oris-es#AcompanhamentoInstitucional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8d02982812454a8585625f3edcb4a5ed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#SaidaSistemaPrisional.ocorreuEm"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34ffac94236d42d8983d982b605c6a58">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#EventoParticipacaoCapacitacao"/>
+    <rdf:rest rdf:nodeID="N25c6a141f734406a930f12a8f03708cf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32d6e1701ba5458a94007acda42ba4c6">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#TipoProfissional"/>
+    <rdf:rest rdf:nodeID="Ne58b29545f78432882332dd81c8fbaf2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e873c75081c43d3b6dcb101d8dccd32">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoInterrompida"/>
+    <rdf:rest rdf:nodeID="Nda5a24d5db03464eac2ec41e1b4d3c5f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na996145a652543b2beaaa3102bb35ba5">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#Pessoa.saiuEm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4dfda5d7d52c44e188a89a64a82fb750">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.dataInicio"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/language">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne383f8d47b2b4812b2267bbcd26f0963">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf29c93f76ea74d10b39f23e8b28829f1">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#VinculoProfissional.vinculaProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9508e7ac26444d7b9f931e3efc8ff6b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional"/>
+    <owl:onClass rdf:resource="https://w3id.org/oris-es#Profissional"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce4a3af997ab4b6095e6b0cef016585b">
+    <rdf:first rdf:resource="https://w3id.org/oris-es#ParticipacaoInterrompida"/>
+    <rdf:rest rdf:nodeID="N86e206d69f9646cd929d83a202d73c0c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne7db535021f448ada079c694866d1e00">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N58c79c6e2f954405bdf543510277385b">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#InsercaoLaboral.envolveEmpregador"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N548df75a537b417fa6df09a3b1403188">
+    <owl:inverseOf rdf:resource="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/modified">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/bibliographicCitation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

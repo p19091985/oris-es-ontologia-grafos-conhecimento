@@ -1,0 +1,26 @@
+{
+  "data": "2026-12-06",
+  "mudanca": "06-relatorio/ → 07-relatorio/; nova pasta 08-base/",
+  "pdf_relatorio": {
+    "caminho": "07-relatorio/relatorio.pdf",
+    "bytes_inalterados": true,
+    "sha256": "c278e42edc0397aaee1f6fb4dd509de07c1e2d8499b77de85268feeafc168533"
+  },
+  "apresentacao": {
+    "partes_alteradas": [
+      "ppt/notesSlides/notesSlide4.xml",
+      "ppt/notesSlides/notesSlide18.xml",
+      "ppt/slides/slide21.xml"
+    ],
+    "alteracao": "Somente o caminho da pasta do relatório",
+    "paginas_pdf": 21,
+    "paginas_com_diferenca_visual": [
+      18
+    ],
+    "demais_paginas_pixel_a_pixel_identicas": true,
+    "inspecao_visual_pagina_18": true,
+    "sha256_pptx": "7016c9e921f184eee1ab83bbe3ff94eff4dcbc9b7817b864f32c2588d3dc2ec2",
+    "sha256_pdf": "ac508a16dc0742bc86324614389742b7c844871b7efe6abfc8d2691e748f3475"
+  },
+  "nota": "Evidências anteriores mantêm os caminhos e hashes de suas execuções históricas."
+}

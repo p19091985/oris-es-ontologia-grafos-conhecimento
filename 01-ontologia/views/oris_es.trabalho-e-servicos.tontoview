@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": true,
+    "showDatatypes": true,
+    "showGensets": true,
+    "derivedMaterialMode": "relators",
+    "hidden": [
+      "oris_es::Profissional",
+      "oris_es::TipoProfissional",
+      "oris_es::Advogado",
+      "oris_es::Dentista",
+      "oris_es::Psicologo",
+      "oris_es::Capacitacao",
+      "oris_es::EventoParticipacaoCapacitacao",
+      "oris_es::InicioCapacitacao",
+      "oris_es::ConclusaoCapacitacao",
+      "oris_es::ParticipacaoCapacitacao",
+      "oris_es::ParticipacaoIniciada",
+      "oris_es::ParticipacaoConcluida",
+      "oris_es::ParticipacaoInterrompida",
+      "oris_es::ParticipacaoSuspensa",
+      "oris_es::AcompanhamentoInstitucional",
+      "oris_es::VinculoProfissional",
+      "oris_es::AtuacaoProfissional",
+      "rel:oris_es::DisponibilizacaoServico->oris_es::Instituicao:mediation:temInstituicaoResponsavel#2",
+      "rel:oris_es::DisponibilizacaoServico->oris_es::PessoaEgressa:mediation:beneficia#2",
+      "rel:oris_es::DisponibilizacaoServico->oris_es::ProgramaServico:mediation:disponibiliza#2",
+      "rel:oris_es::InsercaoLaboral->oris_es::Empregador:mediation:envolveEmpregador#2",
+      "rel:oris_es::InsercaoLaboral->oris_es::Instituicao:mediation:temInstituicaoPromotora#2",
+      "rel:oris_es::InsercaoLaboral->oris_es::PessoaEgressa:mediation:envolveTrabalhador#2",
+      "rel:oris_es::Pessoa->oris_es::SaidaSistemaPrisional:participation:saiuEm#2"
+    ]
+  },
+  "display": {
+    "taxonomyOnly": false,
+    "partonomyOnly": false,
+    "routing": "orthogonal",
+    "fontFamily": "sans",
+    "fontSize": "large",
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": false,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showEndDecorations": false,
+    "showRoleNames": false,
+    "showColors": true,
+    "transparentBackground": false,
+    "showLegend": false,
+    "showPackageGroups": false,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN",
+    "associationDistance": 150,
+    "nodeSpacing": 90,
+    "rankSpacing": 150,
+    "groupByPackage": false
+  },
+  "nodes": {
+    "oris_es::Pessoa": {
+      "x": 546,
+      "y": 40,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::PessoaEgressa": {
+      "x": 537,
+      "y": 200,
+      "width": 127,
+      "height": 47
+    },
+    "oris_es::Organizacao": {
+      "x": 687,
+      "y": 900,
+      "width": 127,
+      "height": 75
+    },
+    "oris_es::Instituicao": {
+      "x": 946,
+      "y": 1100,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::Empregador": {
+      "x": 446,
+      "y": 1100,
+      "width": 108,
+      "height": 47
+    },
+    "oris_es::ProgramaServico": {
+      "x": 931,
+      "y": 650,
+      "width": 139,
+      "height": 75
+    },
+    "oris_es::SaidaSistemaPrisional": {
+      "x": 81,
+      "y": 40,
+      "width": 239,
+      "height": 75
+    },
+    "oris_es::DisponibilizacaoServico": {
+      "x": 895,
+      "y": 400,
+      "width": 210,
+      "height": 94
+    },
+    "oris_es::InsercaoLaboral": {
+      "x": 245,
+      "y": 400,
+      "width": 210,
+      "height": 94
+    },
+    "oris_es::InsercaoLaboralFormal": {
+      "x": 108,
+      "y": 650,
+      "width": 185,
+      "height": 47
+    },
+    "oris_es::InsercaoLaboralInformal": {
+      "x": 402,
+      "y": 650,
+      "width": 196,
+      "height": 47
+    }
+  },
+  "edges": {
+    "rel:oris_es::InsercaoLaboral->oris_es::Empregador:mediation:envolveEmpregador": {
+      "points": [
+        {
+          "x": 245,
+          "y": 447
+        },
+        {
+          "x": 65,
+          "y": 447
+        },
+        {
+          "x": 65,
+          "y": 1123.5
+        },
+        {
+          "x": 446,
+          "y": 1123.5
+        }
+      ]
+    },
+    "rel:oris_es::InsercaoLaboral->oris_es::Instituicao:mediation:temInstituicaoPromotora": {
+      "points": [
+        {
+          "x": 455,
+          "y": 447
+        },
+        {
+          "x": 690,
+          "y": 447
+        },
+        {
+          "x": 690,
+          "y": 800
+        },
+        {
+          "x": 1100,
+          "y": 800
+        },
+        {
+          "x": 1100,
+          "y": 1123.5
+        },
+        {
+          "x": 1054,
+          "y": 1123.5
+        }
+      ]
+    },
+    "rel:oris_es::DisponibilizacaoServico->oris_es::Instituicao:mediation:temInstituicaoResponsavel": {
+      "points": [
+        {
+          "x": 1105,
+          "y": 447
+        },
+        {
+          "x": 1210,
+          "y": 447
+        },
+        {
+          "x": 1210,
+          "y": 1180
+        },
+        {
+          "x": 1000,
+          "y": 1180
+        },
+        {
+          "x": 1000,
+          "y": 1147
+        }
+      ]
+    }
+  }
+}

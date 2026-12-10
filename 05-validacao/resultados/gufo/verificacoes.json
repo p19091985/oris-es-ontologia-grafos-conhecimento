@@ -1,0 +1,114 @@
+[
+  {
+    "verificacao": "CQ01 quantidade de linhas",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ02 quantidade de linhas",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ03 quantidade de linhas",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ04 quantidade de linhas",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ05 quantidade de linhas",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "29/02 incluído e aniversário 28/02 excluído",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "Segunda saída selecionada explicitamente",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "Fase concluída preserva início e conclusão",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "Informal e modalidade desconhecida não entram em CQ03",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ04 exclui inserção no mesmo dia da conclusão",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ04 retorna sequência posterior de Ana",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "Profissional que ingressou depois do primeiro ano excluído",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "Período aberto e segunda saída",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "Saída de outra pessoa rejeitada",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL aceita a conclusão de Ana apenas pela subpropriedade",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ02 preserva as respostas de Ana com a conclusão apenas pela subpropriedade",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ04 preserva as respostas de Ana com a conclusão apenas pela subpropriedade",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "Tipos inferíveis pelos domínios preservam a conformidade SHACL",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ01 reconhece o tipo implícito",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ04 reconhece o tipo implícito",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "CQ03 reconhece uma subclasse formal",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL exige atuação correspondente a contaCom",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL rejeita Conclusão anterior ao início",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL rejeita Atuação anterior ao acompanhamento",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL rejeita Vínculo termina antes da atuação",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL rejeita Fim anterior ao início",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL rejeita Modalidades disjuntas",
+    "resultado": "passou"
+  },
+  {
+    "verificacao": "SHACL rejeita Duas fases simultâneas",
+    "resultado": "passou"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "resolucao_offline": true,
+  "importacoes": [
+    {
+      "iri": "https://w3id.org/oris-es",
+      "arquivo": "01-ontologia/gufo/oris_es.ttl"
+    },
+    {
+      "iri": "http://purl.org/nemo/gufo#",
+      "arquivo": "01-ontologia/gufo/gufo.ttl"
+    }
+  ],
+  "triplas_fechamento": 1651,
+  "inversas_orfas": 0
+}

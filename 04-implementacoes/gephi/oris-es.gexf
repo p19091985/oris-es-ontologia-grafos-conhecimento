@@ -1,0 +1,1022 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph defaultedgetype="directed" mode="static">
+    <attributes class="node" mode="static">
+      <attribute id="AcompanhamentoInstitucional.dataInicio" title="AcompanhamentoInstitucional.dataInicio" type="string" />
+      <attribute id="AtuacaoProfissional.dataFim" title="AtuacaoProfissional.dataFim" type="string" />
+      <attribute id="AtuacaoProfissional.dataInicio" title="AtuacaoProfissional.dataInicio" type="string" />
+      <attribute id="Capacitacao.nome" title="Capacitacao.nome" type="string" />
+      <attribute id="DisponibilizacaoServico.dataInicio" title="DisponibilizacaoServico.dataInicio" type="string" />
+      <attribute id="EventoParticipacaoCapacitacao.ocorreuEm" title="EventoParticipacaoCapacitacao.ocorreuEm" type="string" />
+      <attribute id="InsercaoLaboral.dataInicio" title="InsercaoLaboral.dataInicio" type="string" />
+      <attribute id="Organizacao.nome" title="Organizacao.nome" type="string" />
+      <attribute id="ProgramaServico.nome" title="ProgramaServico.nome" type="string" />
+      <attribute id="SaidaSistemaPrisional.ocorreuEm" title="SaidaSistemaPrisional.ocorreuEm" type="string" />
+      <attribute id="VinculoProfissional.dataFim" title="VinculoProfissional.dataFim" type="string" />
+      <attribute id="VinculoProfissional.dataInicio" title="VinculoProfissional.dataInicio" type="string" />
+      <attribute id="classes" title="classes" type="string" />
+      <attribute id="dataset" title="dataset" type="string" />
+      <attribute id="grupo_visual" title="grupo_visual" type="string" />
+      <attribute id="id_local" title="id_local" type="string" />
+      <attribute id="iri" title="iri" type="string" />
+    </attributes>
+    <attributes class="edge" mode="static">
+      <attribute id="propriedade" title="propriedade" type="string" />
+      <attribute id="iri_propriedade" title="iri_propriedade" type="string" />
+      <attribute id="inferida" title="inferida" type="boolean" />
+    </attributes>
+    <nodes>
+      <node id="https://example.org/oris-es/dados/acomp-ana" label="acomp-ana">
+        <attvalues>
+          <attvalue for="AcompanhamentoInstitucional.dataInicio" value="2024-02-29" />
+          <attvalue for="classes" value="[&quot;AcompanhamentoInstitucional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="acomp-ana" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/acomp-ana" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="500.0000" y="0.0000" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/advogado" label="advogado">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;Advogado&quot;, &quot;Pessoa&quot;, &quot;Profissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Pessoas" />
+          <attvalue for="id_local" value="advogado" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/advogado" />
+        </attvalues>
+        <viz:color r="25" g="106" b="173" />
+        <viz:size value="9" />
+        <viz:position x="493.8442" y="78.2172" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/ana" label="ana">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;Pessoa&quot;, &quot;PessoaEgressa&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Pessoas" />
+          <attvalue for="id_local" value="ana" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/ana" />
+        </attvalues>
+        <viz:color r="25" g="106" b="173" />
+        <viz:size value="9" />
+        <viz:position x="475.5283" y="154.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/atuacao-advogado" label="atuacao-advogado">
+        <attvalues>
+          <attvalue for="AtuacaoProfissional.dataInicio" value="2025-03-01" />
+          <attvalue for="classes" value="[&quot;AtuacaoProfissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="atuacao-advogado" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/atuacao-advogado" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="445.5033" y="226.9952" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/atuacao-dentista" label="atuacao-dentista">
+        <attvalues>
+          <attvalue for="AtuacaoProfissional.dataFim" value="2024-08-31" />
+          <attvalue for="AtuacaoProfissional.dataInicio" value="2024-08-02" />
+          <attvalue for="classes" value="[&quot;AtuacaoProfissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="atuacao-dentista" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/atuacao-dentista" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="404.5085" y="293.8926" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/atuacao-psicologa" label="atuacao-psicologa">
+        <attvalues>
+          <attvalue for="AtuacaoProfissional.dataFim" value="2024-08-01" />
+          <attvalue for="AtuacaoProfissional.dataInicio" value="2024-02-29" />
+          <attvalue for="classes" value="[&quot;AtuacaoProfissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="atuacao-psicologa" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/atuacao-psicologa" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="353.5534" y="353.5534" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/bruno" label="bruno">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;Pessoa&quot;, &quot;PessoaEgressa&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Pessoas" />
+          <attvalue for="id_local" value="bruno" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/bruno" />
+        </attvalues>
+        <viz:color r="25" g="106" b="173" />
+        <viz:size value="9" />
+        <viz:position x="293.8926" y="404.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/carla" label="carla">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;Pessoa&quot;, &quot;PessoaEgressa&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Pessoas" />
+          <attvalue for="id_local" value="carla" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/carla" />
+        </attvalues>
+        <viz:color r="25" g="106" b="173" />
+        <viz:size value="9" />
+        <viz:position x="226.9952" y="445.5033" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/curso" label="curso">
+        <attvalues>
+          <attvalue for="Capacitacao.nome" value="Curso fictício de informática" />
+          <attvalue for="classes" value="[&quot;Capacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Ofertas" />
+          <attvalue for="id_local" value="curso" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/curso" />
+        </attvalues>
+        <viz:color r="36" g="137" b="115" />
+        <viz:size value="9" />
+        <viz:position x="154.5085" y="475.5283" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/dentista" label="dentista">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;Dentista&quot;, &quot;Pessoa&quot;, &quot;Profissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Pessoas" />
+          <attvalue for="id_local" value="dentista" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/dentista" />
+        </attvalues>
+        <viz:color r="25" g="106" b="173" />
+        <viz:size value="9" />
+        <viz:position x="78.2172" y="493.8442" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/disp-ana" label="disp-ana">
+        <attvalues>
+          <attvalue for="DisponibilizacaoServico.dataInicio" value="2024-02-29" />
+          <attvalue for="classes" value="[&quot;DisponibilizacaoServico&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="disp-ana" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/disp-ana" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="0.0000" y="500.0000" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/disp-ana-2" label="disp-ana-2">
+        <attvalues>
+          <attvalue for="DisponibilizacaoServico.dataInicio" value="2025-06-01" />
+          <attvalue for="classes" value="[&quot;DisponibilizacaoServico&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="disp-ana-2" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/disp-ana-2" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="-78.2172" y="493.8442" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/disp-limite" label="disp-limite">
+        <attvalues>
+          <attvalue for="DisponibilizacaoServico.dataInicio" value="2025-02-28" />
+          <attvalue for="classes" value="[&quot;DisponibilizacaoServico&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="disp-limite" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/disp-limite" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="-154.5085" y="475.5283" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/empresa" label="empresa">
+        <attvalues>
+          <attvalue for="Organizacao.nome" value="Empresa Beta fictícia" />
+          <attvalue for="classes" value="[&quot;Empregador&quot;, &quot;Organizacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Organizações" />
+          <attvalue for="id_local" value="empresa" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/empresa" />
+        </attvalues>
+        <viz:color r="117" g="72" b="158" />
+        <viz:size value="9" />
+        <viz:position x="-226.9952" y="445.5033" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/instituicao" label="instituicao">
+        <attvalues>
+          <attvalue for="Organizacao.nome" value="Instituição Alfa fictícia" />
+          <attvalue for="classes" value="[&quot;Instituicao&quot;, &quot;Organizacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Organizações" />
+          <attvalue for="id_local" value="instituicao" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/instituicao" />
+        </attvalues>
+        <viz:color r="117" g="72" b="158" />
+        <viz:size value="9" />
+        <viz:position x="-293.8926" y="404.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-ana" label="part-ana">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;ParticipacaoCapacitacao&quot;, &quot;ParticipacaoConcluida&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="part-ana" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-ana" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="-353.5534" y="353.5534" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-ana-2" label="part-ana-2">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;ParticipacaoCapacitacao&quot;, &quot;ParticipacaoIniciada&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="part-ana-2" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-ana-2" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="-404.5085" y="293.8926" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-ana-2-inicio" label="part-ana-2-inicio">
+        <attvalues>
+          <attvalue for="EventoParticipacaoCapacitacao.ocorreuEm" value="2025-06-02" />
+          <attvalue for="classes" value="[&quot;EventoParticipacaoCapacitacao&quot;, &quot;InicioCapacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="part-ana-2-inicio" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-ana-2-inicio" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-445.5033" y="226.9952" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-ana-fim" label="part-ana-fim">
+        <attvalues>
+          <attvalue for="EventoParticipacaoCapacitacao.ocorreuEm" value="2024-06-10" />
+          <attvalue for="classes" value="[&quot;ConclusaoCapacitacao&quot;, &quot;EventoParticipacaoCapacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="part-ana-fim" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-ana-fim" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-475.5283" y="154.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-ana-inicio" label="part-ana-inicio">
+        <attvalues>
+          <attvalue for="EventoParticipacaoCapacitacao.ocorreuEm" value="2024-03-10" />
+          <attvalue for="classes" value="[&quot;EventoParticipacaoCapacitacao&quot;, &quot;InicioCapacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="part-ana-inicio" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-ana-inicio" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-493.8442" y="78.2172" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-bruno" label="part-bruno">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;ParticipacaoCapacitacao&quot;, &quot;ParticipacaoConcluida&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="part-bruno" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-bruno" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="-500.0000" y="0.0000" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-bruno-fim" label="part-bruno-fim">
+        <attvalues>
+          <attvalue for="EventoParticipacaoCapacitacao.ocorreuEm" value="2024-05-01" />
+          <attvalue for="classes" value="[&quot;ConclusaoCapacitacao&quot;, &quot;EventoParticipacaoCapacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="part-bruno-fim" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-bruno-fim" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-493.8442" y="-78.2172" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-bruno-inicio" label="part-bruno-inicio">
+        <attvalues>
+          <attvalue for="EventoParticipacaoCapacitacao.ocorreuEm" value="2024-02-01" />
+          <attvalue for="classes" value="[&quot;EventoParticipacaoCapacitacao&quot;, &quot;InicioCapacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="part-bruno-inicio" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-bruno-inicio" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-475.5283" y="-154.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-carla" label="part-carla">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;ParticipacaoCapacitacao&quot;, &quot;ParticipacaoSuspensa&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="part-carla" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-carla" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="-445.5033" y="-226.9952" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-carla-inicio" label="part-carla-inicio">
+        <attvalues>
+          <attvalue for="EventoParticipacaoCapacitacao.ocorreuEm" value="2024-03-20" />
+          <attvalue for="classes" value="[&quot;EventoParticipacaoCapacitacao&quot;, &quot;InicioCapacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="part-carla-inicio" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-carla-inicio" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-404.5085" y="-293.8926" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-interrompida" label="part-interrompida">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;ParticipacaoCapacitacao&quot;, &quot;ParticipacaoInterrompida&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="part-interrompida" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-interrompida" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="-353.5534" y="-353.5534" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/part-interrompida-inicio" label="part-interrompida-inicio">
+        <attvalues>
+          <attvalue for="EventoParticipacaoCapacitacao.ocorreuEm" value="2024-07-01" />
+          <attvalue for="classes" value="[&quot;EventoParticipacaoCapacitacao&quot;, &quot;InicioCapacitacao&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="part-interrompida-inicio" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/part-interrompida-inicio" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-293.8926" y="-404.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/psicologa" label="psicologa">
+        <attvalues>
+          <attvalue for="classes" value="[&quot;Pessoa&quot;, &quot;Profissional&quot;, &quot;Psicologo&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Pessoas" />
+          <attvalue for="id_local" value="psicologa" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/psicologa" />
+        </attvalues>
+        <viz:color r="25" g="106" b="173" />
+        <viz:size value="9" />
+        <viz:position x="-226.9952" y="-445.5033" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/saida-ana" label="saida-ana">
+        <attvalues>
+          <attvalue for="SaidaSistemaPrisional.ocorreuEm" value="2024-02-29" />
+          <attvalue for="classes" value="[&quot;SaidaSistemaPrisional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="saida-ana" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/saida-ana" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-154.5085" y="-475.5283" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/saida-ana-2" label="saida-ana-2">
+        <attvalues>
+          <attvalue for="SaidaSistemaPrisional.ocorreuEm" value="2025-06-01" />
+          <attvalue for="classes" value="[&quot;SaidaSistemaPrisional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="saida-ana-2" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/saida-ana-2" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-78.2172" y="-493.8442" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/saida-bruno" label="saida-bruno">
+        <attvalues>
+          <attvalue for="SaidaSistemaPrisional.ocorreuEm" value="2024-01-10" />
+          <attvalue for="classes" value="[&quot;SaidaSistemaPrisional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="saida-bruno" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/saida-bruno" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="-0.0000" y="-500.0000" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/saida-carla" label="saida-carla">
+        <attvalues>
+          <attvalue for="SaidaSistemaPrisional.ocorreuEm" value="2024-03-01" />
+          <attvalue for="classes" value="[&quot;SaidaSistemaPrisional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Eventos" />
+          <attvalue for="id_local" value="saida-carla" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/saida-carla" />
+        </attvalues>
+        <viz:color r="200" g="119" b="26" />
+        <viz:size value="9" />
+        <viz:position x="78.2172" y="-493.8442" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/servico" label="servico">
+        <attvalues>
+          <attvalue for="ProgramaServico.nome" value="Programa fictício de apoio" />
+          <attvalue for="classes" value="[&quot;ProgramaServico&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Ofertas" />
+          <attvalue for="id_local" value="servico" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/servico" />
+        </attvalues>
+        <viz:color r="36" g="137" b="115" />
+        <viz:size value="9" />
+        <viz:position x="154.5085" y="-475.5283" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/trab-ana" label="trab-ana">
+        <attvalues>
+          <attvalue for="InsercaoLaboral.dataInicio" value="2024-07-01" />
+          <attvalue for="classes" value="[&quot;InsercaoLaboral&quot;, &quot;InsercaoLaboralFormal&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="trab-ana" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/trab-ana" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="226.9952" y="-445.5033" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/trab-bruno" label="trab-bruno">
+        <attvalues>
+          <attvalue for="InsercaoLaboral.dataInicio" value="2024-05-01" />
+          <attvalue for="classes" value="[&quot;InsercaoLaboral&quot;, &quot;InsercaoLaboralInformal&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="trab-bruno" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/trab-bruno" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="293.8926" y="-404.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/trab-carla" label="trab-carla">
+        <attvalues>
+          <attvalue for="InsercaoLaboral.dataInicio" value="2024-04-01" />
+          <attvalue for="classes" value="[&quot;InsercaoLaboral&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="trab-carla" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/trab-carla" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="353.5534" y="-353.5534" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/trab-limite" label="trab-limite">
+        <attvalues>
+          <attvalue for="InsercaoLaboral.dataInicio" value="2025-02-28" />
+          <attvalue for="classes" value="[&quot;InsercaoLaboral&quot;, &quot;InsercaoLaboralFormal&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="trab-limite" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/trab-limite" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="404.5085" y="-293.8926" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/vinc-advogado" label="vinc-advogado">
+        <attvalues>
+          <attvalue for="VinculoProfissional.dataInicio" value="2025-03-01" />
+          <attvalue for="classes" value="[&quot;VinculoProfissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="vinc-advogado" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/vinc-advogado" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="445.5033" y="-226.9952" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/vinc-dentista" label="vinc-dentista">
+        <attvalues>
+          <attvalue for="VinculoProfissional.dataFim" value="2024-08-31" />
+          <attvalue for="VinculoProfissional.dataInicio" value="2024-08-02" />
+          <attvalue for="classes" value="[&quot;VinculoProfissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="vinc-dentista" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/vinc-dentista" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="475.5283" y="-154.5085" z="0" />
+      </node>
+      <node id="https://example.org/oris-es/dados/vinc-psicologa" label="vinc-psicologa">
+        <attvalues>
+          <attvalue for="VinculoProfissional.dataFim" value="2024-08-01" />
+          <attvalue for="VinculoProfissional.dataInicio" value="2024-02-29" />
+          <attvalue for="classes" value="[&quot;VinculoProfissional&quot;]" />
+          <attvalue for="dataset" value="oris-es-exemplos" />
+          <attvalue for="grupo_visual" value="Vínculos e participações" />
+          <attvalue for="id_local" value="vinc-psicologa" />
+          <attvalue for="iri" value="https://example.org/oris-es/dados/vinc-psicologa" />
+        </attvalues>
+        <viz:color r="184" g="63" b="86" />
+        <viz:size value="9" />
+        <viz:position x="493.8442" y="-78.2172" z="0" />
+      </node>
+    </nodes>
+    <edges>
+      <edge id="e-f06528dd028fdc28daf2d52b" source="https://example.org/oris-es/dados/acomp-ana" target="https://example.org/oris-es/dados/ana" kind="AcompanhamentoInstitucional.acompanha" label="AcompanhamentoInstitucional.acompanha" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AcompanhamentoInstitucional.acompanha" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AcompanhamentoInstitucional.acompanha" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-7129b02df943f570f158a5a5" source="https://example.org/oris-es/dados/acomp-ana" target="https://example.org/oris-es/dados/advogado" kind="AcompanhamentoInstitucional.contaCom" label="AcompanhamentoInstitucional.contaCom" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AcompanhamentoInstitucional.contaCom" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AcompanhamentoInstitucional.contaCom" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-af2bee76682028bd5bb9a395" source="https://example.org/oris-es/dados/acomp-ana" target="https://example.org/oris-es/dados/dentista" kind="AcompanhamentoInstitucional.contaCom" label="AcompanhamentoInstitucional.contaCom" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AcompanhamentoInstitucional.contaCom" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AcompanhamentoInstitucional.contaCom" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-e45c4bbe3938d182528561f6" source="https://example.org/oris-es/dados/acomp-ana" target="https://example.org/oris-es/dados/psicologa" kind="AcompanhamentoInstitucional.contaCom" label="AcompanhamentoInstitucional.contaCom" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AcompanhamentoInstitucional.contaCom" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AcompanhamentoInstitucional.contaCom" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-2a942ade2f1ff51eb4d4d749" source="https://example.org/oris-es/dados/acomp-ana" target="https://example.org/oris-es/dados/instituicao" kind="AcompanhamentoInstitucional.temInstituicaoResponsavel" label="AcompanhamentoInstitucional.temInstituicaoResponsavel" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AcompanhamentoInstitucional.temInstituicaoResponsavel" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AcompanhamentoInstitucional.temInstituicaoResponsavel" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-092d1ec2feff63ff296ddeab" source="https://example.org/oris-es/dados/ana" target="https://example.org/oris-es/dados/saida-ana" kind="Pessoa.saiuEm" label="Pessoa.saiuEm" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="Pessoa.saiuEm" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#Pessoa.saiuEm" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-c5a42ee594ebe4c35065a7b1" source="https://example.org/oris-es/dados/ana" target="https://example.org/oris-es/dados/saida-ana-2" kind="Pessoa.saiuEm" label="Pessoa.saiuEm" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="Pessoa.saiuEm" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#Pessoa.saiuEm" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-a5adbe2575ae9a1844c0d623" source="https://example.org/oris-es/dados/ana" target="https://example.org/oris-es/dados/part-ana" kind="PessoaEgressa.realizaCapacitacao" label="PessoaEgressa.realizaCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-3e798e9f576f1f93f0fbec56" source="https://example.org/oris-es/dados/ana" target="https://example.org/oris-es/dados/part-ana-2" kind="PessoaEgressa.realizaCapacitacao" label="PessoaEgressa.realizaCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-57281786d3e6ede2324577b9" source="https://example.org/oris-es/dados/atuacao-advogado" target="https://example.org/oris-es/dados/advogado" kind="AtuacaoProfissional.envolveProfissional" label="AtuacaoProfissional.envolveProfissional" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AtuacaoProfissional.envolveProfissional" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-0980855072892924b3390469" source="https://example.org/oris-es/dados/atuacao-advogado" target="https://example.org/oris-es/dados/acomp-ana" kind="AtuacaoProfissional.integraAcompanhamento" label="AtuacaoProfissional.integraAcompanhamento" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AtuacaoProfissional.integraAcompanhamento" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-3cb921507eb11f7c8e54666d" source="https://example.org/oris-es/dados/atuacao-dentista" target="https://example.org/oris-es/dados/dentista" kind="AtuacaoProfissional.envolveProfissional" label="AtuacaoProfissional.envolveProfissional" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AtuacaoProfissional.envolveProfissional" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-28a3b04071895b23d07bc180" source="https://example.org/oris-es/dados/atuacao-dentista" target="https://example.org/oris-es/dados/acomp-ana" kind="AtuacaoProfissional.integraAcompanhamento" label="AtuacaoProfissional.integraAcompanhamento" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AtuacaoProfissional.integraAcompanhamento" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-a493b7e4cdd2e11a32e7b1d3" source="https://example.org/oris-es/dados/atuacao-psicologa" target="https://example.org/oris-es/dados/psicologa" kind="AtuacaoProfissional.envolveProfissional" label="AtuacaoProfissional.envolveProfissional" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AtuacaoProfissional.envolveProfissional" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AtuacaoProfissional.envolveProfissional" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-aa26ad863f934041632d11f5" source="https://example.org/oris-es/dados/atuacao-psicologa" target="https://example.org/oris-es/dados/acomp-ana" kind="AtuacaoProfissional.integraAcompanhamento" label="AtuacaoProfissional.integraAcompanhamento" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="AtuacaoProfissional.integraAcompanhamento" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#AtuacaoProfissional.integraAcompanhamento" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-5223e2e8eb341c7a8c914d33" source="https://example.org/oris-es/dados/bruno" target="https://example.org/oris-es/dados/saida-bruno" kind="Pessoa.saiuEm" label="Pessoa.saiuEm" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="Pessoa.saiuEm" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#Pessoa.saiuEm" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-38e961e04f873e607ca5fdd5" source="https://example.org/oris-es/dados/bruno" target="https://example.org/oris-es/dados/part-bruno" kind="PessoaEgressa.realizaCapacitacao" label="PessoaEgressa.realizaCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-eaa2b4176173f0edbb99c8dc" source="https://example.org/oris-es/dados/bruno" target="https://example.org/oris-es/dados/part-interrompida" kind="PessoaEgressa.realizaCapacitacao" label="PessoaEgressa.realizaCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-6b2d525741958ab739a7b036" source="https://example.org/oris-es/dados/carla" target="https://example.org/oris-es/dados/saida-carla" kind="Pessoa.saiuEm" label="Pessoa.saiuEm" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="Pessoa.saiuEm" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#Pessoa.saiuEm" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-37db40d5d65b020c22cab3c8" source="https://example.org/oris-es/dados/carla" target="https://example.org/oris-es/dados/part-carla" kind="PessoaEgressa.realizaCapacitacao" label="PessoaEgressa.realizaCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#PessoaEgressa.realizaCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-dd74cbc66c8072b279855823" source="https://example.org/oris-es/dados/disp-ana" target="https://example.org/oris-es/dados/ana" kind="DisponibilizacaoServico.beneficia" label="DisponibilizacaoServico.beneficia" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.beneficia" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.beneficia" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-4b80321db0eb732cfc8555fd" source="https://example.org/oris-es/dados/disp-ana" target="https://example.org/oris-es/dados/servico" kind="DisponibilizacaoServico.disponibiliza" label="DisponibilizacaoServico.disponibiliza" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.disponibiliza" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.disponibiliza" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-27fd4b69d97c020a08ea14be" source="https://example.org/oris-es/dados/disp-ana" target="https://example.org/oris-es/dados/instituicao" kind="DisponibilizacaoServico.temInstituicaoResponsavel" label="DisponibilizacaoServico.temInstituicaoResponsavel" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.temInstituicaoResponsavel" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.temInstituicaoResponsavel" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-94882caa34c2eb83da70898e" source="https://example.org/oris-es/dados/disp-ana-2" target="https://example.org/oris-es/dados/ana" kind="DisponibilizacaoServico.beneficia" label="DisponibilizacaoServico.beneficia" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.beneficia" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.beneficia" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-301ca1d15314a238cd70bce3" source="https://example.org/oris-es/dados/disp-ana-2" target="https://example.org/oris-es/dados/servico" kind="DisponibilizacaoServico.disponibiliza" label="DisponibilizacaoServico.disponibiliza" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.disponibiliza" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.disponibiliza" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-79bc636f4b45b5d20cb69521" source="https://example.org/oris-es/dados/disp-ana-2" target="https://example.org/oris-es/dados/instituicao" kind="DisponibilizacaoServico.temInstituicaoResponsavel" label="DisponibilizacaoServico.temInstituicaoResponsavel" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.temInstituicaoResponsavel" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.temInstituicaoResponsavel" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-98666c182ad99c01ffd7d3d7" source="https://example.org/oris-es/dados/disp-limite" target="https://example.org/oris-es/dados/ana" kind="DisponibilizacaoServico.beneficia" label="DisponibilizacaoServico.beneficia" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.beneficia" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.beneficia" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-1f49defe74ef0ceeba098f46" source="https://example.org/oris-es/dados/disp-limite" target="https://example.org/oris-es/dados/servico" kind="DisponibilizacaoServico.disponibiliza" label="DisponibilizacaoServico.disponibiliza" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.disponibiliza" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.disponibiliza" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-f697d89560e66d676e1d4fbd" source="https://example.org/oris-es/dados/disp-limite" target="https://example.org/oris-es/dados/instituicao" kind="DisponibilizacaoServico.temInstituicaoResponsavel" label="DisponibilizacaoServico.temInstituicaoResponsavel" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="DisponibilizacaoServico.temInstituicaoResponsavel" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#DisponibilizacaoServico.temInstituicaoResponsavel" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-0a11ac6f3d54c16705b97c5c" source="https://example.org/oris-es/dados/part-ana" target="https://example.org/oris-es/dados/curso" kind="ParticipacaoCapacitacao.correspondeA" label="ParticipacaoCapacitacao.correspondeA" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-5a3424bfb9d75569482189b0" source="https://example.org/oris-es/dados/part-ana" target="https://example.org/oris-es/dados/part-ana-fim" kind="ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-97580c3240feb70ffc9f7b8d" source="https://example.org/oris-es/dados/part-ana" target="https://example.org/oris-es/dados/part-ana-fim" kind="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-7238afdb94e6c58fc7a7ae0a" source="https://example.org/oris-es/dados/part-ana" target="https://example.org/oris-es/dados/part-ana-inicio" kind="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-cf51e8f061c89138f7f0dba8" source="https://example.org/oris-es/dados/part-ana" target="https://example.org/oris-es/dados/part-ana-inicio" kind="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-ef04805dd23b424b198e5e02" source="https://example.org/oris-es/dados/part-ana" target="https://example.org/oris-es/dados/part-ana-fim" kind="ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" label="ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-2376ca9a8a492ccf6c4769dd" source="https://example.org/oris-es/dados/part-ana-2" target="https://example.org/oris-es/dados/curso" kind="ParticipacaoCapacitacao.correspondeA" label="ParticipacaoCapacitacao.correspondeA" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-153057d711f1ce829c9c2cf8" source="https://example.org/oris-es/dados/part-ana-2" target="https://example.org/oris-es/dados/part-ana-2-inicio" kind="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-458714afb2a6e5efabdfff30" source="https://example.org/oris-es/dados/part-ana-2" target="https://example.org/oris-es/dados/part-ana-2-inicio" kind="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-349ba31aea4bd6df8627bb07" source="https://example.org/oris-es/dados/part-bruno" target="https://example.org/oris-es/dados/curso" kind="ParticipacaoCapacitacao.correspondeA" label="ParticipacaoCapacitacao.correspondeA" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-c70cc8d6592c16e10b620f43" source="https://example.org/oris-es/dados/part-bruno" target="https://example.org/oris-es/dados/part-bruno-fim" kind="ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-d29271d814d114c6d236f482" source="https://example.org/oris-es/dados/part-bruno" target="https://example.org/oris-es/dados/part-bruno-fim" kind="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-d840bd8d08e9516d89944907" source="https://example.org/oris-es/dados/part-bruno" target="https://example.org/oris-es/dados/part-bruno-inicio" kind="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-6f1d0c695bc0b969aae88c66" source="https://example.org/oris-es/dados/part-bruno" target="https://example.org/oris-es/dados/part-bruno-inicio" kind="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-797effb8d2536f9756c86f47" source="https://example.org/oris-es/dados/part-bruno" target="https://example.org/oris-es/dados/part-bruno-fim" kind="ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" label="ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoConcluida.isConstitutedByConclusaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-b2e86ba9b1db62cff0c6a86e" source="https://example.org/oris-es/dados/part-carla" target="https://example.org/oris-es/dados/curso" kind="ParticipacaoCapacitacao.correspondeA" label="ParticipacaoCapacitacao.correspondeA" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-d4ab19bef0fa5763ada15802" source="https://example.org/oris-es/dados/part-carla" target="https://example.org/oris-es/dados/part-carla-inicio" kind="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-b87a57826f63497db8333111" source="https://example.org/oris-es/dados/part-carla" target="https://example.org/oris-es/dados/part-carla-inicio" kind="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-189cec1eb342685e2597e31c" source="https://example.org/oris-es/dados/part-interrompida" target="https://example.org/oris-es/dados/curso" kind="ParticipacaoCapacitacao.correspondeA" label="ParticipacaoCapacitacao.correspondeA" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.correspondeA" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-76c91451851b50d828a35223" source="https://example.org/oris-es/dados/part-interrompida" target="https://example.org/oris-es/dados/part-interrompida-inicio" kind="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByEventoParticipacaoCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-6bf00840743f3b24e2b17da8" source="https://example.org/oris-es/dados/part-interrompida" target="https://example.org/oris-es/dados/part-interrompida-inicio" kind="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" label="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#ParticipacaoCapacitacao.isConstitutedByInicioCapacitacao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-0a11fbcb26428fb0cc86e358" source="https://example.org/oris-es/dados/trab-ana" target="https://example.org/oris-es/dados/empresa" kind="InsercaoLaboral.envolveEmpregador" label="InsercaoLaboral.envolveEmpregador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-9c76f7134247e566a48af8e6" source="https://example.org/oris-es/dados/trab-ana" target="https://example.org/oris-es/dados/ana" kind="InsercaoLaboral.envolveTrabalhador" label="InsercaoLaboral.envolveTrabalhador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-bc3128c027954fe0c8d0c03c" source="https://example.org/oris-es/dados/trab-ana" target="https://example.org/oris-es/dados/instituicao" kind="InsercaoLaboral.temInstituicaoPromotora" label="InsercaoLaboral.temInstituicaoPromotora" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-b4b67d5b21fb84ba99592215" source="https://example.org/oris-es/dados/trab-bruno" target="https://example.org/oris-es/dados/empresa" kind="InsercaoLaboral.envolveEmpregador" label="InsercaoLaboral.envolveEmpregador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-f9c88b6d41cbb50c7bf38e11" source="https://example.org/oris-es/dados/trab-bruno" target="https://example.org/oris-es/dados/bruno" kind="InsercaoLaboral.envolveTrabalhador" label="InsercaoLaboral.envolveTrabalhador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-567634a3d1f2cc5c8b8cebff" source="https://example.org/oris-es/dados/trab-bruno" target="https://example.org/oris-es/dados/instituicao" kind="InsercaoLaboral.temInstituicaoPromotora" label="InsercaoLaboral.temInstituicaoPromotora" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-e49f1796d84c03d210687490" source="https://example.org/oris-es/dados/trab-carla" target="https://example.org/oris-es/dados/empresa" kind="InsercaoLaboral.envolveEmpregador" label="InsercaoLaboral.envolveEmpregador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-8218dd5a8d3beff3e074e4d1" source="https://example.org/oris-es/dados/trab-carla" target="https://example.org/oris-es/dados/carla" kind="InsercaoLaboral.envolveTrabalhador" label="InsercaoLaboral.envolveTrabalhador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-c54e8ba16ab13bd9cd27b78c" source="https://example.org/oris-es/dados/trab-carla" target="https://example.org/oris-es/dados/instituicao" kind="InsercaoLaboral.temInstituicaoPromotora" label="InsercaoLaboral.temInstituicaoPromotora" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-fa2c8ebc80475bc8c93b77f0" source="https://example.org/oris-es/dados/trab-limite" target="https://example.org/oris-es/dados/empresa" kind="InsercaoLaboral.envolveEmpregador" label="InsercaoLaboral.envolveEmpregador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveEmpregador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-78d90903d495a5bf5ca1bd9b" source="https://example.org/oris-es/dados/trab-limite" target="https://example.org/oris-es/dados/ana" kind="InsercaoLaboral.envolveTrabalhador" label="InsercaoLaboral.envolveTrabalhador" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.envolveTrabalhador" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-1cc93cfd91e4a2f1d3ab3472" source="https://example.org/oris-es/dados/trab-limite" target="https://example.org/oris-es/dados/instituicao" kind="InsercaoLaboral.temInstituicaoPromotora" label="InsercaoLaboral.temInstituicaoPromotora" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#InsercaoLaboral.temInstituicaoPromotora" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-7cb89636953b8d6c61e3d7df" source="https://example.org/oris-es/dados/vinc-advogado" target="https://example.org/oris-es/dados/instituicao" kind="VinculoProfissional.vinculaInstituicao" label="VinculoProfissional.vinculaInstituicao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="VinculoProfissional.vinculaInstituicao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#VinculoProfissional.vinculaInstituicao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-71b260fbeae2ab839de05b5b" source="https://example.org/oris-es/dados/vinc-advogado" target="https://example.org/oris-es/dados/advogado" kind="VinculoProfissional.vinculaProfissional" label="VinculoProfissional.vinculaProfissional" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="VinculoProfissional.vinculaProfissional" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#VinculoProfissional.vinculaProfissional" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-25ff4d83cf818f9018a22ac6" source="https://example.org/oris-es/dados/vinc-dentista" target="https://example.org/oris-es/dados/instituicao" kind="VinculoProfissional.vinculaInstituicao" label="VinculoProfissional.vinculaInstituicao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="VinculoProfissional.vinculaInstituicao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#VinculoProfissional.vinculaInstituicao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-77f31c4c3df9b244d95880ea" source="https://example.org/oris-es/dados/vinc-dentista" target="https://example.org/oris-es/dados/dentista" kind="VinculoProfissional.vinculaProfissional" label="VinculoProfissional.vinculaProfissional" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="VinculoProfissional.vinculaProfissional" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#VinculoProfissional.vinculaProfissional" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-b1e6815eca1791259ae8af81" source="https://example.org/oris-es/dados/vinc-psicologa" target="https://example.org/oris-es/dados/instituicao" kind="VinculoProfissional.vinculaInstituicao" label="VinculoProfissional.vinculaInstituicao" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="VinculoProfissional.vinculaInstituicao" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#VinculoProfissional.vinculaInstituicao" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+      <edge id="e-08b8999e9e7ef23fc0c2677e" source="https://example.org/oris-es/dados/vinc-psicologa" target="https://example.org/oris-es/dados/psicologa" kind="VinculoProfissional.vinculaProfissional" label="VinculoProfissional.vinculaProfissional" weight="1.0">
+        <attvalues>
+          <attvalue for="propriedade" value="VinculoProfissional.vinculaProfissional" />
+          <attvalue for="iri_propriedade" value="https://w3id.org/oris-es#VinculoProfissional.vinculaProfissional" />
+          <attvalue for="inferida" value="false" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
